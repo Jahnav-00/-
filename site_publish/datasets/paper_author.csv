@@ -1,0 +1,1196 @@
+﻿paper_id,author_order,author_name,author_name_std,author_id,orcid,institution_name,institution_name_std,institution_id,country_region,corresponding_author_flag,first_author_flag,last_author_flag
+G01,1,Kostya S. Novoselov,kostya s. novoselov,https://openalex.org/A5072248970,,Institute of Microelectronics Technology and High Purity Materials,institute of microelectronics technology and high purity materials,https://openalex.org/I4210141450,RU,,1,0
+G01,2,A. K. Geǐm,a. k. geǐm,https://openalex.org/A5058357018,,Institute of Microelectronics Technology and High Purity Materials,institute of microelectronics technology and high purity materials,https://openalex.org/I4210141450,RU,,0,0
+G01,3,С. В. Морозов,с. в. морозов,https://openalex.org/A5088527376,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,0,0
+G01,4,Da Jiang,da jiang,https://openalex.org/A5024028137,,Institute of Microelectronics Technology and High Purity Materials,institute of microelectronics technology and high purity materials,https://openalex.org/I4210141450,RU,,0,0
+G01,5,Y. Zhang,y. zhang,https://openalex.org/A5035053309,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,0,0
+G01,6,S. V. Dubonos,s. v. dubonos,https://openalex.org/A5072442751,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,0,0
+G01,7,I. V. Grigorieva,i. v. grigorieva,https://openalex.org/A5076577191,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,0,0
+G01,8,А. А. Firsov,а. а. firsov,https://openalex.org/A5001198014,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,0,1
+G02,1,Kostya S. Novoselov,kostya s. novoselov,https://openalex.org/A5072248970,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,1,0
+G02,2,A. K. Geǐm,a. k. geǐm,https://openalex.org/A5058357018,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,0,0
+G02,3,С. В. Морозов,с. в. морозов,https://openalex.org/A5088527376,,Institute of Microelectronics Technology and High Purity Materials,institute of microelectronics technology and high purity materials,https://openalex.org/I4210141450,RU,,0,0
+G02,4,Da Jiang,da jiang,https://openalex.org/A5024028137,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,0,0
+G02,5,M. I. Katsnelson,m. i. katsnelson,https://openalex.org/A5076142044,,Radboud University Nijmegen,radboud university nijmegen,https://openalex.org/I145872427,NL,,0,0
+G02,6,I. V. Grigorieva,i. v. grigorieva,https://openalex.org/A5076577191,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,0,0
+G02,7,S. V. Dubonos,s. v. dubonos,https://openalex.org/A5072442751,,Institute of Microelectronics Technology and High Purity Materials,institute of microelectronics technology and high purity materials,https://openalex.org/I4210141450,RU,,0,0
+G02,8,А. А. Firsov,а. а. firsov,https://openalex.org/A5001198014,,Institute of Microelectronics Technology and High Purity Materials,institute of microelectronics technology and high purity materials,https://openalex.org/I4210141450,RU,,0,1
+G03,1,Yuanbo Zhang,yuanbo zhang,https://openalex.org/A5101593866,,Columbia University,columbia university,https://openalex.org/I78577930,US,,1,0
+G03,2,Yan‐Wen Tan,yan‐wen tan,https://openalex.org/A5026693133,,,,,,,0,0
+G03,3,H. L. Störmer,h. l. störmer,https://openalex.org/A5111474378,,Columbia University,columbia university,https://openalex.org/I78577930,US,,0,0
+G03,4,Philip Kim,philip kim,https://openalex.org/A5023415293,,,,,,,0,1
+G04,1,A. K. Geǐm,a. k. geǐm,https://openalex.org/A5058357018,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,1,0
+G04,2,Kostya S. Novoselov,kostya s. novoselov,https://openalex.org/A5072248970,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,0,1
+G05,1,Francesco Bonaccorso,francesco bonaccorso,https://openalex.org/A5026332159,,University of Cambridge,university of cambridge,https://openalex.org/I241749,GB,,1,0
+G05,2,Zhongyuan Sun,zhongyuan sun,https://openalex.org/A5051199045,,University of Cambridge,university of cambridge,https://openalex.org/I241749,GB,,0,0
+G05,3,Tawfique Hasan,tawfique hasan,https://openalex.org/A5086538449,,University of Cambridge,university of cambridge,https://openalex.org/I241749,GB,,0,0
+G05,4,Andrea C. Ferrari,andrea c. ferrari,https://openalex.org/A5061886400,,University of Cambridge,university of cambridge,https://openalex.org/I241749,GB,,0,1
+G06,1,Kostya S. Novoselov,kostya s. novoselov,https://openalex.org/A5072248970,,Manchester School of Architecture,manchester school of architecture,https://openalex.org/I3132256593,GB,,1,0
+G06,2,Vladimir I. Fal’ko,vladimir i. fal’ko,https://openalex.org/A5005745398,,Lancaster University,lancaster university,https://openalex.org/I67415387,GB,,0,0
+G06,3,Luigi Colombo,luigi colombo,https://openalex.org/A5077599795,,Texas Instruments (United States),texas instruments (united states),https://openalex.org/I74760111,US,,0,0
+G06,4,Paul Gellert,paul gellert,https://openalex.org/A5076407919,,AstraZeneca (United Kingdom),astrazeneca (united kingdom),https://openalex.org/I105036370,GB,,0,0
+G06,5,Matthias Schwab,matthias schwab,https://openalex.org/A5057183308,,Robert Bosch (Germany),robert bosch (germany),https://openalex.org/I889804353,DE,,0,0
+G06,6,K. Kim,k. kim,https://openalex.org/A5082857138,,Samsung (South Korea),samsung (south korea),https://openalex.org/I2250650973,KR,,0,1
+M01,1,Katalin Karikó,katalin karikó,https://openalex.org/A5030598859,,University of Pennsylvania,university of pennsylvania,https://openalex.org/I79576946,US,,1,0
+M01,2,Michael Buckstein,michael buckstein,https://openalex.org/A5012665897,,University of Pennsylvania,university of pennsylvania,https://openalex.org/I79576946,US,,0,0
+M01,3,Houping Ni,houping ni,https://openalex.org/A5077608365,,University of Pennsylvania,university of pennsylvania,https://openalex.org/I79576946,US,,0,0
+M01,4,Drew Weissman,drew weissman,https://openalex.org/A5068253145,,University of Pennsylvania,university of pennsylvania,https://openalex.org/I79576946,US,,0,1
+M02,1,Michael Kormann,michael kormann,https://openalex.org/A5051594346,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,1,0
+M02,2,Günther Hasenpusch,günther hasenpusch,https://openalex.org/A5111790396,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,0,0
+M02,3,Manish K. Aneja,manish k. aneja,https://openalex.org/A5109847857,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,0,0
+M02,4,Gabriela Nica,gabriela nica,https://openalex.org/A5017271090,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,0,0
+M02,5,Andreas W. Flemmer,andreas w. flemmer,https://openalex.org/A5077780331,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,0,0
+M02,6,Susanne Herber-Jonat,susanne herber-jonat,https://openalex.org/A5038720551,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,0,0
+M02,7,Marceline Huppmann,marceline huppmann,https://openalex.org/A5045982625,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,0,0
+M02,8,Lauren E. Mays,lauren e. mays,https://openalex.org/A5103430223,,University of Tübingen,university of tübingen,https://openalex.org/I8087733,DE,,0,0
+M02,9,Marta Illenyi,marta illenyi,https://openalex.org/A5069793533,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,0,0
+M02,10,Andrea Schams,andrea schams,https://openalex.org/A5080617231,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,0,0
+M02,11,Matthias Griese,matthias griese,https://openalex.org/A5065547785,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,0,0
+M02,12,Iris Bittmann,iris bittmann,https://openalex.org/A5083899507,,Agaplesion Diakonieklinikum Rotenburg,agaplesion diakonieklinikum rotenburg,https://openalex.org/I4210165355,DE,,0,0
+M02,13,Rupert Handgretinger,rupert handgretinger,https://openalex.org/A5035626095,,University Children's Hospital Tübingen,university children's hospital tübingen,https://openalex.org/I4210125796,DE,,0,0
+M02,14,Dominik Hartl,dominik hartl,https://openalex.org/A5065440971,,University of Tübingen,university of tübingen,https://openalex.org/I8087733,DE,,0,0
+M02,15,Joseph Rosenecker,joseph rosenecker,https://openalex.org/A5054890876,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,0,0
+M02,16,Carsten Rudolph,carsten rudolph,https://openalex.org/A5103520144,,Ludwig-Maximilians-Universität München,ludwig-maximilians-universität münchen,https://openalex.org/I8204097,DE,,0,1
+M03,1,Norbert Pardi,norbert pardi,https://openalex.org/A5067992777,,University of Pennsylvania,university of pennsylvania,https://openalex.org/I79576946,US,,1,0
+M03,2,Michael J. Hogan,michael j. hogan,https://openalex.org/A5003213587,,University of Pennsylvania,university of pennsylvania,https://openalex.org/I79576946,US,,0,0
+M03,3,Frederick Porter,frederick porter,https://openalex.org/A5078754071,,Duke University,duke university,https://openalex.org/I170897317,US,,0,0
+M03,4,Drew Weissman,drew weissman,https://openalex.org/A5068253145,,University of Pennsylvania,university of pennsylvania,https://openalex.org/I79576946,US,,0,1
+M04,1,Namit Chaudhary,namit chaudhary,https://openalex.org/A5073121497,,Carnegie Mellon University,carnegie mellon university,https://openalex.org/I74973139,US,,1,0
+M04,2,Drew Weissman,drew weissman,https://openalex.org/A5068253145,,University of Pennsylvania,university of pennsylvania,https://openalex.org/I79576946,US,,0,0
+M04,3,Kathryn A. Whitehead,kathryn a. whitehead,https://openalex.org/A5010666650,,Carnegie Mellon University,carnegie mellon university,https://openalex.org/I74973139,US,,0,1
+M05,1,Fernando P. Polack,fernando p. polack,https://openalex.org/A5001090261,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,1,0
+M05,2,Stephen J. Thomas,stephen j. thomas,https://openalex.org/A5059606373,,Johns Hopkins University,johns hopkins university,https://openalex.org/I145311948,US,,0,0
+M05,3,Nicholas Kitchin,nicholas kitchin,https://openalex.org/A5014880604,,Institut de Recherche Vaccinale,institut de recherche vaccinale,https://openalex.org/I4210119150,FR,,0,0
+M05,4,Judith Absalon,judith absalon,https://openalex.org/A5087564717,,Johns Hopkins University,johns hopkins university,https://openalex.org/I145311948,US,,0,0
+M05,5,Alejandra Gurtman,alejandra gurtman,https://openalex.org/A5067206456,,Institut de Recherche Vaccinale,institut de recherche vaccinale,https://openalex.org/I4210119150,FR,,0,0
+M05,6,Stephen Lockhart,stephen lockhart,https://openalex.org/A5042729050,,Institut de Recherche Vaccinale,institut de recherche vaccinale,https://openalex.org/I4210119150,FR,,0,0
+M05,7,John L. Perez,john l. perez,https://openalex.org/A5025483944,,Johns Hopkins University,johns hopkins university,https://openalex.org/I145311948,US,,0,0
+M05,8,Gonzalo Pérez Marc,gonzalo pérez marc,https://openalex.org/A5109595342,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,0,0
+M05,9,Edson Duarte Moreira,edson duarte moreira,https://openalex.org/A5042806017,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,0,0
+M05,10,Cristiano A. F. Zerbini,cristiano a. f. zerbini,https://openalex.org/A5091416598,,Institut de Recherche Vaccinale,institut de recherche vaccinale,https://openalex.org/I4210119150,FR,,0,0
+M05,11,Ruth Bailey,ruth bailey,https://openalex.org/A5102369312,,Johns Hopkins University,johns hopkins university,https://openalex.org/I145311948,US,,0,0
+M05,12,Kena A. Swanson,kena a. swanson,https://openalex.org/A5023919527,,Johns Hopkins University,johns hopkins university,https://openalex.org/I145311948,US,,0,0
+M05,13,Satrajit Roychoudhury,satrajit roychoudhury,https://openalex.org/A5016431348,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,0,0
+M05,14,Kenneth Koury,kenneth koury,https://openalex.org/A5020500638,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,0,0
+M05,15,Ping Li,ping li,https://openalex.org/A5100435537,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,0,0
+M05,16,Warren V. Kalina,warren v. kalina,https://openalex.org/A5072923693,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,0,0
+M05,17,David Cooper,david cooper,https://openalex.org/A5101834037,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,0,0
+M05,18,Robert W. Frenck,robert w. frenck,https://openalex.org/A5039460332,,Institut de Recherche Vaccinale,institut de recherche vaccinale,https://openalex.org/I4210119150,FR,,0,0
+M05,19,Laura L Hammitt,laura l hammitt,https://openalex.org/A5107926156,,Johns Hopkins University,johns hopkins university,https://openalex.org/I145311948,US,,0,0
+M05,20,Özlem Türeci,özlem türeci,https://openalex.org/A5000036560,,Institut de Recherche Vaccinale,institut de recherche vaccinale,https://openalex.org/I4210119150,FR,,0,0
+M05,21,Haylene Nell,haylene nell,https://openalex.org/A5073008232,,Johns Hopkins University,johns hopkins university,https://openalex.org/I145311948,US,,0,0
+M05,22,Axel Schaefer,axel schaefer,https://openalex.org/A5111279142,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,0,0
+M05,23,Serhat Ünal,serhat ünal,https://openalex.org/A5090594476,,Institut de Recherche Vaccinale,institut de recherche vaccinale,https://openalex.org/I4210119150,FR,,0,0
+M05,24,Dina B Tresnan,dina b tresnan,https://openalex.org/A5051925652,,Institut de Recherche Vaccinale,institut de recherche vaccinale,https://openalex.org/I4210119150,FR,,0,0
+M05,25,Susan Mather,susan mather,https://openalex.org/A5060704252,,Institut de Recherche Vaccinale,institut de recherche vaccinale,https://openalex.org/I4210119150,FR,,0,0
+M05,26,Philip R. Dormitzer,philip r. dormitzer,https://openalex.org/A5045224941,,Johns Hopkins University,johns hopkins university,https://openalex.org/I145311948,US,,0,0
+M05,27,Uğur Şahin,uğur şahin,https://openalex.org/A5075617216,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,0,0
+M05,28,Kathrin U. Jansen,kathrin u. jansen,https://openalex.org/A5044292989,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,0,0
+M05,29,William C. Gruber,william c. gruber,https://openalex.org/A5086524484,,SUNY Upstate Medical University,suny upstate medical university,https://openalex.org/I20388574,US,,0,1
+M06,1,Lindsey R. Baden,lindsey r. baden,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,1,0
+M06,2,Hana M. El Sahly,hana m. el sahly,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,3,Brandon Essink,brandon essink,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,4,Karen Kotloff,karen kotloff,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,5,Sharon Frey,sharon frey,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,6,Rick Novak,rick novak,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,7,David Diemert,david diemert,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,8,Stephen A. Spector,stephen a. spector,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,9,Nadine Rouphael,nadine rouphael,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,10,C. Buddy Creech,c. buddy creech,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,11,John McGettigan,john mcgettigan,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,12,Shishir Khetan,shishir khetan,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,13,Nathan Segall,nathan segall,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,14,Joel Solis,joel solis,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,15,Adam Brosz,adam brosz,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,16,Carlos Fierro,carlos fierro,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,17,Howard Schwartz,howard schwartz,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,18,Kathleen Neuzil,kathleen neuzil,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,19,Lawrence Corey,lawrence corey,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,20,Peter Gilbert,peter gilbert,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,21,Holly Janes,holly janes,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,22,Dean Follmann,dean follmann,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,23,Mary Marovich,mary marovich,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,24,John Mascola,john mascola,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,25,Laura Polakowski,laura polakowski,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,26,Julie Ledgerwood,julie ledgerwood,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,27,Barney S. Graham,barney s. graham,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,28,Hamilton Bennett,hamilton bennett,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,29,Rolando Pajon,rolando pajon,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,30,Conor Knightly,conor knightly,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,31,Brett Leav,brett leav,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,32,Weiping Deng,weiping deng,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,33,Honghong Zhou,honghong zhou,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,34,Shu Han,shu han,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,35,Melanie Ivarsson,melanie ivarsson,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,36,Jacqueline Miller,jacqueline miller,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,0
+M06,37,Tal Zaks,tal zaks,,,"University of Maryland, Baltimore","university of maryland, baltimore",https://openalex.org/I126744593,US,,0,1
+B01,1,M. Stanley Whittingham,m. stanley whittingham,https://openalex.org/A5023061999,,ExxonMobil (United States),exxonmobil (united states),https://openalex.org/I923382979,US,,1,1
+B02,1,Koichi Mizushima,koichi mizushima,https://openalex.org/A5076890372,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,1,0
+B02,2,P. C. Jones,p. c. jones,https://openalex.org/A5110150914,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+B02,3,Philip J. Wiseman,philip j. wiseman,https://openalex.org/A5027778614,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+B02,4,John B. Goodenough,john b. goodenough,https://openalex.org/A5088016695,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,1
+B03,1,J. M. Tarascon,j. m. tarascon,https://openalex.org/A5111563280,,Laboratoire de Réactivité et Chimie des Solides,laboratoire de réactivité et chimie des solides,https://openalex.org/I4210119088,FR,,1,0
+B03,2,Michel Armand,michel armand,https://openalex.org/A5055227491,,Université de Montréal,université de montréal,https://openalex.org/I70931966,CA,,0,1
+B04,1,John B. Goodenough,john b. goodenough,https://openalex.org/A5088016695,,The University of Texas at Austin,the university of texas at austin,https://openalex.org/I86519309,US,,1,0
+B04,2,Kyu‐Sung Park,kyu‐sung park,https://openalex.org/A5055848513,,The University of Texas at Austin,the university of texas at austin,https://openalex.org/I86519309,US,,0,1
+B05,1,Jing Xie,jing xie,https://openalex.org/A5101410203,,Chinese University of Hong Kong,chinese university of hong kong,https://openalex.org/I177725633,HK,,1,0
+B05,2,Yi‐Chun Lu,yi‐chun lu,https://openalex.org/A5002935376,,Chinese University of Hong Kong,chinese university of hong kong,https://openalex.org/I177725633,HK,,0,1
+B06,1,Clare P. Grey,clare p. grey,https://openalex.org/A5088159296,,University of Cambridge,university of cambridge,https://openalex.org/I241749,GB,,1,0
+B06,2,David S. Hall,david s. hall,https://openalex.org/A5012667753,,University of Cambridge,university of cambridge,https://openalex.org/I241749,GB,,0,1
+AI01,1,Anubhav Jain,anubhav jain,https://openalex.org/A5003640520,,Massachusetts Institute of Technology,massachusetts institute of technology,https://openalex.org/I63966007,US,,1,0
+AI01,2,Shyue Ping Ong,shyue ping ong,https://openalex.org/A5002723657,,Massachusetts Institute of Technology,massachusetts institute of technology,https://openalex.org/I63966007,US,,0,0
+AI01,3,Geoffroy Hautier,geoffroy hautier,https://openalex.org/A5027208775,,Massachusetts Institute of Technology,massachusetts institute of technology,https://openalex.org/I63966007,US,,0,0
+AI01,4,Wei Chen,wei chen,https://openalex.org/A5100344385,,Lawrence Berkeley National Laboratory,lawrence berkeley national laboratory,https://openalex.org/I148283060,US,,0,0
+AI01,5,William D. Richards,william d. richards,https://openalex.org/A5109880306,,Massachusetts Institute of Technology,massachusetts institute of technology,https://openalex.org/I63966007,US,,0,0
+AI01,6,Stephen Dacek,stephen dacek,https://openalex.org/A5070799902,,Lawrence Berkeley National Laboratory,lawrence berkeley national laboratory,https://openalex.org/I148283060,US,,0,0
+AI01,7,Shreyas Cholia,shreyas cholia,https://openalex.org/A5060911052,,Massachusetts Institute of Technology,massachusetts institute of technology,https://openalex.org/I63966007,US,,0,0
+AI01,8,Dan Gunter,dan gunter,https://openalex.org/A5027568646,,Lawrence Berkeley National Laboratory,lawrence berkeley national laboratory,https://openalex.org/I148283060,US,,0,0
+AI01,9,David Skinner,david skinner,https://openalex.org/A5012176604,,Lawrence Berkeley National Laboratory,lawrence berkeley national laboratory,https://openalex.org/I148283060,US,,0,0
+AI01,10,Gerbrand Ceder,gerbrand ceder,https://openalex.org/A5014983956,,Lawrence Berkeley National Laboratory,lawrence berkeley national laboratory,https://openalex.org/I148283060,US,,0,0
+AI01,11,Kristin A. Persson,kristin a. persson,https://openalex.org/A5037535334,,Lawrence Berkeley National Laboratory,lawrence berkeley national laboratory,https://openalex.org/I148283060,US,,0,1
+AI02,1,Rampi Ramprasad,rampi ramprasad,https://openalex.org/A5031952600,,University of Connecticut,university of connecticut,https://openalex.org/I140172145,US,,1,0
+AI02,2,Rohit Batra,rohit batra,https://openalex.org/A5003850818,,University of Connecticut,university of connecticut,https://openalex.org/I140172145,US,,0,0
+AI02,3,Ghanshyam Pilania,ghanshyam pilania,https://openalex.org/A5075051974,,Fritz Haber Institute of the Max Planck Society,fritz haber institute of the max planck society,https://openalex.org/I2800875726,DE,,0,0
+AI02,4,Arun Mannodi‐Kanakkithodi,arun mannodi‐kanakkithodi,https://openalex.org/A5032715041,,University of Connecticut,university of connecticut,https://openalex.org/I140172145,US,,0,0
+AI02,5,Chiho Kim,chiho kim,https://openalex.org/A5018939520,,University of Connecticut,university of connecticut,https://openalex.org/I140172145,US,,0,1
+AI03,1,Daniel P. Tabor,daniel p. tabor,https://openalex.org/A5045869108,,Harvard University,harvard university,https://openalex.org/I136199984,US,,1,0
+AI03,2,Loı̈c M. Roch,loı̈c m. roch,https://openalex.org/A5010887205,,Harvard University,harvard university,https://openalex.org/I136199984,US,,0,0
+AI03,3,Semion K. Saikin,semion k. saikin,https://openalex.org/A5091612383,,Harvard University,harvard university,https://openalex.org/I136199984,US,,0,0
+AI03,4,Christoph Kreisbeck,christoph kreisbeck,https://openalex.org/A5061856019,,Harvard University,harvard university,https://openalex.org/I136199984,US,,0,0
+AI03,5,Dennis Sheberla,dennis sheberla,https://openalex.org/A5085298831,,Harvard University,harvard university,https://openalex.org/I136199984,US,,0,0
+AI03,6,Joseph H. Montoya,joseph h. montoya,https://openalex.org/A5073265425,,Lawrence Berkeley National Laboratory,lawrence berkeley national laboratory,https://openalex.org/I148283060,US,,0,0
+AI03,7,Shyam Dwaraknath,shyam dwaraknath,https://openalex.org/A5001088684,,Lawrence Berkeley National Laboratory,lawrence berkeley national laboratory,https://openalex.org/I148283060,US,,0,0
+AI03,8,Muratahan Aykol,muratahan aykol,https://openalex.org/A5005433729,,Toyota Research Institute,toyota research institute,https://openalex.org/I4391768151,,,0,0
+AI03,9,C. Ortiz,c. ortiz,https://openalex.org/A5048074120,,Secretaría de Energía,secretaría de energía,https://openalex.org/I4387155304,,,0,0
+AI03,10,Hermann Tribukait,hermann tribukait,https://openalex.org/A5055941404,,,,,,,0,0
+AI03,11,Carlos Amador‐Bedolla,carlos amador‐bedolla,https://openalex.org/A5038974715,,Universidad Nacional Autónoma de México,universidad nacional autónoma de méxico,https://openalex.org/I8961855,MX,,0,0
+AI03,12,Christoph J. Brabec,christoph j. brabec,https://openalex.org/A5002468615,,Friedrich-Alexander-Universität Erlangen-Nürnberg,friedrich-alexander-universität erlangen-nürnberg,https://openalex.org/I181369854,DE,,0,0
+AI03,13,Benji Maruyama,benji maruyama,https://openalex.org/A5102919383,,Wright-Patterson Air Force Base,wright-patterson air force base,https://openalex.org/I2799950915,US,,0,0
+AI03,14,Kristin A. Persson,kristin a. persson,https://openalex.org/A5037535334,,Lawrence Berkeley National Laboratory,lawrence berkeley national laboratory,https://openalex.org/I148283060,US,,0,0
+AI03,15,Alán Aspuru‐Guzik,alán aspuru‐guzik,https://openalex.org/A5071495561,,Harvard University,harvard university,https://openalex.org/I136199984,US,,0,1
+AI04,1,Artem R. Oganov,artem r. oganov,https://openalex.org/A5027557042,,Skolkovo Institute of Science and Technology,skolkovo institute of science and technology,https://openalex.org/I125989756,RU,,1,0
+AI04,2,Chris J. Pickard,chris j. pickard,https://openalex.org/A5013004499,,Tohoku University,tohoku university,https://openalex.org/I201537933,JP,,0,0
+AI04,3,Qiang Zhu,qiang zhu,https://openalex.org/A5100776456,,"University of Nevada, Las Vegas","university of nevada, las vegas",https://openalex.org/I133999245,US,,0,0
+AI04,4,R. J. Needs,r. j. needs,https://openalex.org/A5022100820,,University of Cambridge,university of cambridge,https://openalex.org/I241749,GB,,0,1
+AI05,1,Changwon Suh,changwon suh,https://openalex.org/A5109204031,,,,,,,1,0
+AI05,2,Clyde Fare,clyde fare,https://openalex.org/A5076567719,,,,,,,0,0
+AI05,3,James A. Warren,james a. warren,https://openalex.org/A5050850401,,,,,,,0,0
+AI05,4,Edward O. Pyzer‐Knapp,edward o. pyzer‐knapp,https://openalex.org/A5084050064,,,,,,,0,1
+AI06,1,Amil Merchant,amil merchant,https://openalex.org/A5026498258,,Google (United States),google (united states),https://openalex.org/I1291425158,US,,1,0
+AI06,2,Simon Batzner,simon batzner,https://openalex.org/A5020136831,,Google (United States),google (united states),https://openalex.org/I1291425158,US,,0,0
+AI06,3,Samuel S. Schoenholz,samuel s. schoenholz,https://openalex.org/A5070645440,,Google (United States),google (united states),https://openalex.org/I1291425158,US,,0,0
+AI06,4,Muratahan Aykol,muratahan aykol,https://openalex.org/A5005433729,,Google (United States),google (united states),https://openalex.org/I1291425158,US,,0,0
+AI06,5,Gowoon Cheon,gowoon cheon,https://openalex.org/A5065808720,,Google (United States),google (united states),https://openalex.org/I1291425158,US,,0,0
+AI06,6,Ekin D. Cubuk,ekin d. cubuk,https://openalex.org/A5065360819,,Google (United States),google (united states),https://openalex.org/I1291425158,US,,0,1
+X001,1,A. H. Castro Neto,a. h. castro neto,https://openalex.org/A5001361375,,Boston University,boston university,https://openalex.org/I111088046,US,,1,0
+X001,2,F. Guinea,f. guinea,https://openalex.org/A5073467817,,Boston University,boston university,https://openalex.org/I111088046,US,,0,0
+X001,3,N. M. R. Peres,n. m. r. peres,https://openalex.org/A5000953435,,Boston University,boston university,https://openalex.org/I111088046,US,,0,0
+X001,4,Kostya S. Novoselov,kostya s. novoselov,https://openalex.org/A5072248970,,Boston University,boston university,https://openalex.org/I111088046,US,,0,0
+X001,5,A. K. Geǐm,a. k. geǐm,https://openalex.org/A5058357018,,Boston University,boston university,https://openalex.org/I111088046,US,,0,1
+X003,1,A. K. Geǐm,a. k. geǐm,https://openalex.org/A5058357018,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,1,1
+X004,1,A. K. Geim,a. k. geim,https://openalex.org/A5063416790,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,1,0
+X004,2,I. V. Grigorieva,i. v. grigorieva,https://openalex.org/A5076577191,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,0,1
+X006,1,Manish Chhowalla,manish chhowalla,https://openalex.org/A5063553796,,"Rutgers, The State University of New Jersey","rutgers, the state university of new jersey",https://openalex.org/I102322142,US,,1,0
+X006,2,Hyeon Suk Shin,hyeon suk shin,https://openalex.org/A5052141994,,Ulsan National Institute of Science and Technology,ulsan national institute of science and technology,https://openalex.org/I48566637,KR,,0,0
+X006,3,Goki Eda,goki eda,https://openalex.org/A5050058017,,National University of Singapore,national university of singapore,https://openalex.org/I165932596,SG,,0,0
+X006,4,Lain‐Jong Li,lain‐jong li,https://openalex.org/A5067948521,,"Institute of Atomic and Molecular Sciences, Academia Sinica","institute of atomic and molecular sciences, academia sinica",https://openalex.org/I4210135784,TW,,0,0
+X006,5,Kian Ping Loh,kian ping loh,https://openalex.org/A5040623340,,National University of Singapore,national university of singapore,https://openalex.org/I165932596,SG,,0,0
+X006,6,Hua Zhang,hua zhang,https://openalex.org/A5100408669,,Nanyang Technological University,nanyang technological university,https://openalex.org/I172675005,SG,,0,1
+X007,1,Branimir Radisavljevic,branimir radisavljevic,https://openalex.org/A5066814117,,École Polytechnique Fédérale de Lausanne,école polytechnique fédérale de lausanne,https://openalex.org/I5124864,CH,,1,0
+X007,2,Aleksandra Rađenović,aleksandra rađenović,https://openalex.org/A5052978556,,École Polytechnique Fédérale de Lausanne,école polytechnique fédérale de lausanne,https://openalex.org/I5124864,CH,,0,0
+X007,3,Jacopo Brivio,jacopo brivio,https://openalex.org/A5082948818,,École Polytechnique Fédérale de Lausanne,école polytechnique fédérale de lausanne,https://openalex.org/I5124864,CH,,0,0
+X007,4,Valentina Giacometti,valentina giacometti,https://openalex.org/A5049350274,,École Polytechnique Fédérale de Lausanne,école polytechnique fédérale de lausanne,https://openalex.org/I5124864,CH,,0,0
+X007,5,András Kis,andrás kis,https://openalex.org/A5026176713,,École Polytechnique Fédérale de Lausanne,école polytechnique fédérale de lausanne,https://openalex.org/I5124864,CH,,0,1
+X008,1,Alexander A. Balandin,alexander a. balandin,https://openalex.org/A5075533015,,"University of California, Riverside","university of california, riverside",https://openalex.org/I103635307,US,,1,0
+X008,2,Suchismita Ghosh,suchismita ghosh,https://openalex.org/A5100994431,,"University of California, Riverside","university of california, riverside",https://openalex.org/I103635307,US,,0,0
+X008,3,Wenzhong Bao,wenzhong bao,https://openalex.org/A5084509449,,"University of California, Riverside","university of california, riverside",https://openalex.org/I103635307,US,,0,0
+X008,4,Irene Calizo,irene calizo,https://openalex.org/A5066625189,,"University of California, Riverside","university of california, riverside",https://openalex.org/I103635307,US,,0,0
+X008,5,Desalegne Teweldebrhan,desalegne teweldebrhan,https://openalex.org/A5045095815,,"University of California, Riverside","university of california, riverside",https://openalex.org/I103635307,US,,0,0
+X008,6,Feng Miao,feng miao,https://openalex.org/A5045298175,,"University of California, Riverside","university of california, riverside",https://openalex.org/I103635307,US,,0,0
+X008,7,Chun Ning Lau,chun ning lau,https://openalex.org/A5021023624,,"University of California, Riverside","university of california, riverside",https://openalex.org/I103635307,US,,0,1
+X009,1,Roman Wölfel,roman wölfel,https://openalex.org/A5036528913,,Universität der Bundeswehr München,universität der bundeswehr münchen,https://openalex.org/I40527276,DE,,1,0
+X009,2,Victor M. Corman,victor m. corman,https://openalex.org/A5073782617,,Charité - Universitätsmedizin Berlin,charité - universitätsmedizin berlin,https://openalex.org/I7877124,DE,,0,0
+X009,3,Wolfgang Guggemos,wolfgang guggemos,https://openalex.org/A5040431441,,München Klinik Schwabing,münchen klinik schwabing,https://openalex.org/I4210091445,DE,,0,0
+X009,4,Michael Seilmaier,michael seilmaier,https://openalex.org/A5021314533,,München Klinik Schwabing,münchen klinik schwabing,https://openalex.org/I4210091445,DE,,0,0
+X009,5,Sabine Zange,sabine zange,https://openalex.org/A5032254909,,Universität der Bundeswehr München,universität der bundeswehr münchen,https://openalex.org/I40527276,DE,,0,0
+X009,6,Marcel A. Müller,marcel a. müller,https://openalex.org/A5109246066,,Charité - Universitätsmedizin Berlin,charité - universitätsmedizin berlin,https://openalex.org/I7877124,DE,,0,0
+X009,7,Daniela Niemeyer,daniela niemeyer,https://openalex.org/A5038278924,,Charité - Universitätsmedizin Berlin,charité - universitätsmedizin berlin,https://openalex.org/I7877124,DE,,0,0
+X009,8,Terry C. Jones,terry c. jones,https://openalex.org/A5037157567,,University of Cambridge,university of cambridge,https://openalex.org/I241749,GB,,0,0
+X009,9,Patrick Vollmar,patrick vollmar,https://openalex.org/A5112510369,,Universität der Bundeswehr München,universität der bundeswehr münchen,https://openalex.org/I40527276,DE,,0,0
+X009,10,Camilla Rothe,camilla rothe,https://openalex.org/A5112668923,,LMU Klinikum,lmu klinikum,https://openalex.org/I3018771216,DE,,0,0
+X009,11,Michael Höelscher,michael höelscher,https://openalex.org/A5037708996,,LMU Klinikum,lmu klinikum,https://openalex.org/I3018771216,DE,,0,0
+X009,12,Tobias Bleicker,tobias bleicker,https://openalex.org/A5072413471,,Charité - Universitätsmedizin Berlin,charité - universitätsmedizin berlin,https://openalex.org/I7877124,DE,,0,0
+X009,13,Sebastian Brünink,sebastian brünink,https://openalex.org/A5034667821,,Charité - Universitätsmedizin Berlin,charité - universitätsmedizin berlin,https://openalex.org/I7877124,DE,,0,0
+X009,14,Julia Schneider,julia schneider,https://openalex.org/A5111952224,,Charité - Universitätsmedizin Berlin,charité - universitätsmedizin berlin,https://openalex.org/I7877124,DE,,0,0
+X009,15,Rosina Ehmann,rosina ehmann,https://openalex.org/A5012873122,,Universität der Bundeswehr München,universität der bundeswehr münchen,https://openalex.org/I40527276,DE,,0,0
+X009,16,Katrin Zwirglmaier,katrin zwirglmaier,https://openalex.org/A5029580709,,Universität der Bundeswehr München,universität der bundeswehr münchen,https://openalex.org/I40527276,DE,,0,0
+X009,17,Christian Drosten,christian drosten,https://openalex.org/A5011461272,,Charité - Universitätsmedizin Berlin,charité - universitätsmedizin berlin,https://openalex.org/I7877124,DE,,0,0
+X009,18,Clemens‐Martin Wendtner,clemens‐martin wendtner,https://openalex.org/A5018804552,,München Klinik Schwabing,münchen klinik schwabing,https://openalex.org/I4210091445,DE,,0,1
+X010,1,Marı́a Yáñez-Mó,marı́a yáñez-mó,https://openalex.org/A5035093031,,Universidad Autónoma de Madrid,universidad autónoma de madrid,https://openalex.org/I63634437,ES,,1,0
+X010,2,Pia Siljander,pia siljander,https://openalex.org/A5011053615,,University of Helsinki,university of helsinki,https://openalex.org/I133731052,FI,,0,0
+X010,3,Zoraida Andreu,zoraida andreu,https://openalex.org/A5006930013,,Hospital Universitario Santa Cristina,hospital universitario santa cristina,https://openalex.org/I4210103870,ES,,0,0
+X010,4,Apolonija Bedina Zavec,apolonija bedina zavec,https://openalex.org/A5072142431,,National Institute of Chemistry,national institute of chemistry,https://openalex.org/I4210152560,SI,,0,0
+X010,5,Francesc E. Borràs,francesc e. borràs,https://openalex.org/A5041562886,,Institut d'Investigació en Ciències de la Salut Germans Trias i Pujol,institut d'investigació en ciències de la salut germans trias i pujol,https://openalex.org/I4210137002,ES,,0,0
+X010,6,Edit I. Buzás,edit i. buzás,https://openalex.org/A5086107375,,Semmelweis University,semmelweis university,https://openalex.org/I101202996,HU,,0,0
+X010,7,Krisztina Buzás,krisztina buzás,https://openalex.org/A5022275698,,Hungarian Academy of Sciences,hungarian academy of sciences,https://openalex.org/I7597260,HU,,0,0
+X010,8,Enriqueta Casal,enriqueta casal,https://openalex.org/A5032476075,,CIC bioGUNE,cic biogune,https://openalex.org/I4210112728,ES,,0,0
+X010,9,Francesco Cappello,francesco cappello,https://openalex.org/A5064251516,,University of Palermo,university of palermo,https://openalex.org/I900890020,IT,,0,0
+X010,10,Joana Carvalho,joana carvalho,https://openalex.org/A5003154361,,Universidade do Porto,universidade do porto,https://openalex.org/I182534213,PT,,0,0
+X010,11,Eva Colás,eva colás,https://openalex.org/A5008533017,,Universitat Autònoma de Barcelona,universitat autònoma de barcelona,https://openalex.org/I123044942,ES,,0,0
+X010,12,Anabela Cordeiro‐da‐Silva,anabela cordeiro‐da‐silva,https://openalex.org/A5080872827,,Universidade do Porto,universidade do porto,https://openalex.org/I182534213,PT,,0,0
+X010,13,Stefano Fais,stefano fais,https://openalex.org/A5008077481,,Istituto Superiore di Sanità,istituto superiore di sanità,https://openalex.org/I27897274,IT,,0,0
+X010,14,Juan Manuel Falcón‐Pérez,juan manuel falcón‐pérez,https://openalex.org/A5054735287,,CIC bioGUNE,cic biogune,https://openalex.org/I4210112728,ES,,0,0
+X010,15,Irene M. Ghobrial,irene m. ghobrial,https://openalex.org/A5023152679,,Dana-Farber Cancer Institute,dana-farber cancer institute,https://openalex.org/I4210117453,US,,0,0
+X010,16,Bernd Giebel,bernd giebel,https://openalex.org/A5031009228,,University of Duisburg-Essen,university of duisburg-essen,https://openalex.org/I62318514,DE,,0,0
+X010,17,Mario Gimona,mario gimona,https://openalex.org/A5062521086,,Salzburger Landeskliniken,salzburger landeskliniken,https://openalex.org/I4210141866,AT,,0,0
+X010,18,Michael W. Graner,michael w. graner,https://openalex.org/A5010187620,,University of Colorado Denver,university of colorado denver,https://openalex.org/I921990950,US,,0,0
+X010,19,İhsan Gürsel,i̇hsan gürsel,https://openalex.org/A5045479717,,Bilkent University,bilkent university,https://openalex.org/I168864056,TR,,0,0
+X010,20,Mayda Gürsel,mayda gürsel,https://openalex.org/A5027443646,,Middle East Technical University,middle east technical university,https://openalex.org/I201799495,TR,,0,0
+X010,21,Niels H. H. Heegaard,niels h. h. heegaard,https://openalex.org/A5108359359,,Statens Serum Institut,statens serum institut,https://openalex.org/I101527212,DK,,0,0
+X010,22,An Hendrix,an hendrix,https://openalex.org/A5075264102,,Cancer Research Institute Ghent,cancer research institute ghent,https://openalex.org/I4210118715,BE,,0,0
+X010,23,Peter Kierulf,peter kierulf,https://openalex.org/A5083337086,,Oslo University Hospital,oslo university hospital,https://openalex.org/I1281400175,NO,,0,0
+X010,24,Katsutoshi Kokubun,katsutoshi kokubun,https://openalex.org/A5091281426,,Dana-Farber Cancer Institute,dana-farber cancer institute,https://openalex.org/I4210117453,US,,0,0
+X010,25,Maja Kosanović,maja kosanović,https://openalex.org/A5018798934,,University of Belgrade,university of belgrade,https://openalex.org/I4068193,RS,,0,0
+X010,26,Veronika Kralj‐Iglič,veronika kralj‐iglič,https://openalex.org/A5008022751,,University of Ljubljana,university of ljubljana,https://openalex.org/I153976015,SI,,0,0
+X010,27,Eva‐Maria Krämer‐Albers,eva‐maria krämer‐albers,https://openalex.org/A5060118221,,Johannes Gutenberg University Mainz,johannes gutenberg university mainz,https://openalex.org/I197323543,DE,,0,0
+X010,28,Saara Laitinen,saara laitinen,https://openalex.org/A5054141328,,Finnish Red Cross,finnish red cross,https://openalex.org/I2801434414,FI,,0,0
+X010,29,Cecilia Lässer,cecilia lässer,https://openalex.org/A5072739191,,University of Gothenburg,university of gothenburg,https://openalex.org/I881427289,SE,,0,0
+X010,30,Thomas Lener,thomas lener,https://openalex.org/A5035064326,,Paracelsus Medical University,paracelsus medical university,https://openalex.org/I27945538,AT,,0,0
+X010,31,Erzsébet Ligeti,erzsébet ligeti,https://openalex.org/A5023653704,,Semmelweis University,semmelweis university,https://openalex.org/I101202996,HU,,0,0
+X010,32,Aija Linē,aija linē,https://openalex.org/A5001115344,,Latvian Biomedical Research and Study Centre,latvian biomedical research and study centre,https://openalex.org/I141777705,LV,,0,0
+X010,33,Georg Lipps,georg lipps,https://openalex.org/A5039594754,,FHNW University of Applied Sciences and Arts,fhnw university of applied sciences and arts,https://openalex.org/I2972652528,CH,,0,0
+X010,34,Alicia Llorente,alicia llorente,https://openalex.org/A5047949591,,Oslo University Hospital,oslo university hospital,https://openalex.org/I1281400175,NO,,0,0
+X010,35,Jan Lötvall,jan lötvall,https://openalex.org/A5001571542,,University of Gothenburg,university of gothenburg,https://openalex.org/I881427289,SE,,0,0
+X010,36,Mateja Manček‐Keber,mateja manček‐keber,https://openalex.org/A5108076035,,National Institute of Chemistry,national institute of chemistry,https://openalex.org/I4210152560,SI,,0,0
+X010,37,Antonio Marcilla,antonio marcilla,https://openalex.org/A5090728771,,Universitat de València,universitat de valència,https://openalex.org/I16097986,ES,,0,0
+X010,38,Marı́a Mittelbrunn,marı́a mittelbrunn,https://openalex.org/A5032075495,,Spanish National Centre for Cardiovascular Research,spanish national centre for cardiovascular research,https://openalex.org/I2809107791,ES,,0,0
+X010,39,Irina Nazarenko,irina nazarenko,https://openalex.org/A5045031133,,University of Freiburg,university of freiburg,https://openalex.org/I161046081,DE,,0,0
+X010,40,Esther N. M. Nolte‐‘t Hoen,esther n. m. nolte‐‘t hoen,https://openalex.org/A5051288617,,Utrecht University,utrecht university,https://openalex.org/I193662353,NL,,0,0
+X010,41,Tuula A. Nyman,tuula a. nyman,https://openalex.org/A5071351094,,University of Helsinki,university of helsinki,https://openalex.org/I133731052,FI,,0,0
+X010,42,Lorraine O’Driscoll,lorraine o’driscoll,https://openalex.org/A5025907836,,Trinity College Dublin,trinity college dublin,https://openalex.org/I205274468,IE,,0,0
+X010,43,Mireia Oliván,mireia oliván,https://openalex.org/A5012466556,,Universitat Autònoma de Barcelona,universitat autònoma de barcelona,https://openalex.org/I123044942,ES,,0,0
+X010,44,Carla Oliveíra,carla oliveíra,https://openalex.org/A5064854472,,"i3S - Instituto de Investigação e Inovação em Saúde, Universidade do Porto","i3s - instituto de investigação e inovação em saúde, universidade do porto",https://openalex.org/I4210158732,PT,,0,0
+X010,45,Éva Pállinger,éva pállinger,https://openalex.org/A5069889713,,Semmelweis University,semmelweis university,https://openalex.org/I101202996,HU,,0,0
+X010,46,Hernando A. del Portillo,hernando a. del portillo,https://openalex.org/A5062896436,,Institució Catalana de Recerca i Estudis Avançats,institució catalana de recerca i estudis avançats,https://openalex.org/I11932220,ES,,0,0
+X010,47,Jaume Reventós,jaume reventós,https://openalex.org/A5111992696,,Universitat Autònoma de Barcelona,universitat autònoma de barcelona,https://openalex.org/I123044942,ES,,0,0
+X010,48,Marina Rigau,marina rigau,https://openalex.org/A5068868892,,Universitat Autònoma de Barcelona,universitat autònoma de barcelona,https://openalex.org/I123044942,ES,,0,0
+X010,49,Eva Rohde,eva rohde,https://openalex.org/A5024617009,,Salzburger Landeskliniken,salzburger landeskliniken,https://openalex.org/I4210141866,AT,,0,0
+X010,50,Marei Sammar,marei sammar,https://openalex.org/A5013157063,,ORT Braude College,ort braude college,https://openalex.org/I231622532,IL,,0,0
+X010,51,Francisco Sánchez‐Madrid,francisco sánchez‐madrid,https://openalex.org/A5006841984,,Spanish National Centre for Cardiovascular Research,spanish national centre for cardiovascular research,https://openalex.org/I2809107791,ES,,0,0
+X010,52,Nuno Santarém,nuno santarém,https://openalex.org/A5005943895,,Universidade do Porto,universidade do porto,https://openalex.org/I182534213,PT,,0,0
+X010,53,Katharina Schallmoser,katharina schallmoser,https://openalex.org/A5029625483,,Salzburger Landeskliniken,salzburger landeskliniken,https://openalex.org/I4210141866,AT,,0,0
+X010,54,Marie S. Ostenfeld,marie s. ostenfeld,https://openalex.org/A5090694433,,Aarhus University Hospital,aarhus university hospital,https://openalex.org/I2802335433,DK,,0,0
+X010,55,Willem Stoorvogel,willem stoorvogel,https://openalex.org/A5062040060,,Utrecht University,utrecht university,https://openalex.org/I193662353,NL,,0,0
+X010,56,Roman Štukelj,roman štukelj,https://openalex.org/A5035868471,,University of Ljubljana,university of ljubljana,https://openalex.org/I153976015,SI,,0,0
+X010,57,Susanne G. van der Grein,susanne g. van der grein,https://openalex.org/A5044264235,,Utrecht University,utrecht university,https://openalex.org/I193662353,NL,,0,0
+X010,58,M. Helena Vasconcelos,m. helena vasconcelos,https://openalex.org/A5040669857,,"i3S - Instituto de Investigação e Inovação em Saúde, Universidade do Porto","i3s - instituto de investigação e inovação em saúde, universidade do porto",https://openalex.org/I4210158732,PT,,0,0
+X010,59,Marca H. M. Wauben,marca h. m. wauben,https://openalex.org/A5054159214,,Utrecht University,utrecht university,https://openalex.org/I193662353,NL,,0,0
+X010,60,Olivier De Wever,olivier de wever,https://openalex.org/A5034687681,,Ghent University Hospital,ghent university hospital,https://openalex.org/I2801227569,BE,,0,1
+X011,1,Merryn Voysey,merryn voysey,https://openalex.org/A5103941789,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,1,0
+X011,2,Sue Ann Costa Clemens,sue ann costa clemens,https://openalex.org/A5051070985,,University of Siena,university of siena,https://openalex.org/I102064193,IT,,0,0
+X011,3,Shabir A. Madhi,shabir a. madhi,https://openalex.org/A5071188493,,South African Medical Research Council,south african medical research council,https://openalex.org/I10947320,ZA,,0,0
+X011,4,Lily Yin Weckx,lily yin weckx,https://openalex.org/A5011527812,,Universidade Federal de São Paulo,universidade federal de são paulo,https://openalex.org/I88273585,BR,,0,0
+X011,5,Pedro M. Folegatti,pedro m. folegatti,https://openalex.org/A5065247344,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,6,Parvinder K. Aley,parvinder k. aley,https://openalex.org/A5038939804,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,7,Brian Angus,brian angus,https://openalex.org/A5006623516,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,8,Vicky L. Baillie,vicky l. baillie,https://openalex.org/A5042576562,,University of the Witwatersrand,university of the witwatersrand,https://openalex.org/I192619145,ZA,,0,0
+X011,9,Shaun Barnabas,shaun barnabas,https://openalex.org/A5039855616,,Stellenbosch University,stellenbosch university,https://openalex.org/I26092322,ZA,,0,0
+X011,10,Qasim Bhorat,qasim bhorat,https://openalex.org/A5050469852,,Soweto CTC,soweto ctc,https://openalex.org/I4210128245,ZA,,0,0
+X011,11,Sagida Bibi,sagida bibi,https://openalex.org/A5067034561,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,12,Carmen Briner,carmen briner,https://openalex.org/A5033561652,,University of the Witwatersrand,university of the witwatersrand,https://openalex.org/I192619145,ZA,,0,0
+X011,13,Paola Cicconi,paola cicconi,https://openalex.org/A5028821098,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,14,Andrea M. Collins,andrea m. collins,https://openalex.org/A5043115626,,Liverpool School of Tropical Medicine,liverpool school of tropical medicine,https://openalex.org/I194839184,GB,,0,0
+X011,15,Rachel Colin-Jones,rachel colin-jones,https://openalex.org/A5044374911,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,16,Clare Cutland,clare cutland,https://openalex.org/A5084656066,,University of the Witwatersrand,university of the witwatersrand,https://openalex.org/I192619145,ZA,,0,0
+X011,17,Thomas C. Darton,thomas c. darton,https://openalex.org/A5023032597,,Sheffield Teaching Hospitals NHS Foundation Trust,sheffield teaching hospitals nhs foundation trust,https://openalex.org/I4210102902,GB,,0,0
+X011,18,Keertan Dheda,keertan dheda,https://openalex.org/A5056139536,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,19,C.J. Duncan,c.j. duncan,https://openalex.org/A5077123406,,Newcastle upon Tyne Hospitals NHS Foundation Trust,newcastle upon tyne hospitals nhs foundation trust,https://openalex.org/I2801663869,GB,,0,0
+X011,20,Katherine R. W. Emary,katherine r. w. emary,https://openalex.org/A5059374302,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,21,Katie Ewer,katie ewer,https://openalex.org/A5033735799,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,22,Lee Fairlie,lee fairlie,https://openalex.org/A5090830881,,University of the Witwatersrand,university of the witwatersrand,https://openalex.org/I192619145,ZA,,0,0
+X011,23,Saul N. Faust,saul n. faust,https://openalex.org/A5073745658,,University Hospital Southampton NHS Foundation Trust,university hospital southampton nhs foundation trust,https://openalex.org/I2802965805,GB,,0,0
+X011,24,Shuo Feng,shuo feng,https://openalex.org/A5013366770,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,25,Daniela M. Ferreira,daniela m. ferreira,https://openalex.org/A5041926196,,Liverpool School of Tropical Medicine,liverpool school of tropical medicine,https://openalex.org/I194839184,GB,,0,0
+X011,26,Adam Finn,adam finn,https://openalex.org/A5034393834,,University Hospitals Bristol NHS Foundation Trust,university hospitals bristol nhs foundation trust,https://openalex.org/I2800789647,GB,,0,0
+X011,27,Anna L. Goodman,anna l. goodman,https://openalex.org/A5023735316,,St Thomas' Hospital,st thomas' hospital,https://openalex.org/I1324925910,GB,,0,0
+X011,28,Catherine Green,catherine green,https://openalex.org/A5047085385,,University Hospitals Birmingham NHS Foundation Trust,university hospitals birmingham nhs foundation trust,https://openalex.org/I1308923049,GB,,0,0
+X011,29,Christopher Green,christopher green,https://openalex.org/A5100783055,,University Hospitals Birmingham NHS Foundation Trust,university hospitals birmingham nhs foundation trust,https://openalex.org/I1308923049,GB,,0,0
+X011,30,Paul T. Heath,paul t. heath,https://openalex.org/A5016489221,,"St George's, University of London","st george's, university of london",https://openalex.org/I165862685,GB,,0,0
+X011,31,Catherine Hill,catherine hill,https://openalex.org/A5060254160,,University of the Witwatersrand,university of the witwatersrand,https://openalex.org/I192619145,ZA,,0,0
+X011,32,Helen Hill,helen hill,https://openalex.org/A5008728042,,Liverpool School of Tropical Medicine,liverpool school of tropical medicine,https://openalex.org/I194839184,GB,,0,0
+X011,33,Ian Hirsch,ian hirsch,https://openalex.org/A5004267401,,AstraZeneca (United Kingdom),astrazeneca (united kingdom),https://openalex.org/I105036370,GB,,0,0
+X011,34,Susanne H. Hodgson,susanne h. hodgson,https://openalex.org/A5066148389,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,35,Alane Izu,alane izu,https://openalex.org/A5034824609,,Right to Care,right to care,https://openalex.org/I4210159080,ZA,,0,0
+X011,36,Susan Jackson,susan jackson,https://openalex.org/A5048219414,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,37,Daniel Jenkin,daniel jenkin,https://openalex.org/A5050591423,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,38,Carina C. D. Joe,carina c. d. joe,https://openalex.org/A5023652131,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,39,Simon Kerridge,simon kerridge,https://openalex.org/A5067020030,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,40,Anthonet Koen,anthonet koen,https://openalex.org/A5134451411,,Right to Care,right to care,https://openalex.org/I4210159080,ZA,,0,0
+X011,41,Gaurav Kwatra,gaurav kwatra,https://openalex.org/A5012714706,,University of the Witwatersrand,university of the witwatersrand,https://openalex.org/I192619145,ZA,,0,0
+X011,42,Rajeka Lazarus,rajeka lazarus,https://openalex.org/A5001510635,,North Bristol NHS Trust,north bristol nhs trust,https://openalex.org/I1307034911,GB,,0,0
+X011,43,Alison M. Lawrie,alison m. lawrie,https://openalex.org/A5038203672,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,44,Alice Lelliott,alice lelliott,https://openalex.org/A5015764985,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,45,Vincenzo Libri,vincenzo libri,https://openalex.org/A5007933241,,UCL Biomedical Research Centre,ucl biomedical research centre,https://openalex.org/I4210138523,GB,,0,0
+X011,46,Patrick Lillie,patrick lillie,https://openalex.org/A5087255374,,University of Hull,university of hull,https://openalex.org/I191240316,GB,,0,0
+X011,47,Raburn M. Mallory,raburn m. mallory,https://openalex.org/A5023414888,,AstraZeneca (United Kingdom),astrazeneca (united kingdom),https://openalex.org/I105036370,GB,,0,0
+X011,48,Ana Verena Almeida Mendes,ana verena almeida mendes,https://openalex.org/A5103198061,,Escola Bahiana de Medicina e Saúde Pública,escola bahiana de medicina e saúde pública,https://openalex.org/I132950312,BR,,0,0
+X011,49,Eveline Pı́polo Milan,eveline pı́polo milan,https://openalex.org/A5000492094,,Universidade Federal do Rio Grande do Norte,universidade federal do rio grande do norte,https://openalex.org/I35046152,BR,,0,0
+X011,50,Angela M. Minassian,angela m. minassian,https://openalex.org/A5058015714,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,51,Alastair McGregor,alastair mcgregor,https://openalex.org/A5111915665,,London North West Healthcare NHS Trust,london north west healthcare nhs trust,https://openalex.org/I2800484787,GB,,0,0
+X011,52,Hazel Morrison,hazel morrison,https://openalex.org/A5112481129,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,53,Yama F Mujadidi,yama f mujadidi,https://openalex.org/A5005979486,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,54,Anusha Nana,anusha nana,https://openalex.org/A5066588152,,University of the Witwatersrand,university of the witwatersrand,https://openalex.org/I192619145,ZA,,0,0
+X011,55,Peter O’Reilly,peter o’reilly,https://openalex.org/A5070807360,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,56,Sherman D. Padayachee,sherman d. padayachee,https://openalex.org/A5081353446,,Setshaba Research Centre,setshaba research centre,https://openalex.org/I4210154611,ZA,,0,0
+X011,57,Ana Maria Pittella,ana maria pittella,https://openalex.org/A5024802180,,Universidade Unigranrio,universidade unigranrio,https://openalex.org/I3019930557,BR,,0,0
+X011,58,Emma Plested,emma plested,https://openalex.org/A5108127671,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,59,Katrina M. Pollock,katrina m. pollock,https://openalex.org/A5077353929,,NIHR Imperial Biomedical Research Centre,nihr imperial biomedical research centre,https://openalex.org/I4210109636,GB,,0,0
+X011,60,Maheshi Ramasamy,maheshi ramasamy,https://openalex.org/A5001707406,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,61,Sarah Rhead,sarah rhead,https://openalex.org/A5048680464,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,62,Alexandre Vargas Schwarzbold,alexandre vargas schwarzbold,https://openalex.org/A5077659496,,Universidade Federal de Santa Maria,universidade federal de santa maria,https://openalex.org/I33501960,BR,,0,0
+X011,63,Nisha Singh,nisha singh,https://openalex.org/A5066966667,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,64,Darren Smith,darren smith,https://openalex.org/A5044415887,,University of Glasgow,university of glasgow,https://openalex.org/I7882870,GB,,0,0
+X011,65,Rinn Song,rinn song,https://openalex.org/A5112630331,,Boston Children's Hospital,boston children's hospital,https://openalex.org/I1288882113,US,,0,0
+X011,66,Matthew D. Snape,matthew d. snape,https://openalex.org/A5030730584,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,67,Eduardo Sprinz,eduardo sprinz,https://openalex.org/A5019989906,,Universidade Federal do Rio Grande do Sul,universidade federal do rio grande do sul,https://openalex.org/I130442723,BR,,0,0
+X011,68,Rebecca Sutherland,rebecca sutherland,https://openalex.org/A5073128317,,Western General Hospital,western general hospital,https://openalex.org/I2800150677,GB,,0,0
+X011,69,Richard Tarrant,richard tarrant,https://openalex.org/A5030265681,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,70,Emma C. Thomson,emma c. thomson,https://openalex.org/A5001065613,,MRC University of Glasgow Centre for Virus Research,mrc university of glasgow centre for virus research,https://openalex.org/I4210146449,GB,,0,0
+X011,71,M. Estée Török,m. estée török,https://openalex.org/A5016710242,,University of Cambridge,university of cambridge,https://openalex.org/I241749,GB,,0,0
+X011,72,Mark Toshner,mark toshner,https://openalex.org/A5040443453,,Papworth Hospital NHS Foundation Trust,papworth hospital nhs foundation trust,https://openalex.org/I4210104974,GB,,0,0
+X011,73,David P. J. Turner,david p. j. turner,https://openalex.org/A5089550105,,Nottingham University Hospitals NHS Trust,nottingham university hospitals nhs trust,https://openalex.org/I1334287468,GB,,0,0
+X011,74,Johan Vekemans,johan vekemans,https://openalex.org/A5051476386,,AstraZeneca (United Kingdom),astrazeneca (united kingdom),https://openalex.org/I105036370,GB,,0,0
+X011,75,Tonya Villafana,tonya villafana,https://openalex.org/A5091048034,,AstraZeneca (United Kingdom),astrazeneca (united kingdom),https://openalex.org/I105036370,GB,,0,0
+X011,76,Marion Watson,marion watson,https://openalex.org/A5016533291,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,77,Christopher J. Williams,christopher j. williams,https://openalex.org/A5043336341,,Aneurin Bevan University Health Board,aneurin bevan university health board,https://openalex.org/I2802109268,GB,,0,0
+X011,78,Alexander D. Douglas,alexander d. douglas,https://openalex.org/A5064651300,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,79,Adrian V. S. Hill,adrian v. s. hill,https://openalex.org/A5037138357,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,80,Teresa Lambe,teresa lambe,https://openalex.org/A5000793343,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,81,Sarah C. Gilbert,sarah c. gilbert,https://openalex.org/A5057807377,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,82,Andrew J. Pollard,andrew j. pollard,https://openalex.org/A5065914659,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,83,Marites Aban,marites aban,https://openalex.org/A5045341721,,,,,,,0,0
+X011,84,Fatola Abayomi,fatola abayomi,https://openalex.org/A5036473038,,,,,,,0,0
+X011,85,Kushala W.M. Abeyskera,kushala w.m. abeyskera,https://openalex.org/A5110729445,,,,,,,0,0
+X011,86,Jeremy Aboagye,jeremy aboagye,https://openalex.org/A5108811976,,,,,,,0,0
+X011,87,Matthew Adam,matthew adam,https://openalex.org/A5020778241,,,,,,,0,0
+X011,88,Kirsty Adams,kirsty adams,https://openalex.org/A5072917765,,,,,,,0,0
+X011,89,James P. Adamson,james p. adamson,https://openalex.org/A5072460991,,,,,,,0,0
+X011,90,Yemi Adelaja,yemi adelaja,https://openalex.org/A5036130133,,,,,,,0,0
+X011,91,Gbadebo Adewetan,gbadebo adewetan,https://openalex.org/A5030895059,,,,,,,0,0
+X011,92,Syed Adlou,syed adlou,https://openalex.org/A5003388309,,,,,,,0,0
+X011,93,Khatija Ahmed,khatija ahmed,https://openalex.org/A5071372315,,,,,,,0,0
+X011,94,Yasmeen Akhalwaya,yasmeen akhalwaya,https://openalex.org/A5045429973,,,,,,,0,0
+X011,95,Saajida Akhalwaya,saajida akhalwaya,https://openalex.org/A5110729446,,,,,,,0,0
+X011,96,Andrew Alcock,andrew alcock,https://openalex.org/A5112590068,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,97,Aabidah Ali,aabidah ali,https://openalex.org/A5109499352,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,98,Elizabeth Allen,elizabeth allen,https://openalex.org/A5076074794,,,,,,,0,0
+X011,99,Lauren Allen,lauren allen,https://openalex.org/A5012996306,,,,,,,0,0
+X011,100,Thamires C. D. S. C Almeida,thamires c. d. s. c almeida,https://openalex.org/A5106172233,,,,,,,0,0
+X011,101,Mariana Alves,mariana alves,https://openalex.org/A5112840939,,,,,,,0,0
+X011,102,Fábio Ferreira Amorim,fábio ferreira amorim,https://openalex.org/A5004361219,,,,,,,0,0
+X011,103,Foteini Andritsou,foteini andritsou,https://openalex.org/A5002752274,,,,,,,0,0
+X011,104,Rachel Anslow,rachel anslow,https://openalex.org/A5008976822,,,,,,,0,0
+X011,105,Matthew Appleby,matthew appleby,https://openalex.org/A5090252124,,,,,,,0,0
+X011,106,Edward H. Arbe-Barnes,edward h. arbe-barnes,https://openalex.org/A5009025643,,,,,,,0,0
+X011,107,Mark P. Ariaans,mark p. ariaans,https://openalex.org/A5081579448,,,,,,,0,0
+X011,108,Beatriz Arns,beatriz arns,https://openalex.org/A5091566161,,,,,,,0,0
+X011,109,Laiana Arruda,laiana arruda,https://openalex.org/A5060975681,,,,,,,0,0
+X011,110,Paula De Almeida Azi,paula de almeida azi,https://openalex.org/A5097472899,,,,,,,0,0
+X011,111,Lorena Azi,lorena azi,https://openalex.org/A5097472900,,,,,,,0,0
+X011,112,Gavin Babbage,gavin babbage,https://openalex.org/A5018537669,,,,,,,0,0
+X011,113,Catherine Bailey,catherine bailey,https://openalex.org/A5085095752,,,,,,,0,0
+X011,114,Kenneth F. Baker,kenneth f. baker,https://openalex.org/A5011005608,,,,,,,0,0
+X011,115,Megan Baker,megan baker,https://openalex.org/A5113521220,,,,,,,0,0
+X011,116,Natalie Baker,natalie baker,https://openalex.org/A5073129828,,,,,,,0,0
+X011,117,Philip Baker,philip baker,https://openalex.org/A5009650288,,,,,,,0,0
+X011,118,Lisa Baldwin,lisa baldwin,https://openalex.org/A5066718187,,,,,,,0,0
+X011,119,Ioana Baleanu,ioana baleanu,https://openalex.org/A5075120353,,,,,,,0,0
+X011,120,Danieli Bandeira,danieli bandeira,https://openalex.org/A5018440655,,,,,,,0,0
+X011,121,Anna Bara,anna bara,https://openalex.org/A5108822595,,,,,,,0,0
+X011,122,Marcella A.S. Barbosa,marcella a.s. barbosa,https://openalex.org/A5110729435,,,,,,,0,0
+X011,123,Debbie Barker,debbie barker,https://openalex.org/A5060095504,,,,,,,0,0
+X011,124,Gavin Barlow,gavin barlow,https://openalex.org/A5087716379,,,,,,,0,0
+X011,125,Eleanor Barnes,eleanor barnes,https://openalex.org/A5029367587,,,,,,,0,0
+X011,126,Andrew Barr,andrew barr,https://openalex.org/A5037102255,,,,,,,0,0
+X011,127,Jordan R. Barrett,jordan r. barrett,https://openalex.org/A5029322203,,,,,,,0,0
+X011,128,Jessica Barrett,jessica barrett,https://openalex.org/A5088664617,,,,,,,0,0
+X011,129,Louise Bates,louise bates,https://openalex.org/A5061227118,,,,,,,0,0
+X011,130,Alexander Batten,alexander batten,https://openalex.org/A5072996384,,,,,,,0,0
+X011,131,Kirsten Beadon,kirsten beadon,https://openalex.org/A5039160195,,,,,,,0,0
+X011,132,Emily Beales,emily beales,https://openalex.org/A5067198330,,,,,,,0,0
+X011,133,Rebecca Beckley,rebecca beckley,https://openalex.org/A5006830335,,,,,,,0,0
+X011,134,Sandra Belij‐Rammerstorfer,sandra belij‐rammerstorfer,https://openalex.org/A5076213504,,,,,,,0,0
+X011,135,Jonathan Bell,jonathan bell,https://openalex.org/A5071720146,,,,,,,0,0
+X011,136,Duncan Bellamy,duncan bellamy,https://openalex.org/A5027355283,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,137,Nancy Bellei,nancy bellei,https://openalex.org/A5079505771,,,,,,,0,0
+X011,138,Sue Belton,sue belton,https://openalex.org/A5054843995,,,,,,,0,0
+X011,139,Adam Berg,adam berg,https://openalex.org/A5112483860,,,,,,,0,0
+X011,140,Laura M. Bermejo,laura m. bermejo,https://openalex.org/A5000853686,,,,,,,0,0
+X011,141,Eleanor Berrie,eleanor berrie,https://openalex.org/A5021406761,,,,,,,0,0
+X011,142,Lisa Berry,lisa berry,https://openalex.org/A5103642820,,,,,,,0,0
+X011,143,Daniella Berzenyi,daniella berzenyi,https://openalex.org/A5097524182,,,,,,,0,0
+X011,144,Amy Beveridge,amy beveridge,https://openalex.org/A5079126970,,,,,,,0,0
+X011,145,Kevin R. Bewley,kevin r. bewley,https://openalex.org/A5089279929,,,,,,,0,0
+X011,146,Helen Bexhell,helen bexhell,https://openalex.org/A5063676522,,,,,,,0,0
+X011,147,Sutika Bhikha,sutika bhikha,https://openalex.org/A5051344341,,,,,,,0,0
+X011,148,As’ad E. Bhorat,as’ad e. bhorat,https://openalex.org/A5014977921,,,,,,,0,0
+X011,149,Zaheda E. Bhorat,zaheda e. bhorat,https://openalex.org/A5097472901,,,,,,,0,0
+X011,150,Else M. Bijker,else m. bijker,https://openalex.org/A5063775985,,,,,,,0,0
+X011,151,Geeta Birch,geeta birch,https://openalex.org/A5110852227,,,,,,,0,0
+X011,152,Sarah Birch,sarah birch,https://openalex.org/A5038344143,,,,,,,0,0
+X011,153,Adam Bird,adam bird,https://openalex.org/A5074401719,,,,,,,0,0
+X011,154,Olivia Bird,olivia bird,https://openalex.org/A5004291587,,,,,,,0,0
+X011,155,Karen Bisnauthsing,karen bisnauthsing,https://openalex.org/A5014033709,,,,,,,0,0
+X011,156,Mustapha Bittaye,mustapha bittaye,https://openalex.org/A5102722739,,,,,,,0,0
+X011,157,K. Blackstone,k. blackstone,https://openalex.org/A5065079516,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,158,Luke Blackwell,luke blackwell,https://openalex.org/A5112752393,,,,,,,0,0
+X011,159,Heather Bletchly,heather bletchly,https://openalex.org/A5004077449,,,,,,,0,0
+X011,160,Caitlin L. Blundell,caitlin l. blundell,https://openalex.org/A5032892951,,,,,,,0,0
+X011,161,Susannah R. Blundell,susannah r. blundell,https://openalex.org/A5110745836,,,,,,,0,0
+X011,162,Pritesh Bodalia,pritesh bodalia,https://openalex.org/A5110572230,,,,,,,0,0
+X011,163,Bruno Cruz Boettger,bruno cruz boettger,https://openalex.org/A5067620455,,,,,,,0,0
+X011,164,Emma Bolam,emma bolam,https://openalex.org/A5086617507,,,,,,,0,0
+X011,165,Elena Boland,elena boland,https://openalex.org/A5045466373,,,,,,,0,0
+X011,166,Daan Bormans,daan bormans,https://openalex.org/A5012223853,,,,,,,0,0
+X011,167,Nicola Borthwick,nicola borthwick,https://openalex.org/A5042673314,,,,,,,0,0
+X011,168,Francesca Bowring,francesca bowring,https://openalex.org/A5091356950,,,,,,,0,0
+X011,169,Amy Boyd,amy boyd,https://openalex.org/A5085474393,,,,,,,0,0
+X011,170,Penny Bradley,penny bradley,https://openalex.org/A5031991731,,,,,,,0,0
+X011,171,Tanja Brenner,tanja brenner,https://openalex.org/A5015194538,,,,,,,0,0
+X011,172,Phillip J. Brown,phillip j. brown,https://openalex.org/A5062679544,,,,,,,0,0
+X011,173,Claire Brown,claire brown,https://openalex.org/A5037240598,,,,,,,0,0
+X011,174,Charlie Brown-O’Sullivan,charlie brown-o’sullivan,https://openalex.org/A5055676003,,,,,,,0,0
+X011,175,S Bruce,s bruce,https://openalex.org/A5004690089,,,,,,,0,0
+X011,176,Emily Brunt,emily brunt,https://openalex.org/A5015288493,,,,,,,0,0
+X011,177,Ruaridh Buchan,ruaridh buchan,https://openalex.org/A5005079957,,,,,,,0,0
+X011,178,William Budd,william budd,https://openalex.org/A5085475792,,,,,,,0,0
+X011,179,Yusuf A. Bulbulia,yusuf a. bulbulia,https://openalex.org/A5097472902,,,,,,,0,0
+X011,180,Melanie Bull,melanie bull,https://openalex.org/A5110745837,,,,,,,0,0
+X011,181,Jamie Burbage,jamie burbage,https://openalex.org/A5080955813,,,,,,,0,0
+X011,182,Hassan Burhan,hassan burhan,https://openalex.org/A5038685511,,,,,,,0,0
+X011,183,Aileen Burn,aileen burn,https://openalex.org/A5113545519,,,,,,,0,0
+X011,184,Karen R. Buttigieg,karen r. buttigieg,https://openalex.org/A5108600848,,,,,,,0,0
+X011,185,Nicholas Byard,nicholas byard,https://openalex.org/A5018819544,,,,,,,0,0
+X011,186,Ingrid Cabera Puig,ingrid cabera puig,https://openalex.org/A5038351053,,,,,,,0,0
+X011,187,Gloria Calderón,gloria calderón,https://openalex.org/A5013388930,,,,,,,0,0
+X011,188,Anna Calvert,anna calvert,https://openalex.org/A5062279178,,,,,,,0,0
+X011,189,Susana Camara,susana camara,https://openalex.org/A5112861052,,,,,,,0,0
+X011,190,Michelangelo Cao,michelangelo cao,https://openalex.org/A5021277055,,,,,,,0,0
+X011,191,Federica Cappuccini,federica cappuccini,https://openalex.org/A5006757599,,,,,,,0,0
+X011,192,João C. R. Cardoso,joão c. r. cardoso,https://openalex.org/A5085600803,,,,,,,0,0
+X011,193,Melanie Carr,melanie carr,https://openalex.org/A5011343041,,,,,,,0,0
+X011,194,Miles W. Carroll,miles w. carroll,https://openalex.org/A5072084139,,,,,,,0,0
+X011,195,Andrew Carson‐Stevens,andrew carson‐stevens,https://openalex.org/A5002812932,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,196,Yasmin de M. Carvalho,yasmin de m. carvalho,https://openalex.org/A5110745838,,,,,,,0,0
+X011,197,José Antônio Mainardi de Carvalho,josé antônio mainardi de carvalho,https://openalex.org/A5072687531,,,,,,,0,0
+X011,198,Helen R. Casey,helen r. casey,https://openalex.org/A5108731459,,,,,,,0,0
+X011,199,Paul Cashen,paul cashen,https://openalex.org/A5053425562,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,200,Thaís Castro Ribeiro,thaís castro ribeiro,https://openalex.org/A5050094052,,,,,,,0,0
+X011,201,Lucía Carratalá-Castro,lucía carratalá-castro,https://openalex.org/A5059975547,,,,,,,0,0
+X011,202,Katrina Cathie,katrina cathie,https://openalex.org/A5057850598,,,,,,,0,0
+X011,203,Ana Cavey,ana cavey,https://openalex.org/A5110643502,,,,,,,0,0
+X011,204,José Cerbino-Neto,josé cerbino-neto,https://openalex.org/A5029909108,,,,,,,0,0
+X011,205,Jim Chadwick,jim chadwick,https://openalex.org/A5049422111,,,,,,,0,0
+X011,206,David Chapman,david chapman,https://openalex.org/A5112667352,,,,,,,0,0
+X011,207,Sue Charlton,sue charlton,https://openalex.org/A5024795242,,,,,,,0,0
+X011,208,Irina Chelysheva,irina chelysheva,https://openalex.org/A5033385394,,,,,,,0,0
+X011,209,Oliver Chester,oliver chester,https://openalex.org/A5097472904,,,,,,,0,0
+X011,210,Sunder Chita,sunder chita,https://openalex.org/A5068974342,,,,,,,0,0
+X011,211,Jee-Sun Cho,jee-sun cho,https://openalex.org/A5036977410,,,,,,,0,0
+X011,212,Liliana Cifuentes,liliana cifuentes,https://openalex.org/A5079434372,,,,,,,0,0
+X011,213,Elizabeth Clark,elizabeth clark,https://openalex.org/A5016604603,,,,,,,0,0
+X011,214,Matthew Clark,matthew clark,https://openalex.org/A5050522926,,,,,,,0,0
+X011,215,Andrea Clarke,andrea clarke,https://openalex.org/A5108199823,,,,,,,0,0
+X011,216,Elizabeth Clutterbuck,elizabeth clutterbuck,https://openalex.org/A5032068223,,,,,,,0,0
+X011,217,Sarah L.K. Collins,sarah l.k. collins,https://openalex.org/A5101103667,,,,,,,0,0
+X011,218,Christopher P. Conlon,christopher p. conlon,https://openalex.org/A5102021163,,,,,,,0,0
+X011,219,Sean Connarty,sean connarty,https://openalex.org/A5097472905,,,,,,,0,0
+X011,220,Naomi S. Coombes,naomi s. coombes,https://openalex.org/A5019038889,,,,,,,0,0
+X011,221,Cushla Cooper,cushla cooper,https://openalex.org/A5103941790,,,,,,,0,0
+X011,222,Rachel Cooper,rachel cooper,https://openalex.org/A5103086152,,,,,,,0,0
+X011,223,Lynne Cornelissen,lynne cornelissen,https://openalex.org/A5037474650,,,,,,,0,0
+X011,224,Tumena Corrah,tumena corrah,https://openalex.org/A5044873498,,,,,,,0,0
+X011,225,Catherine Cosgrove,catherine cosgrove,https://openalex.org/A5107868431,,,,,,,0,0
+X011,226,Tony Cox,tony cox,https://openalex.org/A5027722435,,,,,,,0,0
+X011,227,Wendy E.M. Crocker,wendy e.m. crocker,https://openalex.org/A5011862028,,,,,,,0,0
+X011,228,Sarah Crosbie,sarah crosbie,https://openalex.org/A5062595816,,,,,,,0,0
+X011,229,Lorraine Cullen,lorraine cullen,https://openalex.org/A5061320391,,,,,,,0,0
+X011,230,Dan Cullen,dan cullen,https://openalex.org/A5032447510,,,,,,,0,0
+X011,231,Debora R.M.F. Cunha,debora r.m.f. cunha,https://openalex.org/A5113065590,,,,,,,0,0
+X011,232,Christina J. Cunningham,christina j. cunningham,https://openalex.org/A5080540634,,,,,,,0,0
+X011,233,Fiona C. Cuthbertson,fiona c. cuthbertson,https://openalex.org/A5079558755,,,,,,,0,0
+X011,234,Suzete Nascimento Farias da Guarda,suzete nascimento farias da guarda,https://openalex.org/A5015138652,,,,,,,0,0
+X011,235,Larissa P. da Silva,larissa p. da silva,https://openalex.org/A5107726411,,,,,,,0,0
+X011,236,Brad E. Damratoski,brad e. damratoski,https://openalex.org/A5002323841,,,,,,,0,0
+X011,237,Zsofia Danos,zsofia danos,https://openalex.org/A5090604739,,,,,,,0,0
+X011,238,Maria T.D.C. Dantas,maria t.d.c. dantas,https://openalex.org/A5108274780,,,,,,,0,0
+X011,239,Paula Darroch,paula darroch,https://openalex.org/A5098211685,,,,,,,0,0
+X011,240,Mehreen S. Datoo,mehreen s. datoo,https://openalex.org/A5108738511,,,,,,,0,0
+X011,241,Chandrabali Datta,chandrabali datta,https://openalex.org/A5052771949,,,,,,,0,0
+X011,242,Malika Davids,malika davids,https://openalex.org/A5103886717,,,,,,,0,0
+X011,243,Sarah L. Davies,sarah l. davies,https://openalex.org/A5075126889,,,,,,,0,0
+X011,244,H. Dele Davies,h. dele davies,https://openalex.org/A5037776991,,,,,,,0,0
+X011,245,Elizabeth J. Davis,elizabeth j. davis,https://openalex.org/A5068498659,,,,,,,0,0
+X011,246,Judith A. Davis,judith a. davis,https://openalex.org/A5103380529,,,,,,,0,0
+X011,247,John D. Davis,john d. davis,https://openalex.org/A5002503854,,,,,,,0,0
+X011,248,Maristela Miyamoto de Nobrega,maristela miyamoto de nobrega,https://openalex.org/A5069499264,,,,,,,0,0
+X011,249,Lis Moreno De Oliveira Kalid,lis moreno de oliveira kalid,https://openalex.org/A5076497363,,,,,,,0,0
+X011,250,David Dearlove,david dearlove,https://openalex.org/A5064026457,,,,,,,0,0
+X011,251,Tesfaye Demissie,tesfaye demissie,https://openalex.org/A5027700975,,,,,,,0,0
+X011,252,Amisha Desai,amisha desai,https://openalex.org/A5034368418,,,,,,,0,0
+X011,253,Stefania Di Marco,stefania di marco,https://openalex.org/A5113659204,,,,,,,0,0
+X011,254,Claudio Di Maso,claudio di maso,https://openalex.org/A5002886654,,,,,,,0,0
+X011,255,Maria Isabel Saraiva Dinelli,maria isabel saraiva dinelli,https://openalex.org/A5024153004,,,,,,,0,0
+X011,256,Tanya Dinesh,tanya dinesh,https://openalex.org/A5013977236,,,,,,,0,0
+X011,257,Claire Docksey,claire docksey,https://openalex.org/A5097472906,,,,,,,0,0
+X011,258,Christina Dold,christina dold,https://openalex.org/A5040051815,,,,,,,0,0
+X011,259,Tao Dong,tao dong,https://openalex.org/A5077404554,,,,,,,0,0
+X011,260,Francesca R. Donnellan,francesca r. donnellan,https://openalex.org/A5007410080,,,,,,,0,0
+X011,261,Tannyth Dos Santos,tannyth dos santos,https://openalex.org/A5110729436,,,,,,,0,0
+X011,262,Thainá G. dos Santos,thainá g. dos santos,https://openalex.org/A5101097269,,,,,,,0,0
+X011,263,Erika Pachecho Dos Santos,erika pachecho dos santos,https://openalex.org/A5112590059,,,,,,,0,0
+X011,264,Naomi Douglas,naomi douglas,https://openalex.org/A5033361429,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,265,Charlotte Downing,charlotte downing,https://openalex.org/A5036685788,,,,,,,0,0
+X011,266,Jonathan Drake,jonathan drake,https://openalex.org/A5023334564,,,,,,,0,0
+X011,267,Rachael Drake-Brockman,rachael drake-brockman,https://openalex.org/A5029519236,,,,,,,0,0
+X011,268,Kimberley Driver,kimberley driver,https://openalex.org/A5075963708,,,,,,,0,0
+X011,269,Ruth Drury,ruth drury,https://openalex.org/A5072851419,,,,,,,0,0
+X011,270,Susanna Dunachie,susanna dunachie,https://openalex.org/A5079914158,,,,,,,0,0
+X011,271,Benjamin Durham,benjamin durham,https://openalex.org/A5102532337,,,,,,,0,0
+X011,272,Lidiana Dutra,lidiana dutra,https://openalex.org/A5103941791,,,,,,,0,0
+X011,273,Nicholas Easom,nicholas easom,https://openalex.org/A5090584183,,,,,,,0,0
+X011,274,Samual van Eck,samual van eck,https://openalex.org/A5112590060,,,,,,,0,0
+X011,275,Mandy Edwards,mandy edwards,https://openalex.org/A5069780502,,,,,,,0,0
+X011,276,Nick J. Edwards,nick j. edwards,https://openalex.org/A5072131101,,,,,,,0,0
+X011,277,Omar M. El Muhanna,omar m. el muhanna,https://openalex.org/A5097524183,,,,,,,0,0
+X011,278,Sean C. Elias,sean c. elias,https://openalex.org/A5007799369,,,,,,,0,0
+X011,279,Mike Elmore,mike elmore,https://openalex.org/A5110168189,,,,,,,0,0
+X011,280,Marcus Rex English,marcus rex english,https://openalex.org/A5045899037,,,,,,,0,0
+X011,281,Alisgair Esmail,alisgair esmail,https://openalex.org/A5109490379,,,,,,,0,0
+X011,282,Yakub Moosa Essack,yakub moosa essack,https://openalex.org/A5097472907,,,,,,,0,0
+X011,283,Eoghan C. W. Farmer,eoghan c. w. farmer,https://openalex.org/A5058311326,,,,,,,0,0
+X011,284,Mutjaba Farooq,mutjaba farooq,https://openalex.org/A5045599037,,,,,,,0,0
+X011,285,Madi Farrar,madi farrar,https://openalex.org/A5103941792,,,,,,,0,0
+X011,286,Leonard Farrugia,leonard farrugia,https://openalex.org/A5041499957,,,,,,,0,0
+X011,287,Beverley Faulkner,beverley faulkner,https://openalex.org/A5082885313,,,,,,,0,0
+X011,288,Sofiya Fedosyuk,sofiya fedosyuk,https://openalex.org/A5080348865,,,,,,,0,0
+X011,289,Sally Felle,sally felle,https://openalex.org/A5036604001,,,,,,,0,0
+X011,290,Shuo Feng,shuo feng,https://openalex.org/A5013366770,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,291,Carla Ferreira Da Silva,carla ferreira da silva,https://openalex.org/A5053945593,,,,,,,0,0
+X011,292,Samantha Field,samantha field,https://openalex.org/A5089366894,,,,,,,0,0
+X011,293,Richard Fisher,richard fisher,https://openalex.org/A5047568592,,,,,,,0,0
+X011,294,Amy Flaxman,amy flaxman,https://openalex.org/A5082525047,,,,,,,0,0
+X011,295,James L. K. Fletcher,james l. k. fletcher,https://openalex.org/A5057736070,,,,,,,0,0
+X011,296,Hazel Fofie,hazel fofie,https://openalex.org/A5007476761,,,,,,,0,0
+X011,297,Henry Fok,henry fok,https://openalex.org/A5040260420,,,,,,,0,0
+X011,298,Karen Ford,karen ford,https://openalex.org/A5108551863,,,,,,,0,0
+X011,299,Jamie Fowler,jamie fowler,https://openalex.org/A5035818450,,,,,,,0,0
+X011,300,Pedro Henrique Almeida Fraiman,pedro henrique almeida fraiman,https://openalex.org/A5003678050,,,,,,,0,0
+X011,301,Emma Francis,emma francis,https://openalex.org/A5113943366,,,,,,,0,0
+X011,302,Marília Miranda Franco,marília miranda franco,https://openalex.org/A5089547599,,,,,,,0,0
+X011,303,John Frater,john frater,https://openalex.org/A5044530527,,,,,,,0,0
+X011,304,M Freire,m freire,https://openalex.org/A5086095633,,,,,,,0,0
+X011,305,Samantha H. Fry,samantha h. fry,https://openalex.org/A5048311523,,,,,,,0,0
+X011,306,Sabrina Fudge,sabrina fudge,https://openalex.org/A5110729437,,,,,,,0,0
+X011,307,Julie Furze,julie furze,https://openalex.org/A5033789796,,,,,,,0,0
+X011,308,Michelle Fuskova,michelle fuskova,https://openalex.org/A5043689591,,,,,,,0,0
+X011,309,Pablo Galian-Rubio,pablo galian-rubio,https://openalex.org/A5078112361,,,,,,,0,0
+X011,310,Eva Galiza,eva galiza,https://openalex.org/A5015357500,,,,,,,0,0
+X011,311,Harriet Garlant,harriet garlant,https://openalex.org/A5071675222,,,,,,,0,0
+X011,312,Madita Gavrila,madita gavrila,https://openalex.org/A5110729438,,,,,,,0,0
+X011,313,A Geddes,a geddes,https://openalex.org/A5110729439,,,,,,,0,0
+X011,314,Karyna A. Gibbons,karyna a. gibbons,https://openalex.org/A5103955485,,,,,,,0,0
+X011,315,Ciarán Gilbride,ciarán gilbride,https://openalex.org/A5068303884,,,,,,,0,0
+X011,316,Hardeep Singh Gill,hardeep singh gill,https://openalex.org/A5028451191,,,,,,,0,0
+X011,317,Sharon A. Glynn,sharon a. glynn,https://openalex.org/A5017672961,,,,,,,0,0
+X011,318,Kerry Godwin,kerry godwin,https://openalex.org/A5112606775,,,,,,,0,0
+X011,319,Karishma Gokani,karishma gokani,https://openalex.org/A5004941874,,,,,,,0,0
+X011,320,Ursula Carvalho Goldoni,ursula carvalho goldoni,https://openalex.org/A5098132881,,,,,,,0,0
+X011,321,Maria Goncalves,maria goncalves,https://openalex.org/A5110256576,,,,,,,0,0
+X011,322,Isabela G. S. Gonzalez,isabela g. s. gonzalez,https://openalex.org/A5058440745,,,,,,,0,0
+X011,323,Jayne Goodwin,jayne goodwin,https://openalex.org/A5030884620,,,,,,,0,0
+X011,324,Amina Goondiwala,amina goondiwala,https://openalex.org/A5051504109,,,,,,,0,0
+X011,325,Katherine Gordon-Quayle,katherine gordon-quayle,https://openalex.org/A5017928460,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,326,Giacomo Gorini,giacomo gorini,https://openalex.org/A5066578364,,,,,,,0,0
+X011,327,Janet Grab,janet grab,https://openalex.org/A5072474897,,,,,,,0,0
+X011,328,Lara Gracie,lara gracie,https://openalex.org/A5073745728,,,,,,,0,0
+X011,329,Melanie Greenland,melanie greenland,https://openalex.org/A5073684725,,,,,,,0,0
+X011,330,Nicola M. Greenwood,nicola m. greenwood,https://openalex.org/A5065108564,,,,,,,0,0
+X011,331,Johann Greffrath,johann greffrath,https://openalex.org/A5072393153,,,,,,,0,0
+X011,332,Marisa Groenewald,marisa groenewald,https://openalex.org/A5103960723,,,,,,,0,0
+X011,333,Leonardo Grossi,leonardo grossi,https://openalex.org/A5112590061,,,,,,,0,0
+X011,334,Gaurav Gupta,gaurav gupta,https://openalex.org/A5027477987,,,,,,,0,0
+X011,335,Mark J. Hackett,mark j. hackett,https://openalex.org/A5060228610,,,,,,,0,0
+X011,336,Bassam Hallis,bassam hallis,https://openalex.org/A5079855257,,,,,,,0,0
+X011,337,Mainga Hamaluba,mainga hamaluba,https://openalex.org/A5054098347,,,,,,,0,0
+X011,338,Elizabeth Hamilton,elizabeth hamilton,https://openalex.org/A5047919988,,,,,,,0,0
+X011,339,Joseph Hamlyn,joseph hamlyn,https://openalex.org/A5081969676,,,,,,,0,0
+X011,340,Daniel Hammersley,daniel hammersley,https://openalex.org/A5010933815,,,,,,,0,0
+X011,341,Aidan T. Hanrath,aidan t. hanrath,https://openalex.org/A5108749162,,,,,,,0,0
+X011,342,Brama Hanumunthadu,brama hanumunthadu,https://openalex.org/A5060467643,,,,,,,0,0
+X011,343,Stephanie A. Harris,stephanie a. harris,https://openalex.org/A5111481769,,,,,,,0,0
+X011,344,Clair Harris,clair harris,https://openalex.org/A5054044071,,,,,,,0,0
+X011,345,Tara Harris,tara harris,https://openalex.org/A5011194942,,,,,,,0,0
+X011,346,T. D. Harrison,t. d. harrison,https://openalex.org/A5103901437,,,,,,,0,0
+X011,347,Daisy Harrison,daisy harrison,https://openalex.org/A5009201079,,,,,,,0,0
+X011,348,Thomas C. Hart,thomas c. hart,https://openalex.org/A5067144709,,,,,,,0,0
+X011,349,Birgit Hartnell,birgit hartnell,https://openalex.org/A5097472908,,,,,,,0,0
+X011,350,Shadin Hassan,shadin hassan,https://openalex.org/A5042357392,,,,,,,0,0
+X011,351,John Haughney,john haughney,https://openalex.org/A5048090792,,,,,,,0,0
+X011,352,Sophia Hawkins,sophia hawkins,https://openalex.org/A5043536614,,,,,,,0,0
+X011,353,Jodie Hay,jodie hay,https://openalex.org/A5016043829,,,,,,,0,0
+X011,354,Ian M. Head,ian m. head,https://openalex.org/A5027434185,,,,,,,0,0
+X011,355,John A. Henry,john a. henry,https://openalex.org/A5033607923,,,,,,,0,0
+X011,356,Macarena Hermosin Herrera,macarena hermosin herrera,https://openalex.org/A5103941793,,,,,,,0,0
+X011,357,David Hettle,david hettle,https://openalex.org/A5027188686,,,,,,,0,0
+X011,358,Jennifer Hill,jennifer hill,https://openalex.org/A5081341378,,,,,,,0,0
+X011,359,Gina Hodges,gina hodges,https://openalex.org/A5073331710,,,,,,,0,0
+X011,360,Elizea Horne,elizea horne,https://openalex.org/A5078636473,,,,,,,0,0
+X011,361,Mimi M. Hou,mimi m. hou,https://openalex.org/A5058939822,,,,,,,0,0
+X011,362,Catherine Houlihan,catherine houlihan,https://openalex.org/A5085847806,,,,,,,0,0
+X011,363,Elizabeth Howe,elizabeth howe,https://openalex.org/A5000591245,,,,,,,0,0
+X011,364,Nicola Howell,nicola howell,https://openalex.org/A5078124262,,,,,,,0,0
+X011,365,Jonathan Humphreys,jonathan humphreys,https://openalex.org/A5038320022,,,,,,,0,0
+X011,366,Holly E. Humphries,holly e. humphries,https://openalex.org/A5026408068,,,,,,,0,0
+X011,367,Katrina Hurley,katrina hurley,https://openalex.org/A5017702952,,,,,,,0,0
+X011,368,Claire Huson,claire huson,https://openalex.org/A5112590062,,,,,,,0,0
+X011,369,Angela Hyder-Wright,angela hyder-wright,https://openalex.org/A5026179876,,,,,,,0,0
+X011,370,Catherine Hyams,catherine hyams,https://openalex.org/A5049947539,,,,,,,0,0
+X011,371,Sabina Ikram,sabina ikram,https://openalex.org/A5005045445,,,,,,,0,0
+X011,372,Alka Ishwarbhai,alka ishwarbhai,https://openalex.org/A5031784610,,,,,,,0,0
+X011,373,Monica Ivan,monica ivan,https://openalex.org/A5114026708,,,,,,,0,0
+X011,374,Poppy Iveson,poppy iveson,https://openalex.org/A5048112152,,,,,,,0,0
+X011,375,Vidyashankara Iyer,vidyashankara iyer,https://openalex.org/A5068612360,,,,,,,0,0
+X011,376,Frederic Jackson,frederic jackson,https://openalex.org/A5056781742,,,,,,,0,0
+X011,377,Jeanne De Jager,jeanne de jager,https://openalex.org/A5057753459,,,,,,,0,0
+X011,378,Shameem Z. Jaumdally,shameem z. jaumdally,https://openalex.org/A5063478882,,,,,,,0,0
+X011,379,Helen Jeffers,helen jeffers,https://openalex.org/A5055560035,,,,,,,0,0
+X011,380,Natasha Jesudason,natasha jesudason,https://openalex.org/A5004532925,,,,,,,0,0
+X011,381,Bryony A. Jones,bryony a. jones,https://openalex.org/A5009960658,,UCL Biomedical Research Centre,ucl biomedical research centre,https://openalex.org/I4210138523,GB,,0,0
+X011,382,Kathryn Jones,kathryn jones,https://openalex.org/A5049411014,,UCL Biomedical Research Centre,ucl biomedical research centre,https://openalex.org/I4210138523,GB,,0,0
+X011,383,Elizabeth Jones,elizabeth jones,https://openalex.org/A5072974888,,UCL Biomedical Research Centre,ucl biomedical research centre,https://openalex.org/I4210138523,GB,,0,0
+X011,384,Christopher Jones,christopher jones,https://openalex.org/A5106547129,,UCL Biomedical Research Centre,ucl biomedical research centre,https://openalex.org/I4210138523,GB,,0,0
+X011,385,Marianna Rocha Jorge,marianna rocha jorge,https://openalex.org/A5059122557,,,,,,,0,0
+X011,386,Aylin Jose,aylin jose,https://openalex.org/A5037088557,,,,,,,0,0
+X011,387,Amar Joshi,amar joshi,https://openalex.org/A5101097270,,,,,,,0,0
+X011,388,Eduardo A.M.S. Júnior,eduardo a.m.s. júnior,https://openalex.org/A5103955486,,,,,,,0,0
+X011,389,Joanne Kadziola,joanne kadziola,https://openalex.org/A5098107237,,,,,,,0,0
+X011,390,Reshma Kailath,reshma kailath,https://openalex.org/A5008964960,,,,,,,0,0
+X011,391,Faeeza Kana,faeeza kana,https://openalex.org/A5087137495,,,,,,,0,0
+X011,392,Konstantinos Karampatsas,konstantinos karampatsas,https://openalex.org/A5044436260,,,,,,,0,0
+X011,393,Mwila Kasanyinga,mwila kasanyinga,https://openalex.org/A5042117753,,,,,,,0,0
+X011,394,Jade Keen,jade keen,https://openalex.org/A5005761042,,,,,,,0,0
+X011,395,Elizabeth J. Kelly,elizabeth j. kelly,https://openalex.org/A5070656676,,,,,,,0,0
+X011,396,Dearbhla Kelly,dearbhla kelly,https://openalex.org/A5040520924,,,,,,,0,0
+X011,397,Debbie M. Kelly,debbie m. kelly,https://openalex.org/A5005723351,,,,,,,0,0
+X011,398,Sarah Kelly,sarah kelly,https://openalex.org/A5017524655,,,,,,,0,0
+X011,399,David Kerr,david kerr,https://openalex.org/A5038254746,,,,,,,0,0
+X011,400,Renato de Ávila Kfouri,renato de ávila kfouri,https://openalex.org/A5017641531,,,,,,,0,0
+X011,401,Liaquat Khan,liaquat khan,https://openalex.org/A5111946363,,,,,,,0,0
+X011,402,Baktash Khozoee,baktash khozoee,https://openalex.org/A5007575405,,,,,,,0,0
+X011,403,Sarah Kidd,sarah kidd,https://openalex.org/A5019760962,,,,,,,0,0
+X011,404,Annabel Killen,annabel killen,https://openalex.org/A5032592634,,,,,,,0,0
+X011,405,Jasmin Kinch,jasmin kinch,https://openalex.org/A5045855975,,,,,,,0,0
+X011,406,Patrick Kinch,patrick kinch,https://openalex.org/A5000595275,,,,,,,0,0
+X011,407,Lloyd D. W. King,lloyd d. w. king,https://openalex.org/A5109508030,,,,,,,0,0
+X011,408,Thomas B. King,thomas b. king,https://openalex.org/A5080436820,,,,,,,0,0
+X011,409,Lucy Kingham,lucy kingham,https://openalex.org/A5041737485,,,,,,,0,0
+X011,410,Paul Klenerman,paul klenerman,https://openalex.org/A5029546143,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,411,Francesca Knapper,francesca knapper,https://openalex.org/A5033076970,,,,,,,0,0
+X011,412,Julian C. Knight,julian c. knight,https://openalex.org/A5051498432,,,,,,,0,0
+X011,413,Daniel Knott,daniel knott,https://openalex.org/A5030958976,,,,,,,0,0
+X011,414,Stanislava Koleva,stanislava koleva,https://openalex.org/A5110728907,,,,,,,0,0
+X011,415,Matilda Lang,matilda lang,https://openalex.org/A5103941794,,,,,,,0,0
+X011,416,Gail Lang,gail lang,https://openalex.org/A5071702266,,,,,,,0,0
+X011,417,Colin W. Larkworthy,colin w. larkworthy,https://openalex.org/A5055314023,,,,,,,0,0
+X011,418,Jessica P. J. Larwood,jessica p. j. larwood,https://openalex.org/A5060786801,,,,,,,0,0
+X011,419,Rebecca‐Jane Law,rebecca‐jane law,https://openalex.org/A5090259390,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,420,Erica Lazarus,erica lazarus,https://openalex.org/A5076400272,,,,,,,0,0
+X011,421,Amanda Leach,amanda leach,https://openalex.org/A5061884440,,,,,,,0,0
+X011,422,Emily A. Lees,emily a. lees,https://openalex.org/A5018319045,,,,,,,0,0
+X011,423,Nana‐Marie Lemm,nana‐marie lemm,https://openalex.org/A5084404958,,,,,,,0,0
+X011,424,Alvaro Edson Ramos Lessa,alvaro edson ramos lessa,https://openalex.org/A5103955487,,,,,,,0,0
+X011,425,Stephanie Leung,stephanie leung,https://openalex.org/A5022221299,,,,,,,0,0
+X011,426,Yuanyuan Li,yuanyuan li,https://openalex.org/A5101573445,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,427,Amelia M. Lias,amelia m. lias,https://openalex.org/A5085242132,,,,,,,0,0
+X011,428,Kostas Liatsikos,kostas liatsikos,,,,,,,,0,0
+X011,429,Aline Linder,aline linder,https://openalex.org/A5108881054,,,,,,,0,0
+X011,430,Samuel Lipworth,samuel lipworth,https://openalex.org/A5041732885,,,,,,,0,0
+X011,431,Shuchang Liu,shuchang liu,https://openalex.org/A5100600810,,,,,,,0,0
+X011,432,Xinxue Liu,xinxue liu,https://openalex.org/A5047931301,,,,,,,0,0
+X011,433,Adam Lloyd,adam lloyd,https://openalex.org/A5088106572,,,,,,,0,0
+X011,434,Stephanie Lloyd,stephanie lloyd,https://openalex.org/A5060526986,,,,,,,0,0
+X011,435,Lisa Loew,lisa loew,https://openalex.org/A5001550677,,,,,,,0,0
+X011,436,Raquel Lopez Ramon,raquel lopez ramon,https://openalex.org/A5077676528,,,,,,,0,0
+X011,437,Leandro Bonecker Lora,leandro bonecker lora,https://openalex.org/A5003083353,,,,,,,0,0
+X011,438,Vicki Lowthorpe,vicki lowthorpe,https://openalex.org/A5070162923,,,,,,,0,0
+X011,439,Kléber Giovanni Luz,kléber giovanni luz,https://openalex.org/A5065698894,,,,,,,0,0
+X011,440,Jonathan Macdonald,jonathan macdonald,https://openalex.org/A5081197036,,,,,,,0,0
+X011,441,Gordon MacGregor,gordon macgregor,https://openalex.org/A5081612944,,,,,,,0,0
+X011,442,Meera Madhavan,meera madhavan,https://openalex.org/A5062713859,,,,,,,0,0
+X011,443,David O. Mainwaring,david o. mainwaring,https://openalex.org/A5020131371,,,,,,,0,0
+X011,444,Edson Makambwa,edson makambwa,https://openalex.org/A5063645963,,,,,,,0,0
+X011,445,Rebecca Makinson,rebecca makinson,https://openalex.org/A5053777468,,,,,,,0,0
+X011,446,Mookho Malahleha,mookho malahleha,https://openalex.org/A5004683194,,,,,,,0,0
+X011,447,Ross Malamatsho,ross malamatsho,https://openalex.org/A5097472909,,,,,,,0,0
+X011,448,Garry Mallett,garry mallett,https://openalex.org/A5006484532,,,,,,,0,0
+X011,449,Kushal Mansatta,kushal mansatta,https://openalex.org/A5075371676,,,,,,,0,0
+X011,450,Takalani Maoko,takalani maoko,https://openalex.org/A5097498689,,,,,,,0,0
+X011,451,Katlego Mapetla,katlego mapetla,https://openalex.org/A5107911470,,,,,,,0,0
+X011,452,Natalie G. Marchevsky,natalie g. marchevsky,https://openalex.org/A5065466737,,,,,,,0,0
+X011,453,Spyridoula Marinou,spyridoula marinou,https://openalex.org/A5051333290,,,,,,,0,0
+X011,454,Emma Marlow,emma marlow,https://openalex.org/A5038516635,,,,,,,0,0
+X011,455,Gabriela N. Marques,gabriela n. marques,https://openalex.org/A5075062199,,,,,,,0,0
+X011,456,Paula Marriott,paula marriott,https://openalex.org/A5090746570,,,,,,,0,0
+X011,457,Richard P. Marshall,richard p. marshall,https://openalex.org/A5023582592,,,,,,,0,0
+X011,458,Julia L. Marshall,julia l. marshall,https://openalex.org/A5103247588,,,,,,,0,0
+X011,459,Flávia J. Martins,flávia j. martins,https://openalex.org/A5102381339,,,,,,,0,0
+X011,460,Masebole Masenya,masebole masenya,https://openalex.org/A5050498593,,,,,,,0,0
+X011,461,Mduduzi Masilela,mduduzi masilela,https://openalex.org/A5045528985,,,,,,,0,0
+X011,462,Shauna K. Masters,shauna k. masters,https://openalex.org/A5103955488,,,,,,,0,0
+X011,463,Moncy Mathew,moncy mathew,https://openalex.org/A5113306881,,,,,,,0,0
+X011,464,Hosea Matlebjane,hosea matlebjane,https://openalex.org/A5097472910,,,,,,,0,0
+X011,465,Kedidimetse Matshidiso,kedidimetse matshidiso,https://openalex.org/A5097472911,,,,,,,0,0
+X011,466,Olga Mazur,olga mazur,https://openalex.org/A5085217624,,,,,,,0,0
+X011,467,Andrea Mazzella,andrea mazzella,https://openalex.org/A5046359756,,,,,,,0,0
+X011,468,Hugh McCaughan,hugh mccaughan,https://openalex.org/A5086547259,,,,,,,0,0
+X011,469,Joanne McEwan,joanne mcewan,https://openalex.org/A5031563044,,,,,,,0,0
+X011,470,Joanna McGlashan,joanna mcglashan,https://openalex.org/A5108746017,,,,,,,0,0
+X011,471,Lorna McInroy,lorna mcinroy,https://openalex.org/A5042379306,,,,,,,0,0
+X011,472,Zoe McIntyre,zoe mcintyre,https://openalex.org/A5053053736,,,,,,,0,0
+X011,473,Daniela McLenaghan,daniela mclenaghan,https://openalex.org/A5113925944,,,,,,,0,0
+X011,474,Nicky McRobert,nicky mcrobert,https://openalex.org/A5026656990,,,,,,,0,0
+X011,475,Steve McSwiggan,steve mcswiggan,https://openalex.org/A5033984689,,,,,,,0,0
+X011,476,Clare Megson,clare megson,https://openalex.org/A5065598349,,,,,,,0,0
+X011,477,Savviz Mehdipour,savviz mehdipour,https://openalex.org/A5110808576,,,,,,,0,0
+X011,478,Wilma Meijs,wilma meijs,https://openalex.org/A5063569175,,,,,,,0,0
+X011,479,Renata Mendonça,renata mendonça,https://openalex.org/A5110729440,,,,,,,0,0
+X011,480,Alexander J. Mentzer,alexander j. mentzer,https://openalex.org/A5042879556,,,,,,,0,0
+X011,481,Neginsadat Mirtorabi,neginsadat mirtorabi,https://openalex.org/A5075693030,,,,,,,0,0
+X011,482,Celia Mitton,celia mitton,https://openalex.org/A5062938315,,,,,,,0,0
+X011,483,Sibusiso Mnyakeni,sibusiso mnyakeni,https://openalex.org/A5097498690,,,,,,,0,0
+X011,484,Fiona Moghaddas,fiona moghaddas,https://openalex.org/A5009670407,,,,,,,0,0
+X011,485,Kgaogelo Molapo,kgaogelo molapo,https://openalex.org/A5000705559,,,,,,,0,0
+X011,486,Mapule Moloi,mapule moloi,https://openalex.org/A5109490380,,,,,,,0,0
+X011,487,Maria Moore,maria moore,https://openalex.org/A5000713282,,,,,,,0,0
+X011,488,M. Isabel Moraes-Pinto,m. isabel moraes-pinto,https://openalex.org/A5082635775,,,,,,,0,0
+X011,489,Marni Moran,marni moran,https://openalex.org/A5110852225,,,,,,,0,0
+X011,490,Ella Morey,ella morey,https://openalex.org/A5113945794,,,,,,,0,0
+X011,491,Róisín Morgans,róisín morgans,https://openalex.org/A5083834417,,,,,,,0,0
+X011,492,Susan Morris,susan morris,https://openalex.org/A5035018190,,,,,,,0,0
+X011,493,Sheila Morris,sheila morris,https://openalex.org/A5017405641,,,,,,,0,0
+X011,494,Helen Morris,helen morris,https://openalex.org/A5056373693,,,,,,,0,0
+X011,495,Franca Morselli,franca morselli,https://openalex.org/A5076664418,,,,,,,0,0
+X011,496,Gertraud Morshead,gertraud morshead,https://openalex.org/A5055035957,,,,,,,0,0
+X011,497,Richard Morter,richard morter,https://openalex.org/A5045547008,,,,,,,0,0
+X011,498,Lynelle Mottal,lynelle mottal,https://openalex.org/A5098310301,,,,,,,0,0
+X011,499,Andrew Moultrie,andrew moultrie,https://openalex.org/A5028244399,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,500,Nathifa Moya,nathifa moya,https://openalex.org/A5012789597,,,,,,,0,0
+X011,501,Mushiya Mpelembue,mushiya mpelembue,https://openalex.org/A5058963448,,,,,,,0,0
+X011,502,Sibekezelo Msomi,sibekezelo msomi,https://openalex.org/A5066698652,,,,,,,0,0
+X011,503,Yvonne Mugodi,yvonne mugodi,https://openalex.org/A5097472912,,,,,,,0,0
+X011,504,Ekta Mukhopadhyay,ekta mukhopadhyay,https://openalex.org/A5084139385,,,,,,,0,0
+X011,505,Jilly Muller,jilly muller,https://openalex.org/A5103916508,,,,,,,0,0
+X011,506,Alasdair Munro,alasdair munro,https://openalex.org/A5052072392,,,,,,,0,0
+X011,507,Claire Munro,claire munro,https://openalex.org/A5110687444,,,,,,,0,0
+X011,508,Sarah Murphy,sarah murphy,https://openalex.org/A5009333355,,,,,,,0,0
+X011,509,Philomena Mweu,philomena mweu,https://openalex.org/A5024952806,,,,,,,0,0
+X011,510,Celia Hatsuko Myasaki,celia hatsuko myasaki,https://openalex.org/A5054819853,,,,,,,0,0
+X011,511,Gurudutt Naik,gurudutt naik,https://openalex.org/A5024033890,,,,,,,0,0
+X011,512,Kush Naker,kush naker,https://openalex.org/A5082626218,,,,,,,0,0
+X011,513,Eleni Nastouli,eleni nastouli,https://openalex.org/A5031723032,,,,,,,0,0
+X011,514,Abida Nazir,abida nazir,https://openalex.org/A5074306283,,,,,,,0,0
+X011,515,Bongani Ndlovu,bongani ndlovu,https://openalex.org/A5112612033,,,,,,,0,0
+X011,516,F Neffa,f neffa,https://openalex.org/A5110729441,,,,,,,0,0
+X011,517,Cecilia Njenga,cecilia njenga,https://openalex.org/A5051001421,,,,,,,0,0
+X011,518,Helena Carolina Noal,helena carolina noal,https://openalex.org/A5087482070,,,,,,,0,0
+X011,519,Andrés Noé,andrés noé,https://openalex.org/A5029934173,,,,,,,0,0
+X011,520,Gabrielle Gonçalves de Novaes,gabrielle gonçalves de novaes,https://openalex.org/A5110745840,,,,,,,0,0
+X011,521,Fay L. Nugent,fay l. nugent,https://openalex.org/A5047010829,,,,,,,0,0
+X011,522,Géssika Lanzillo A. Nunes,géssika lanzillo a. nunes,https://openalex.org/A5112590063,,,,,,,0,0
+X011,523,Katie M. O’Brien,katie m. o’brien,https://openalex.org/A5057856727,,UCL Biomedical Research Centre,ucl biomedical research centre,https://openalex.org/I4210138523,GB,,0,0
+X011,524,Daniel O’Connor,daniel o’connor,https://openalex.org/A5060070231,,,,,,,0,0
+X011,525,Miranda Odam,miranda odam,https://openalex.org/A5008607891,,,,,,,0,0
+X011,526,Suzette Oelofse,suzette oelofse,https://openalex.org/A5021565736,,,,,,,0,0
+X011,527,Blanché Oguti,blanché oguti,https://openalex.org/A5071048687,,,,,,,0,0
+X011,528,Victoria Olchawski,victoria olchawski,https://openalex.org/A5097472913,,,,,,,0,0
+X011,529,Neil J. Oldfield,neil j. oldfield,https://openalex.org/A5011099946,,,,,,,0,0
+X011,530,Marianne Garcia de Oliveira,marianne garcia de oliveira,https://openalex.org/A5029922933,,,,,,,0,0
+X011,531,Catarina Oliveira,catarina oliveira,https://openalex.org/A5102761463,,,,,,,0,0
+X011,532,A Oosthuizen,a oosthuizen,https://openalex.org/A5108768301,,,,,,,0,0
+X011,533,Paula O'Reilly,paula o'reilly,https://openalex.org/A5109246616,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X011,534,Piper Osborne,piper osborne,https://openalex.org/A5068755014,,,,,,,0,0
+X011,535,David R. Owen,david r. owen,https://openalex.org/A5056424425,,,,,,,0,0
+X011,536,Lydia Owen,lydia owen,https://openalex.org/A5113987857,,,,,,,0,0
+X011,537,DR Owens,dr owens,https://openalex.org/A5077614509,,,,,,,0,0
+X011,538,Nelly Owino,nelly owino,https://openalex.org/A5077985003,,,,,,,0,0
+X011,539,Mihaela Pacurar,mihaela pacurar,https://openalex.org/A5055524274,,,,,,,0,0
+X011,540,Brenda Lopes Paiva,brenda lopes paiva,https://openalex.org/A5109518229,,,,,,,0,0
+X011,541,Edna M.F. Palhares,edna m.f. palhares,https://openalex.org/A5097472914,,,,,,,0,0
+X011,542,Susan Palmer,susan palmer,https://openalex.org/A5109930307,,,,,,,0,0
+X011,543,S. N. PARKINSON,s. n. parkinson,https://openalex.org/A5111573868,,,,,,,0,0
+X011,544,Helena Parracho,helena parracho,https://openalex.org/A5009690327,,,,,,,0,0
+X011,545,Karen Parsons,karen parsons,https://openalex.org/A5077351968,,,,,,,0,0
+X011,546,Dipak Patel,dipak patel,https://openalex.org/A5025715364,,,,,,,0,0
+X011,547,Bhumika Patel,bhumika patel,https://openalex.org/A5103203358,,,,,,,0,0
+X011,548,Faeezah Patel,faeezah patel,https://openalex.org/A5038561962,,,,,,,0,0
+X011,549,Kelly Patel,kelly patel,https://openalex.org/A5112705378,,,,,,,0,0
+X011,550,Maia Patrick-Smith,maia patrick-smith,https://openalex.org/A5035846550,,,,,,,0,0
+X011,551,Ruth Payne,ruth payne,https://openalex.org/A5083590098,,,,,,,0,0
+X011,552,Yanchun Peng,yanchun peng,https://openalex.org/A5057576996,,,,,,,0,0
+X011,553,Elizabeth J. Penn,elizabeth j. penn,https://openalex.org/A5070144179,,,,,,,0,0
+X011,554,Anna Pennington,anna pennington,https://openalex.org/A5038762504,,,,,,,0,0
+X011,555,Marco Polo Peralta Álvarez,marco polo peralta álvarez,https://openalex.org/A5046932402,,,,,,,0,0
+X011,556,James Perring,james perring,https://openalex.org/A5001374029,,,,,,,0,0
+X011,557,Nicola Perry,nicola perry,https://openalex.org/A5112590064,,,,,,,0,0
+X011,558,Rubeshan Perumal,rubeshan perumal,https://openalex.org/A5053056943,,,,,,,0,0
+X011,559,Sahir Yusuf Petkar,sahir yusuf petkar,https://openalex.org/A5029666744,,,,,,,0,0
+X011,560,Tricia Philip,tricia philip,https://openalex.org/A5033343700,,,,,,,0,0
+X011,561,Daniel J. Phillips,daniel j. phillips,https://openalex.org/A5000717053,,,,,,,0,0
+X011,562,Jennifer Phillips,jennifer phillips,https://openalex.org/A5028424160,,,,,,,0,0
+X011,563,Mary Kgomotso Phohu,mary kgomotso phohu,https://openalex.org/A5097550448,,,,,,,0,0
+X011,564,Lorinda Pickup,lorinda pickup,https://openalex.org/A5060961118,,,,,,,0,0
+X011,565,Sonja Pieterse,sonja pieterse,https://openalex.org/A5013891380,,,,,,,0,0
+X011,566,Jo Piper,jo piper,https://openalex.org/A5016482760,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,567,Dimitra Pipini,dimitra pipini,https://openalex.org/A5023978985,,,,,,,0,0
+X011,568,Mary Plank,mary plank,https://openalex.org/A5113925945,,,,,,,0,0
+X011,569,Joan Du Plessis,joan du plessis,https://openalex.org/A5018284836,,,,,,,0,0
+X011,570,S. Pollard,s. pollard,https://openalex.org/A5109223815,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,571,Jennifer Pooley,jennifer pooley,https://openalex.org/A5075708789,,,,,,,0,0
+X011,572,Anil Pooran,anil pooran,https://openalex.org/A5061429640,,,,,,,0,0
+X011,573,Ian Poulton,ian poulton,https://openalex.org/A5040896653,,,,,,,0,0
+X011,574,Claire Powers,claire powers,https://openalex.org/A5110740338,,,,,,,0,0
+X011,575,Fernando B. Presa,fernando b. presa,https://openalex.org/A5112590065,,,,,,,0,0
+X011,576,David Price,david price,https://openalex.org/A5045374413,,,,,,,0,0
+X011,577,Vivien Price,vivien price,https://openalex.org/A5103265185,,,,,,,0,0
+X011,578,Marcelo Ribeiro Primeira,marcelo ribeiro primeira,https://openalex.org/A5082738857,,,,,,,0,0
+X011,579,Pamela C. Proud,pamela c. proud,https://openalex.org/A5066787288,,,,,,,0,0
+X011,580,Samuel Provstgaard-Morys,samuel provstgaard-morys,https://openalex.org/A5072554045,,,,,,,0,0
+X011,581,Sophie Pueschel,sophie pueschel,https://openalex.org/A5110745841,,,,,,,0,0
+X011,582,David Pulido,david pulido,https://openalex.org/A5017578863,,,,,,,0,0
+X011,583,Sheena Quaid,sheena quaid,https://openalex.org/A5001897042,,,,,,,0,0
+X011,584,Ria Rabara,ria rabara,https://openalex.org/A5089183484,,,,,,,0,0
+X011,585,Alexandra Radford,alexandra radford,https://openalex.org/A5103941795,,,,,,,0,0
+X011,586,Kajal Radia,kajal radia,https://openalex.org/A5066039387,,,,,,,0,0
+X011,587,Durga Rajapaska,durga rajapaska,https://openalex.org/A5024976154,,,,,,,0,0
+X011,588,Thurkka Rajeswaran,thurkka rajeswaran,https://openalex.org/A5010174201,,,,,,,0,0
+X011,589,Alberto San Francisco Ramos,alberto san francisco ramos,https://openalex.org/A5021417237,,,,,,,0,0
+X011,590,Fernando Ramos Lopez,fernando ramos lopez,https://openalex.org/A5026311284,,,,,,,0,0
+X011,591,Tommy Rampling,tommy rampling,https://openalex.org/A5026192106,,,,,,,0,0
+X011,592,Jade Rand,jade rand,https://openalex.org/A5027330123,,,,,,,0,0
+X011,593,Helen Ratcliffe,helen ratcliffe,https://openalex.org/A5080591768,,,,,,,0,0
+X011,594,Tom Rawlinson,tom rawlinson,https://openalex.org/A5028613729,,,,,,,0,0
+X011,595,David Rea,david rea,https://openalex.org/A5077298213,,,,,,,0,0
+X011,596,Byron Rees,byron rees,https://openalex.org/A5032263434,,,,,,,0,0
+X011,597,Jesús Reiné,jesús reiné,https://openalex.org/A5074147560,,,,,,,0,0
+X011,598,Mila Resuello-Dauti,mila resuello-dauti,https://openalex.org/A5097472915,,,,,,,0,0
+X011,599,Emilia Reyes Pabon,emilia reyes pabon,https://openalex.org/A5112752391,,,,,,,0,0
+X011,600,Carla M. Ribiero,carla m. ribiero,https://openalex.org/A5098158699,,,,,,,0,0
+X011,601,Marivic Ricamara,marivic ricamara,https://openalex.org/A5022913554,,,,,,,0,0
+X011,602,Alex Richter,alex richter,https://openalex.org/A5043220093,,,,,,,0,0
+X011,603,Neil Ritchie,neil ritchie,https://openalex.org/A5047742444,,,,,,,0,0
+X011,604,Adam Ritchie,adam ritchie,https://openalex.org/A5031692949,,,,,,,0,0
+X011,605,Alexander J. Robbins,alexander j. robbins,https://openalex.org/A5079788092,,,,,,,0,0
+X011,606,Hannah Roberts,hannah roberts,https://openalex.org/A5109860220,,,,,,,0,0
+X011,607,Ryan Robinson,ryan robinson,https://openalex.org/A5066933600,,,,,,,0,0
+X011,608,Hannah Robinson,hannah robinson,https://openalex.org/A5102001217,,,,,,,0,0
+X011,609,Talita Trevizani Rocchetti,talita trevizani rocchetti,https://openalex.org/A5081988288,,,,,,,0,0
+X011,610,Beatriz Pinho Rocha,beatriz pinho rocha,https://openalex.org/A5071241264,,,,,,,0,0
+X011,611,Sophie Roche,sophie roche,https://openalex.org/A5025404626,,,,,,,0,0
+X011,612,Christine S. Rollier,christine s. rollier,https://openalex.org/A5036110552,,,,,,,0,0
+X011,613,Louisa Rose,louisa rose,https://openalex.org/A5007225681,,,,,,,0,0
+X011,614,Amy Russell,amy russell,https://openalex.org/A5038453001,,,,,,,0,0
+X011,615,Lindie Rossouw,lindie rossouw,https://openalex.org/A5113089763,,,,,,,0,0
+X011,616,Simon Royal,simon royal,https://openalex.org/A5035777781,,,,,,,0,0
+X011,617,Indra Rudiansyah,indra rudiansyah,https://openalex.org/A5071333040,,,,,,,0,0
+X011,618,Sarah Ruiz,sarah ruiz,https://openalex.org/A5075229586,,,,,,,0,0
+X011,619,Stephen Saich,stephen saich,https://openalex.org/A5045574956,,,,,,,0,0
+X011,620,Claudia Sala,claudia sala,https://openalex.org/A5045933405,,,,,,,0,0
+X011,621,Jessica Sale,jessica sale,https://openalex.org/A5036099158,,,,,,,0,0
+X011,622,Ahmed M. Salman,ahmed m. salman,https://openalex.org/A5002563506,,,,,,,0,0
+X011,623,Natalia Salvador,natalia salvador,https://openalex.org/A5089799305,,,,,,,0,0
+X011,624,Stephannie Salvador,stephannie salvador,https://openalex.org/A5089370088,,,,,,,0,0
+X011,625,Milla Dias Sampaio,milla dias sampaio,https://openalex.org/A5034635953,,,,,,,0,0
+X011,626,Annette D. Samson,annette d. samson,https://openalex.org/A5113925946,,,,,,,0,0
+X011,627,Amada Sanchez-Gonzalez,amada sanchez-gonzalez,https://openalex.org/A5025596856,,,,,,,0,0
+X011,628,Helen Sanders,helen sanders,https://openalex.org/A5013714680,,,,,,,0,0
+X011,629,Katherine Sanders,katherine sanders,https://openalex.org/A5103114639,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,630,Erika Santos,erika santos,https://openalex.org/A5059114511,,,,,,,0,0
+X011,631,Mayara F.S. Santos Guerra,mayara f.s. santos guerra,https://openalex.org/A5090489569,,,,,,,0,0
+X011,632,Iman Satti,iman satti,https://openalex.org/A5077881101,,,,,,,0,0
+X011,633,Jack E. Saunders,jack e. saunders,https://openalex.org/A5034187108,,,,,,,0,0
+X011,634,Caroline Saunders,caroline saunders,https://openalex.org/A5037473186,,,,,,,0,0
+X011,635,Aakifah Bibi Arif Sayed,aakifah bibi arif sayed,https://openalex.org/A5113925947,,,,,,,0,0
+X011,636,Ina Schim van der Loeff,ina schim van der loeff,https://openalex.org/A5015129545,,,,,,,0,0
+X011,637,Annina B. Schmid,annina b. schmid,https://openalex.org/A5050588381,,,,,,,0,0
+X011,638,Ella Schofield,ella schofield,https://openalex.org/A5069190446,,,,,,,0,0
+X011,639,Gavin Screaton,gavin screaton,https://openalex.org/A5088147193,,,,,,,0,0
+X011,640,Samiullah Seddiqi,samiullah seddiqi,https://openalex.org/A5088829623,,,,,,,0,0
+X011,641,Rameswara R. Segireddy,rameswara r. segireddy,https://openalex.org/A5055697536,,,,,,,0,0
+X011,642,Roberta Senger,roberta senger,https://openalex.org/A5017166686,,,,,,,0,0
+X011,643,Sonia Serrano,sonia serrano,https://openalex.org/A5109498073,,,,,,,0,0
+X011,644,Rajiv Shah,rajiv shah,https://openalex.org/A5029778318,,,,,,,0,0
+X011,645,Imam H. Shaik,imam h. shaik,https://openalex.org/A5017648677,,,,,,,0,0
+X011,646,Hannah Sharpe,hannah sharpe,https://openalex.org/A5011246294,,,,,,,0,0
+X011,647,Katherine Sharrocks,katherine sharrocks,https://openalex.org/A5012798164,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,648,R. H. Shaw,r. h. shaw,https://openalex.org/A5069883240,,,,,,,0,0
+X011,649,Adam Shea,adam shea,https://openalex.org/A5112590066,,,,,,,0,0
+X011,650,Amy Shepherd,amy shepherd,https://openalex.org/A5069437926,,,,,,,0,0
+X011,651,James G. Shepherd,james g. shepherd,https://openalex.org/A5056851126,,,,,,,0,0
+X011,652,Farah Shiham,farah shiham,https://openalex.org/A5110729442,,,,,,,0,0
+X011,653,Emad Sidhom,emad sidhom,https://openalex.org/A5062022897,,,,,,,0,0
+X011,654,Sarah E. Silk,sarah e. silk,https://openalex.org/A5063777614,,,,,,,0,0
+X011,655,Antonio Carlos da Silva Moraes,antonio carlos da silva moraes,https://openalex.org/A5103955483,,,,,,,0,0
+X011,656,Gilberto Silva‐Junior,gilberto silva‐junior,https://openalex.org/A5033005945,,,,,,,0,0
+X011,657,Laura Silva-Reyes,laura silva-reyes,https://openalex.org/A5025398517,,,,,,,0,0
+X011,658,Anderson Donelli da Silveira,anderson donelli da silveira,https://openalex.org/A5087659848,,,,,,,0,0
+X011,659,Mariana B.V. Silveira,mariana b.v. silveira,https://openalex.org/A5109215404,,,,,,,0,0
+X011,660,J. Sinha,j. sinha,https://openalex.org/A5056364600,,,,,,,0,0
+X011,661,Donal Skelly,donal skelly,https://openalex.org/A5041463926,,,,,,,0,0
+X011,662,Daniel C. Smith,daniel c. smith,https://openalex.org/A5024264885,,,,,,,0,0
+X011,663,N Smith,n smith,https://openalex.org/A5004147050,,,,,,,0,0
+X011,664,H. SMITH,h. smith,https://openalex.org/A5077880407,,,,,,,0,0
+X011,665,David J. Smith,david j. smith,https://openalex.org/A5100735790,,,,,,,0,0
+X011,666,Catherine C. Smith,catherine c. smith,https://openalex.org/A5103476745,,,,,,,0,0
+X011,667,Airanuedida Silva Soares,airanuedida silva soares,https://openalex.org/A5058865240,,,,,,,0,0
+X011,668,Tiago Soares,tiago soares,https://openalex.org/A5103179783,,,,,,,0,0
+X011,669,Carla Solórzano,carla solórzano,https://openalex.org/A5043221138,,,,,,,0,0
+X011,670,Guilherme Geraldo Lovato Sorio,guilherme geraldo lovato sorio,https://openalex.org/A5057775905,,,,,,,0,0
+X011,671,Kim Sorley,kim sorley,https://openalex.org/A5032370777,,,,,,,0,0
+X011,672,Tiffany Sosa-Rodriguez,tiffany sosa-rodriguez,https://openalex.org/A5097498691,,,,,,,0,0
+X011,673,Cinthia M.C.D.L. Souza,cinthia m.c.d.l. souza,https://openalex.org/A5110729443,,,,,,,0,0
+X011,674,Bruno Solano de Freitas Souza,bruno solano de freitas souza,https://openalex.org/A5087697204,,,,,,,0,0
+X011,675,Alessandra R. Souza,alessandra r. souza,https://openalex.org/A5086584135,,,,,,,0,0
+X011,676,Alexandra J. Spencer,alexandra j. spencer,https://openalex.org/A5052789342,,,,,,,0,0
+X011,677,Fernanda Spina,fernanda spina,https://openalex.org/A5036041349,,,,,,,0,0
+X011,678,Louise Spoors,louise spoors,https://openalex.org/A5015982792,,,,,,,0,0
+X011,679,Lizzie Stafford,lizzie stafford,https://openalex.org/A5047090158,,,,,,,0,0
+X011,680,Imogen Stamford,imogen stamford,https://openalex.org/A5090715554,,,,,,,0,0
+X011,681,Igor Starinskij,igor starinskij,https://openalex.org/A5025926639,,,,,,,0,0
+X011,682,Ricardo Stein,ricardo stein,https://openalex.org/A5033199964,,,,,,,0,0
+X011,683,Jill Steven,jill steven,https://openalex.org/A5085928738,,,,,,,0,0
+X011,684,Lisa Stockdale,lisa stockdale,https://openalex.org/A5040714500,,,,,,,0,0
+X011,685,Lisa V. Stockwell,lisa v. stockwell,https://openalex.org/A5112590067,,,,,,,0,0
+X011,686,Louise Strickland,louise strickland,https://openalex.org/A5027557559,,,,,,,0,0
+X011,687,Arabella C. Stuart,arabella c. stuart,https://openalex.org/A5110729444,,,,,,,0,0
+X011,688,Ann Sturdy,ann sturdy,https://openalex.org/A5004176838,,,,,,,0,0
+X011,689,Natalina Sutton,natalina sutton,https://openalex.org/A5038188913,,,,,,,0,0
+X011,690,Anna Szigeti,anna szigeti,https://openalex.org/A5076090241,,,,,,,0,0
+X011,691,Abdessamad Tahiri‐Alaoui,abdessamad tahiri‐alaoui,https://openalex.org/A5021155198,,,,,,,0,0
+X011,692,Rachel Tanner,rachel tanner,https://openalex.org/A5046227670,,,,,,,0,0
+X011,693,Carol Taoushanis,carol taoushanis,https://openalex.org/A5064644738,,,,,,,0,0
+X011,694,Alexander W. Tarr,alexander w. tarr,https://openalex.org/A5027895154,,,,,,,0,0
+X011,695,Keja Taylor,keja taylor,https://openalex.org/A5033974955,,,,,,,0,0
+X011,696,Ursula Taylor,ursula taylor,https://openalex.org/A5028427643,,,,,,,0,0
+X011,697,Iona J. Taylor,iona j. taylor,https://openalex.org/A5065406333,,,,,,,0,0
+X011,698,Justin Taylor,justin taylor,https://openalex.org/A5089377441,,,,,,,0,0
+X011,699,Rebecca te Water Naudé,rebecca te water naudé,https://openalex.org/A5048225178,,,,,,,0,0
+X011,700,Yrene Themistocleous,yrene themistocleous,https://openalex.org/A5103098667,,,,,,,0,0
+X011,701,Andreas C. Themistocleous,andreas c. themistocleous,https://openalex.org/A5062350813,,,,,,,0,0
+X011,702,Merin Thomas,merin thomas,https://openalex.org/A5071894476,,,,,,,0,0
+X011,703,Kelly Thomas,kelly thomas,https://openalex.org/A5018311449,,,,,,,0,0
+X011,704,Tonia M. Thomas,tonia m. thomas,https://openalex.org/A5046710130,,,,,,,0,0
+X011,705,Asha Thombrayil,asha thombrayil,https://openalex.org/A5045179917,,,,,,,0,0
+X011,706,Fawziyah Thompson,fawziyah thompson,https://openalex.org/A5054159921,,,,,,,0,0
+X011,707,Amber Thompson,amber thompson,https://openalex.org/A5102835751,,,,,,,0,0
+X011,708,Kevin Thompson,kevin thompson,https://openalex.org/A5051225789,,,,,,,0,0
+X011,709,Ameeka Thompson,ameeka thompson,https://openalex.org/A5061876310,,,,,,,0,0
+X011,710,Julia Thomson,julia thomson,https://openalex.org/A5084395144,,,,,,,0,0
+X011,711,V Thornton-Jones,v thornton-jones,https://openalex.org/A5109543763,,,,,,,0,0
+X011,712,Patrick J. Tighe,patrick j. tighe,https://openalex.org/A5078138642,,,,,,,0,0
+X011,713,Lygia Accioly Tinoco,lygia accioly tinoco,https://openalex.org/A5010482328,,,,,,,0,0
+X011,714,Gerlynn Tiongson,gerlynn tiongson,https://openalex.org/A5053716761,,,,,,,0,0
+X011,715,Bonolo Tladinyane,bonolo tladinyane,https://openalex.org/A5097472918,,,,,,,0,0
+X011,716,Michele Tomasicchio,michele tomasicchio,https://openalex.org/A5068762878,,,,,,,0,0
+X011,717,Adriana Tomić,adriana tomić,https://openalex.org/A5038820905,,,,,,,0,0
+X011,718,Susan Tonks,susan tonks,https://openalex.org/A5105989577,,,,,,,0,0
+X011,719,James Towner,james towner,https://openalex.org/A5019807135,,,,,,,0,0
+X011,720,Nguyen Tran,nguyen tran,https://openalex.org/A5064522649,,,,,,,0,0
+X011,721,Julia A. Tree,julia a. tree,https://openalex.org/A5017805469,,,,,,,0,0
+X011,722,Gerry Trillana,gerry trillana,https://openalex.org/A5087993195,,,,,,,0,0
+X011,723,Charlotte Trinham,charlotte trinham,https://openalex.org/A5062000318,,,,,,,0,0
+X011,724,Rose Trivett,rose trivett,https://openalex.org/A5020271841,,,,,,,0,0
+X011,725,Adam Truby,adam truby,https://openalex.org/A5044856950,,,,,,,0,0
+X011,726,Betty Lebogang Tsheko,betty lebogang tsheko,https://openalex.org/A5097472919,,,,,,,0,0
+X011,727,Aadil Turabi,aadil turabi,https://openalex.org/A5103941796,,,,,,,0,0
+X011,728,Richard Turner,richard turner,https://openalex.org/A5000765586,,,,,,,0,0
+X011,729,Cheryl Turner,cheryl turner,https://openalex.org/A5114002118,,,,,,,0,0
+X011,730,Marta Ulaszewska,marta ulaszewska,https://openalex.org/A5046437152,,,,,,,0,0
+X011,731,Benjamin R. Underwood,benjamin r. underwood,https://openalex.org/A5018583541,,,,,,,0,0
+X011,732,Rachel Varughese,rachel varughese,https://openalex.org/A5030640654,,,,,,,0,0
+X011,733,Dennis Verbart,dennis verbart,https://openalex.org/A5034553581,,,,,,,0,0
+X011,734,Marije K. Verheul,marije k. verheul,https://openalex.org/A5059361835,,,,,,,0,0
+X011,735,Iason Vichos,iason vichos,https://openalex.org/A5005433406,,,,,,,0,0
+X011,736,Taiane Alves Vieira,taiane alves vieira,https://openalex.org/A5010107337,,,,,,,0,0
+X011,737,Claire S. Waddington,claire s. waddington,https://openalex.org/A5073282795,,,,,,,0,0
+X011,738,Laura M. Walker,laura m. walker,https://openalex.org/A5055002120,,,,,,,0,0
+X011,739,Erica J. Wallis,erica j. wallis,https://openalex.org/A5110860259,,,,,,,0,0
+X011,740,Matthew E. Wand,matthew e. wand,https://openalex.org/A5065030535,,,,,,,0,0
+X011,741,Deborah Warbick,deborah warbick,https://openalex.org/A5098211686,,,,,,,0,0
+X011,742,T. M. Wardell,t. m. wardell,https://openalex.org/A5061754327,,,,,,,0,0
+X011,743,George M. Warimwe,george m. warimwe,https://openalex.org/A5089192522,,,,,,,0,0
+X011,744,Sarah Warren,sarah warren,https://openalex.org/A5108783826,,,,,,,0,0
+X011,745,Bridget Watkins,bridget watkins,https://openalex.org/A5105420639,,,,,,,0,0
+X011,746,Ekaterina Watson,ekaterina watson,https://openalex.org/A5017702537,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,747,Stewart Webb,stewart webb,https://openalex.org/A5045829651,,,,,,,0,0
+X011,748,Alice Webb-Bridges,alice webb-bridges,https://openalex.org/A5043669146,,University of London,university of london,https://openalex.org/I124357947,GB,,0,0
+X011,749,Angela C Webster,angela c webster,https://openalex.org/A5039834479,,,,,,,0,0
+X011,750,Jessica Welch,jessica welch,https://openalex.org/A5030074026,,,,,,,0,0
+X011,751,Jeanette Wells,jeanette wells,https://openalex.org/A5111974110,,,,,,,0,0
+X011,752,Alison C. West,alison c. west,https://openalex.org/A5109342619,,,,,,,0,0
+X011,753,Caroline White,caroline white,https://openalex.org/A5109087422,,,,,,,0,0
+X011,754,Rachel White,rachel white,https://openalex.org/A5108727262,,,,,,,0,0
+X011,755,Paul Williams,paul williams,https://openalex.org/A5104068601,,,,,,,0,0
+X011,756,Rachel Williams,rachel williams,https://openalex.org/A5007694269,,,,,,,0,0
+X011,757,Rebecca Winslow,rebecca winslow,https://openalex.org/A5042705250,,,,,,,0,0
+X011,758,Mark Woodyer,mark woodyer,https://openalex.org/A5079410056,,,,,,,0,0
+X011,759,Andrew Worth,andrew worth,https://openalex.org/A5034779320,,,,,,,0,0
+X011,760,Danny Wright,danny wright,,,,,,,,0,0
+X011,761,Marzena Wroblewska,marzena wroblewska,https://openalex.org/A5102381340,,,,,,,0,0
+X011,762,Andy Yao,andy yao,https://openalex.org/A5018069446,,,,,,,0,0
+X011,763,Rafael Leal Zimmer,rafael leal zimmer,https://openalex.org/A5069442025,,,,,,,0,0
+X011,764,Dalila Zizi,dalila zizi,https://openalex.org/A5049039369,,,,,,,0,0
+X011,765,Peter Zuidewind,peter zuidewind,https://openalex.org/A5042369584,,,,,,,0,1
+X013,1,David S. Khoury,david s. khoury,https://openalex.org/A5032696857,,UNSW Sydney,unsw sydney,https://openalex.org/I31746571,AU,,1,0
+X013,2,Deborah Cromer,deborah cromer,https://openalex.org/A5084962083,,UNSW Sydney,unsw sydney,https://openalex.org/I31746571,AU,,0,0
+X013,3,Arnold Reynaldi,arnold reynaldi,https://openalex.org/A5015179336,,UNSW Sydney,unsw sydney,https://openalex.org/I31746571,AU,,0,0
+X013,4,Timothy E. Schlub,timothy e. schlub,https://openalex.org/A5050240233,,The University of Sydney,the university of sydney,https://openalex.org/I129604602,AU,,0,0
+X013,5,Adam K. Wheatley,adam k. wheatley,https://openalex.org/A5002477860,,The University of Melbourne,the university of melbourne,https://openalex.org/I165779595,AU,,0,0
+X013,6,Jennifer A. Juno,jennifer a. juno,https://openalex.org/A5050741919,,The University of Melbourne,the university of melbourne,https://openalex.org/I165779595,AU,,0,0
+X013,7,Kanta Subbarao,kanta subbarao,https://openalex.org/A5074126857,,The University of Melbourne,the university of melbourne,https://openalex.org/I165779595,AU,,0,0
+X013,8,Stephen J. Kent,stephen j. kent,https://openalex.org/A5054025307,,Australian Research Council,australian research council,https://openalex.org/I1337719021,AU,,0,0
+X013,9,James A. Triccas,james a. triccas,https://openalex.org/A5037395365,,The University of Sydney,the university of sydney,https://openalex.org/I129604602,AU,,0,0
+X013,10,Miles P. Davenport,miles p. davenport,https://openalex.org/A5006896785,,UNSW Sydney,unsw sydney,https://openalex.org/I31746571,AU,,0,1
+X014,1,Roberto Salgado,roberto salgado,https://openalex.org/A5016015665,,Institut Jules Bordet,institut jules bordet,https://openalex.org/I2801838318,BE,,1,0
+X014,2,Carsten Denkert,carsten denkert,https://openalex.org/A5033698551,,Charité - Universitätsmedizin Berlin,charité - universitätsmedizin berlin,https://openalex.org/I7877124,DE,,0,0
+X014,3,Sandra Demaria,sandra demaria,https://openalex.org/A5052554629,,New York University,new york university,https://openalex.org/I57206974,US,,0,0
+X014,4,Nicolas Sirtaine,nicolas sirtaine,https://openalex.org/A5070651854,,Université Libre de Bruxelles,université libre de bruxelles,https://openalex.org/I132053463,BE,,0,0
+X014,5,Frederick Klauschen,frederick klauschen,https://openalex.org/A5058109622,,Charité - Universitätsmedizin Berlin,charité - universitätsmedizin berlin,https://openalex.org/I7877124,DE,,0,0
+X014,6,Giancarlo Pruneri,giancarlo pruneri,https://openalex.org/A5074436993,,University of Milan,university of milan,https://openalex.org/I189158943,IT,,0,0
+X014,7,Stephan Wienert,stephan wienert,https://openalex.org/A5072688829,,Charité - Universitätsmedizin Berlin,charité - universitätsmedizin berlin,https://openalex.org/I7877124,DE,,0,0
+X014,8,Gert Van den Eynden,gert van den eynden,https://openalex.org/A5107871618,,Antwerp University Hospital,antwerp university hospital,https://openalex.org/I4210102047,BE,,0,0
+X014,9,Frederick L. Baehner,frederick l. baehner,https://openalex.org/A5078606543,,"University of California, San Francisco","university of california, san francisco",https://openalex.org/I180670191,US,,0,0
+X014,10,Frédérique Penault‐Llorca,frédérique penault‐llorca,https://openalex.org/A5061340891,,Centre Jean Perrin,centre jean perrin,https://openalex.org/I4210124119,FR,,0,0
+X014,11,Edith A. Perez,edith a. perez,https://openalex.org/A5065306642,,,,,,,0,0
+X014,12,E. Aubrey Thompson,e. aubrey thompson,https://openalex.org/A5026692399,,Mayo Clinic in Florida,mayo clinic in florida,https://openalex.org/I4210146710,US,,0,0
+X014,13,W. Fraser Symmans,w. fraser symmans,https://openalex.org/A5001315712,,The University of Texas MD Anderson Cancer Center,the university of texas md anderson cancer center,https://openalex.org/I1343551460,US,,0,0
+X014,14,Andrea L. Richardson,andrea l. richardson,https://openalex.org/A5112504437,,Brigham and Women's Hospital,brigham and women's hospital,https://openalex.org/I1283280774,US,,0,0
+X014,15,Jane Brock,jane brock,https://openalex.org/A5112162438,,Harvard University,harvard university,https://openalex.org/I136199984,US,,0,0
+X014,16,Carmen Criscitiello,carmen criscitiello,https://openalex.org/A5000459628,,European Institute of Oncology,european institute of oncology,https://openalex.org/I6141010,IT,,0,0
+X014,17,Helen D. Bailey,helen d. bailey,https://openalex.org/A5001635051,,Genomic Health (United States),genomic health (united states),https://openalex.org/I4210161586,US,,0,0
+X014,18,M. Ignatiadis,m. ignatiadis,https://openalex.org/A5111729624,,Université Libre de Bruxelles,université libre de bruxelles,https://openalex.org/I132053463,BE,,0,0
+X014,19,Giuseppe Floris,giuseppe floris,https://openalex.org/A5065916841,,KU Leuven,ku leuven,https://openalex.org/I99464096,BE,,0,0
+X014,20,Joseph A. Sparano,joseph a. sparano,https://openalex.org/A5085875361,,Einstein Medical Center Philadelphia,einstein medical center philadelphia,https://openalex.org/I2801887358,US,,0,0
+X014,21,Zuzana Kos,zuzana kos,https://openalex.org/A5062958269,,University Health Network,university health network,https://openalex.org/I1325899441,CA,,0,0
+X014,22,Torsten O. Nielsen,torsten o. nielsen,https://openalex.org/A5065751654,,University of British Columbia,university of british columbia,https://openalex.org/I141945490,CA,,0,0
+X014,23,David L. Rimm,david l. rimm,https://openalex.org/A5027326018,,Yale University,yale university,https://openalex.org/I32971472,US,,0,0
+X014,24,Kimberly H. Allison,kimberly h. allison,https://openalex.org/A5090089564,,Stanford University,stanford university,https://openalex.org/I97018004,US,,0,0
+X014,25,Jorge S. Reis‐Filho,jorge s. reis‐filho,https://openalex.org/A5077235697,,Memorial Sloan Kettering Cancer Center,memorial sloan kettering cancer center,https://openalex.org/I1334819555,US,,0,0
+X014,26,Sibylle Loibl,sibylle loibl,https://openalex.org/A5087559224,,German Breast group,german breast group,https://openalex.org/I4210130803,DE,,0,0
+X014,27,Christos Sotiriou,christos sotiriou,https://openalex.org/A5057269336,,Université Libre de Bruxelles,université libre de bruxelles,https://openalex.org/I132053463,BE,,0,0
+X014,28,Giuseppe Viale,giuseppe viale,https://openalex.org/A5088697304,,University of Milan,university of milan,https://openalex.org/I189158943,IT,,0,0
+X014,29,Sunil Badve,sunil badve,https://openalex.org/A5006346528,,Indiana University – Purdue University Indianapolis,indiana university – purdue university indianapolis,https://openalex.org/I55769427,US,,0,0
+X014,30,Sylvia Adams,sylvia adams,https://openalex.org/A5035762260,,New York University,new york university,https://openalex.org/I57206974,US,,0,0
+X014,31,Karen Willard‐Gallo,karen willard‐gallo,https://openalex.org/A5048023873,,Université Libre de Bruxelles,université libre de bruxelles,https://openalex.org/I132053463,BE,,0,0
+X014,32,Sherene Loi,sherene loi,https://openalex.org/A5010278367,,The University of Melbourne,the university of melbourne,https://openalex.org/I165779595,AU,,0,1
+X015,1,Jennifer M. Dan,jennifer m. dan,https://openalex.org/A5062245393,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,1,0
+X015,2,José Mateus,josé mateus,https://openalex.org/A5063444034,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,3,Yu Kato,yu kato,https://openalex.org/A5043269044,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,4,Kathryn M. Hastie,kathryn m. hastie,https://openalex.org/A5079049312,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,5,Esther Dawen Yu,esther dawen yu,https://openalex.org/A5058527340,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,6,Caterina E. Faliti,caterina e. faliti,https://openalex.org/A5073712922,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,7,Alba Grifoni,alba grifoni,https://openalex.org/A5083647614,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,8,Sydney I. Ramirez,sydney i. ramirez,https://openalex.org/A5019108499,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,9,Sonya Haupt,sonya haupt,https://openalex.org/A5076126056,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,10,April Frazier,april frazier,https://openalex.org/A5044515449,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,11,Catherine Nakao,catherine nakao,https://openalex.org/A5102725089,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,12,Vamseedhar Rayaprolu,vamseedhar rayaprolu,https://openalex.org/A5053400296,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,13,Stephen A. Rawlings,stephen a. rawlings,https://openalex.org/A5059158572,,University of California San Diego,university of california san diego,https://openalex.org/I36258959,US,,0,0
+X015,14,Bjoern Peters,bjoern peters,https://openalex.org/A5023547268,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,15,Florian Krammer,florian krammer,https://openalex.org/A5071125492,,Icahn School of Medicine at Mount Sinai,icahn school of medicine at mount sinai,https://openalex.org/I98704320,US,,0,0
+X015,16,Viviana Simon,viviana simon,https://openalex.org/A5101904769,,Icahn School of Medicine at Mount Sinai,icahn school of medicine at mount sinai,https://openalex.org/I98704320,US,,0,0
+X015,17,Erica Ollmann Saphire,erica ollmann saphire,https://openalex.org/A5067885626,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,18,Davey M. Smith,davey m. smith,https://openalex.org/A5044677503,,University of California San Diego,university of california san diego,https://openalex.org/I36258959,US,,0,0
+X015,19,Daniela Weiskopf,daniela weiskopf,https://openalex.org/A5071431150,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,20,Alessandro Sette,alessandro sette,https://openalex.org/A5010966529,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,0
+X015,21,Shane Crotty,shane crotty,https://openalex.org/A5030160770,,La Jolla Institute for Immunology,la jolla institute for immunology,https://openalex.org/I1311191458,US,,0,1
+X016,1,Bo Li,bo li,https://openalex.org/A5100374468,,Harvard University,harvard university,https://openalex.org/I136199984,US,,1,0
+X016,2,Eric A. Severson,eric a. severson,https://openalex.org/A5026556414,,Dana-Farber Cancer Institute,dana-farber cancer institute,https://openalex.org/I4210117453,US,,0,0
+X016,3,Jean‐Christophe Pignon,jean‐christophe pignon,https://openalex.org/A5019242653,,Brigham and Women's Hospital,brigham and women's hospital,https://openalex.org/I1283280774,US,,0,0
+X016,4,Haoquan Zhao,haoquan zhao,https://openalex.org/A5007963451,,Dana-Farber Cancer Institute,dana-farber cancer institute,https://openalex.org/I4210117453,US,,0,0
+X016,5,Taiwen Li,taiwen li,https://openalex.org/A5036664787,,Sichuan University,sichuan university,https://openalex.org/I24185976,CN,,0,0
+X016,6,Jesse Novak,jesse novak,https://openalex.org/A5063252078,,Harvard University,harvard university,https://openalex.org/I136199984,US,,0,0
+X016,7,Peng Jiang,peng jiang,https://openalex.org/A5025010135,,Dana-Farber Cancer Institute,dana-farber cancer institute,https://openalex.org/I4210117453,US,,0,0
+X016,8,Hui Shen,hui shen,https://openalex.org/A5015458809,,Van Andel Institute,van andel institute,https://openalex.org/I1317189400,US,,0,0
+X016,9,Jon C. Aster,jon c. aster,https://openalex.org/A5029821721,,Brigham and Women's Hospital,brigham and women's hospital,https://openalex.org/I1283280774,US,,0,0
+X016,10,Scott J. Rodig,scott j. rodig,https://openalex.org/A5058975989,,Brigham and Women's Hospital,brigham and women's hospital,https://openalex.org/I1283280774,US,,0,0
+X016,11,Sabina Signoretti,sabina signoretti,https://openalex.org/A5046795494,,Brigham and Women's Hospital,brigham and women's hospital,https://openalex.org/I1283280774,US,,0,0
+X016,12,Jun S. Liu,jun s. liu,https://openalex.org/A5012820890,,Harvard University,harvard university,https://openalex.org/I136199984,US,,0,0
+X016,13,X. Shirley Liu,x. shirley liu,https://openalex.org/A5045575546,,Dana-Farber Cancer Institute,dana-farber cancer institute,https://openalex.org/I4210117453,US,,0,1
+X017,1,Bruce Dunn,bruce dunn,https://openalex.org/A5062699080,,"University of California, Los Angeles","university of california, los angeles",https://openalex.org/I161318765,US,,1,0
+X017,2,Haresh Kamath,haresh kamath,https://openalex.org/A5094087327,,Electric Power Research Institute,electric power research institute,https://openalex.org/I1335486098,US,,0,0
+X017,3,Jean‐Marie Tarascon,jean‐marie tarascon,https://openalex.org/A5019830612,,Collège de France,collège de france,https://openalex.org/I187986737,FR,,0,1
+X019,1,Dominique Larcher,dominique larcher,https://openalex.org/A5012050242,,Centre National de la Recherche Scientifique,centre national de la recherche scientifique,https://openalex.org/I1294671590,FR,,1,0
+X019,2,J. M. Tarascon,j. m. tarascon,https://openalex.org/A5111563280,,,,,,,0,1
+X020,1,Naoki Nitta,naoki nitta,https://openalex.org/A5102232595,,Georgia Institute of Technology,georgia institute of technology,https://openalex.org/I130701444,US,,1,0
+X020,2,Feixiang Wu,feixiang wu,https://openalex.org/A5089699624,,Georgia Institute of Technology,georgia institute of technology,https://openalex.org/I130701444,US,,0,0
+X020,3,Jung Tae Lee,jung tae lee,https://openalex.org/A5101810229,,Georgia Institute of Technology,georgia institute of technology,https://openalex.org/I130701444,US,,0,0
+X020,4,Gleb Yushin,gleb yushin,https://openalex.org/A5061542135,,Georgia Institute of Technology,georgia institute of technology,https://openalex.org/I130701444,US,,0,1
+X022,1,John B. Goodenough,john b. goodenough,https://openalex.org/A5088016695,,The University of Texas at Austin,the university of texas at austin,https://openalex.org/I86519309,US,,1,0
+X022,2,Youngsik Kim,youngsik kim,https://openalex.org/A5100666935,,The University of Texas at Austin,the university of texas at austin,https://openalex.org/I86519309,US,,0,1
+X023,1,A. K. Padhi,a. k. padhi,https://openalex.org/A5012786051,,The University of Texas at Austin,the university of texas at austin,https://openalex.org/I86519309,US,,1,0
+X023,2,K.S. Nanjundaswamy,k.s. nanjundaswamy,https://openalex.org/A5068981374,,The University of Texas at Austin,the university of texas at austin,https://openalex.org/I86519309,US,,0,0
+X023,3,John B. Goodenough,john b. goodenough,https://openalex.org/A5088016695,,The University of Texas at Austin,the university of texas at austin,https://openalex.org/I86519309,US,,0,1
+X030,1,Mark D. Wilkinson,mark d. wilkinson,https://openalex.org/A5067974158,,Centre for Plant Biotechnology and Genomics,centre for plant biotechnology and genomics,https://openalex.org/I4210162265,ES,,1,0
+X030,2,Michel Dumontier,michel dumontier,https://openalex.org/A5044836472,,Stanford University,stanford university,https://openalex.org/I97018004,US,,0,0
+X030,3,IJsbrand Jan Aalbersberg,ijsbrand jan aalbersberg,https://openalex.org/A5028351438,,RELX Group (Netherlands),relx group (netherlands),https://openalex.org/I1318003438,NL,,0,0
+X030,4,Gabrielle Appleton,gabrielle appleton,https://openalex.org/A5030388625,,RELX Group (Netherlands),relx group (netherlands),https://openalex.org/I1318003438,NL,,0,0
+X030,5,Myles Axton,myles axton,https://openalex.org/A5027743525,,The Nature Conservancy,the nature conservancy,https://openalex.org/I1280640908,US,,0,0
+X030,6,Arie Baak,arie baak,https://openalex.org/A5103172054,,EuroQol Research Foundation,euroqol research foundation,https://openalex.org/I4210108549,NL,,0,0
+X030,7,Niklas Blomberg,niklas blomberg,https://openalex.org/A5010916394,,Wellcome Sanger Institute,wellcome sanger institute,https://openalex.org/I2802476451,GB,,0,0
+X030,8,Jan‐Willem Boiten,jan‐willem boiten,https://openalex.org/A5069885178,,Lygature,lygature,https://openalex.org/I4210133293,NL,,0,0
+X030,9,Luiz Olavo Bonino da Silva Santos,luiz olavo bonino da silva santos,https://openalex.org/A5067310105,,Vrije Universiteit Amsterdam,vrije universiteit amsterdam,https://openalex.org/I865915315,NL,,0,0
+X030,10,Philip E. Bourne,philip e. bourne,https://openalex.org/A5075833022,,National Institutes of Health,national institutes of health,https://openalex.org/I1299303238,US,,0,0
+X030,11,Jildau Bouwman,jildau bouwman,https://openalex.org/A5061463439,,Pension Fund for Care and Well-Being,pension fund for care and well-being,https://openalex.org/I4210164629,NL,,0,0
+X030,12,Anthony J. Brookes,anthony j. brookes,https://openalex.org/A5007022165,,University of Leicester,university of leicester,https://openalex.org/I153648349,GB,,0,0
+X030,13,Tim W. Clark,tim w. clark,https://openalex.org/A5007020202,,Harvard University,harvard university,https://openalex.org/I136199984,US,,0,0
+X030,14,Mercè Crosas,mercè crosas,https://openalex.org/A5056421325,,Harvard University Press,harvard university press,https://openalex.org/I2801851002,US,,0,0
+X030,15,Ingrid Dillo,ingrid dillo,https://openalex.org/A5086032272,,Data Archiving Networked Services (DANS),data archiving networked services (dans),https://openalex.org/I4210089348,NL,,0,0
+X030,16,Olivier Dumon,olivier dumon,https://openalex.org/A5050655123,,RELX Group (Netherlands),relx group (netherlands),https://openalex.org/I1318003438,NL,,0,0
+X030,17,Scott Edmunds,scott edmunds,https://openalex.org/A5091565842,,BGI Group (China),bgi group (china),https://openalex.org/I100135526,CN,,0,0
+X030,18,Chris T. Evelo,chris t. evelo,https://openalex.org/A5075750072,,Maastricht University,maastricht university,https://openalex.org/I34352273,NL,,0,0
+X030,19,Richard Finkers,richard finkers,https://openalex.org/A5091360374,,Graduate School Experimental Plant Sciences,graduate school experimental plant sciences,https://openalex.org/I4210090479,NL,,0,0
+X030,20,Alejandra González-Beltrán,alejandra gonzález-beltrán,https://openalex.org/A5086246448,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X030,21,Alasdair J. G. Gray,alasdair j. g. gray,https://openalex.org/A5016133956,,Heriot-Watt University,heriot-watt university,https://openalex.org/I32062511,GB,,0,0
+X030,22,Paul Groth,paul groth,https://openalex.org/A5034924491,,RELX Group (Netherlands),relx group (netherlands),https://openalex.org/I1318003438,NL,,0,0
+X030,23,Carole Goble,carole goble,https://openalex.org/A5027899893,,University of Manchester,university of manchester,https://openalex.org/I28407311,GB,,0,0
+X030,24,Jeffrey S. Grethe,jeffrey s. grethe,https://openalex.org/A5076014872,,University of California San Diego,university of california san diego,https://openalex.org/I36258959,US,,0,0
+X030,25,Jaap Heringa,jaap heringa,https://openalex.org/A5103164604,,Dutch Institute for Healthcare Improvement,dutch institute for healthcare improvement,https://openalex.org/I4210160245,NL,,0,0
+X030,26,Peter A.C. ’t Hoen,peter a.c. ’t hoen,https://openalex.org/A5021033668,,Leiden University Medical Center,leiden university medical center,https://openalex.org/I2800006345,NL,,0,0
+X030,27,Rob Hooft,rob hooft,https://openalex.org/A5033074461,,Nederlandse Spoorwegen,nederlandse spoorwegen,https://openalex.org/I2802430469,NL,,0,0
+X030,28,Tobias Kuhn,tobias kuhn,https://openalex.org/A5016394820,,Vrije Universiteit Amsterdam,vrije universiteit amsterdam,https://openalex.org/I865915315,NL,,0,0
+X030,29,Ruben Kok,ruben kok,https://openalex.org/A5069864756,,Dutch Institute for Healthcare Improvement,dutch institute for healthcare improvement,https://openalex.org/I4210160245,NL,,0,0
+X030,30,Joost N. Kok,joost n. kok,https://openalex.org/A5012010960,,Leiden University,leiden university,https://openalex.org/I121797337,NL,,0,0
+X030,31,Scott J. Lusher,scott j. lusher,https://openalex.org/A5076459682,,Netherlands eScience Center,netherlands escience center,https://openalex.org/I4210095242,NL,,0,0
+X030,32,Maryann E. Martone,maryann e. martone,https://openalex.org/A5061037631,,Space Micro (United States),space micro (united states),https://openalex.org/I4210117836,US,,0,0
+X030,33,Albert Mons,albert mons,https://openalex.org/A5082106745,,Clinical Research Consultants (United States),clinical research consultants (united states),https://openalex.org/I4210133584,US,,0,0
+X030,34,Abel L. Packer,abel l. packer,https://openalex.org/A5074742346,,Fundação de Apoio à Universidade Federal de São Paulo,fundação de apoio à universidade federal de são paulo,https://openalex.org/I4210090944,BR,,0,0
+X030,35,Bengt Persson,bengt persson,https://openalex.org/A5052620448,,Uppsala University,uppsala university,https://openalex.org/I123387679,SE,,0,0
+X030,36,Philippe Rocca‐Serra,philippe rocca‐serra,https://openalex.org/A5018395535,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X030,37,Marco Roos,marco roos,https://openalex.org/A5021179422,,Leiden University Medical Center,leiden university medical center,https://openalex.org/I2800006345,NL,,0,0
+X030,38,René van Schaik,rené van schaik,https://openalex.org/A5010012493,,Bayer (Belgium),bayer (belgium),https://openalex.org/I4210092757,BE,,0,0
+X030,39,Susanna‐Assunta Sansone,susanna‐assunta sansone,https://openalex.org/A5008806860,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X030,40,Erik Schultes,erik schultes,https://openalex.org/A5043231938,,Leiden University,leiden university,https://openalex.org/I121797337,NL,,0,0
+X030,41,Thierry Sengstag,thierry sengstag,https://openalex.org/A5027225010,,SIB Swiss Institute of Bioinformatics,sib swiss institute of bioinformatics,https://openalex.org/I12708293,CH,,0,0
+X030,42,Ted Slater,ted slater,https://openalex.org/A5003303412,,Toray (United States),toray (united states),https://openalex.org/I31586040,US,,0,0
+X030,43,George Strawn,george strawn,https://openalex.org/A5082263504,,,,,,,0,0
+X030,44,Morris A. Swertz,morris a. swertz,https://openalex.org/A5052368642,,University Medical Center Groningen,university medical center groningen,https://openalex.org/I1334415907,NL,,0,0
+X030,45,Mark Thompson,mark thompson,https://openalex.org/A5039828193,,Leiden University Medical Center,leiden university medical center,https://openalex.org/I2800006345,NL,,0,0
+X030,46,Johan van der Lei,johan van der lei,https://openalex.org/A5023215576,,Erasmus MC,erasmus mc,https://openalex.org/I2801952686,NL,,0,0
+X030,47,Erik M. van Mulligen,erik m. van mulligen,https://openalex.org/A5053857782,,Erasmus MC,erasmus mc,https://openalex.org/I2801952686,NL,,0,0
+X030,48,Jan Velterop,jan velterop,https://openalex.org/A5001384753,,,,,,,0,0
+X030,49,Andra Waagmeester,andra waagmeester,https://openalex.org/A5048705669,,Province of Antwerp,province of antwerp,https://openalex.org/I4210119540,BE,,0,0
+X030,50,Peter Wittenburg,peter wittenburg,https://openalex.org/A5056816256,,Max Planck Computing and Data Facility,max planck computing and data facility,https://openalex.org/I4210132734,DE,,0,0
+X030,51,Katherine Wolstencroft,katherine wolstencroft,https://openalex.org/A5087859284,,Leiden University,leiden university,https://openalex.org/I121797337,NL,,0,0
+X030,52,Jun Zhao,jun zhao,https://openalex.org/A5100744623,,University of Oxford,university of oxford,https://openalex.org/I40120149,GB,,0,0
+X030,53,Barend Mons,barend mons,https://openalex.org/A5070745825,,Leiden University Medical Center,leiden university medical center,https://openalex.org/I2800006345,NL,,0,1

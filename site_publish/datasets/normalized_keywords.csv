@@ -1,0 +1,721 @@
+﻿paper_id,case_tag,keyword_raw,keyword_normalized
+G01,graphene,electric field,electric field
+G01,graphene,graphene,graphene
+G01,graphene,fullerene,fullerene
+G01,graphene,field-effect transistor,field-effect transistor
+G01,graphene,carbon fibers,carbon fibers
+G01,graphene,ballistic conduction,ballistic conduction
+G01,graphene,metal,metal
+G01,graphene,field (mathematics),field (mathematics)
+G01,graphene,thin film,thin film
+G01,graphene,condensed matter physics,condensed matter physics
+G01,graphene,transistor,transistor
+G01,graphene,chemical physics,chemical physics
+G01,graphene,optoelectronics,optoelectronics
+G01,graphene,composite material,composite material
+G01,graphene,electron,electron
+G01,graphene,voltage,voltage
+G01,graphene,electric field,electric field
+G01,graphene,graphene,graphene
+G01,graphene,fullerene,fullerene
+G01,graphene,field-effect transistor,field-effect transistor
+G01,graphene,carbon fibers,carbon fibers
+G01,graphene,ballistic conduction,ballistic conduction
+G01,graphene,metal,metal
+G01,graphene,field (mathematics),field (mathematics)
+G02,graphene,massless particle,massless particle
+G02,graphene,dirac fermion,dirac fermion
+G02,graphene,graphene,graphene
+G02,graphene,fermion,fermion
+G02,graphene,dirac (video compression format),dirac (video compression format)
+G02,graphene,mathematical physics,mathematical physics
+G02,graphene,quantum mechanics,quantum mechanics
+G02,graphene,neutrino,neutrino
+G02,graphene,massless particle,massless particle
+G02,graphene,dirac fermion,dirac fermion
+G02,graphene,graphene,graphene
+G02,graphene,fermion,fermion
+G02,graphene,dirac (video compression format),dirac (video compression format)
+G02,graphene,mathematical physics,mathematical physics
+G02,graphene,quantum mechanics,quantum mechanics
+G02,graphene,neutrino,neutrino
+G03,graphene,graphene,graphene
+G03,graphene,condensed matter physics,condensed matter physics
+G03,graphene,quantum hall effect,quantum hall effect
+G03,graphene,electron,electron
+G03,graphene,landau quantization,landau quantization
+G03,graphene,quantum point contact,quantum point contact
+G03,graphene,quantum well,quantum well
+G03,graphene,quantum mechanics,quantum mechanics
+G03,graphene,graphene,graphene
+G03,graphene,condensed matter physics,condensed matter physics
+G03,graphene,quantum hall effect,quantum hall effect
+G03,graphene,electron,electron
+G03,graphene,landau quantization,landau quantization
+G03,graphene,quantum point contact,quantum point contact
+G03,graphene,quantum well,quantum well
+G03,graphene,quantum mechanics,quantum mechanics
+G04,graphene,graphene,graphene
+G04,graphene,theoretical physics,theoretical physics
+G04,graphene,quantum mechanics,quantum mechanics
+G04,graphene,graphene,graphene
+G04,graphene,theoretical physics,theoretical physics
+G04,graphene,quantum mechanics,quantum mechanics
+G05,graphene,graphene,graphene
+G05,graphene,photonics,photonics
+G05,graphene,optoelectronics,optoelectronics
+G05,graphene,ultrashort pulse,ultrashort pulse
+G05,graphene,photodetector,photodetector
+G05,graphene,flexibility (engineering),flexibility (engineering)
+G05,graphene,band gap,band gap
+G05,graphene,laser,laser
+G05,graphene,optics,optics
+G05,graphene,graphene,graphene
+G05,graphene,photonics,photonics
+G05,graphene,optoelectronics,optoelectronics
+G05,graphene,ultrashort pulse,ultrashort pulse
+G05,graphene,photodetector,photodetector
+G05,graphene,flexibility (engineering),flexibility (engineering)
+G05,graphene,band gap,band gap
+G05,graphene,laser,laser
+G06,graphene,graphene,graphene
+G06,graphene,carbon fibers,carbon fibers
+G06,graphene,graphene nanoribbons,graphene nanoribbons
+G06,graphene,composite material,composite material
+G06,graphene,composite number,composite number
+G06,graphene,graphene,graphene
+G06,graphene,carbon fibers,carbon fibers
+G06,graphene,graphene nanoribbons,graphene nanoribbons
+G06,graphene,composite material,composite material
+G06,graphene,composite number,composite number
+M01,mRNA,rna,rna
+M01,mRNA,pseudouridine,pseudouridine
+M01,mRNA,tlr7,tlr7
+M01,mRNA,tlr3,tlr3
+M01,mRNA,innate immune system,innate immune system
+M01,mRNA,dna,dna
+M01,mRNA,nucleoside,nucleoside
+M01,mRNA,nucleic acid,nucleic acid
+M01,mRNA,tlr9,tlr9
+M01,mRNA,molecular biology,molecular biology
+M01,mRNA,toll-like receptor,toll-like receptor
+M01,mRNA,receptor,receptor
+M01,mRNA,gene,gene
+M01,mRNA,gene expression,gene expression
+M01,mRNA,dna methylation,dna methylation
+M01,mRNA,uridine,uridine
+M01,mRNA,rna,rna
+M01,mRNA,pseudouridine,pseudouridine
+M01,mRNA,tlr7,tlr7
+M01,mRNA,tlr3,tlr3
+M01,mRNA,innate immune system,innate immune system
+M01,mRNA,dna,dna
+M01,mRNA,nucleoside,nucleoside
+M01,mRNA,nucleic acid,nucleic acid
+M02,mRNA,genetic enhancement,genetic enhancement
+M02,mRNA,messenger rna,mrna
+M02,mRNA,immunogenicity,immunogenicity
+M02,mRNA,molecular biology,molecular biology
+M02,mRNA,gene expression,gene expression
+M02,mRNA,gene,gene
+M02,mRNA,receptor,receptor
+M02,mRNA,immunology,immunology
+M02,mRNA,immune system,immunity
+M02,mRNA,genetic enhancement,genetic enhancement
+M02,mRNA,messenger rna,mrna
+M02,mRNA,immunogenicity,immunogenicity
+M02,mRNA,molecular biology,molecular biology
+M02,mRNA,gene expression,gene expression
+M02,mRNA,gene,gene
+M02,mRNA,receptor,receptor
+M02,mRNA,immunology,immunology
+M03,mRNA,computational biology,computational biology
+M03,mRNA,cancer vaccine,cancer vaccine
+M03,mRNA,messenger rna,mrna
+M03,mRNA,biotechnology,biotechnology
+M03,mRNA,immunology,immunology
+M03,mRNA,immune system,immunity
+M03,mRNA,immunotherapy,immunotherapy
+M03,mRNA,genetics,genetics
+M03,mRNA,gene,gene
+M03,mRNA,computational biology,computational biology
+M03,mRNA,cancer vaccine,cancer vaccine
+M03,mRNA,messenger rna,mrna
+M03,mRNA,biotechnology,biotechnology
+M03,mRNA,immunology,immunology
+M03,mRNA,immune system,immunity
+M04,mRNA,pandemic,pandemic
+M04,mRNA,messenger rna,mrna
+M04,mRNA,virology,virology
+M04,mRNA,disease,disease
+M04,mRNA,immunology,immunology
+M04,mRNA,coronavirus disease 2019 (covid-19),covid-19
+M04,mRNA,gene,gene
+M04,mRNA,genetics,genetics
+M04,mRNA,pandemic,pandemic
+M04,mRNA,messenger rna,mrna
+M04,mRNA,virology,virology
+M04,mRNA,disease,disease
+M04,mRNA,immunology,immunology
+M04,mRNA,coronavirus disease 2019 (covid-19),covid-19
+M04,mRNA,gene,gene
+M05,mRNA,coronavirus disease 2019 (covid-19),covid-19
+M05,mRNA,severe acute respiratory syndrome coronavirus 2 (sars-cov-2),sars-cov-2
+M05,mRNA,2019-20 coronavirus outbreak,covid-19
+M05,mRNA,virology,virology
+M05,mRNA,business,business
+M05,mRNA,outbreak,outbreak
+M05,mRNA,coronavirus disease 2019 (covid-19),covid-19
+M05,mRNA,severe acute respiratory syndrome coronavirus 2 (sars-cov-2),sars-cov-2
+M05,mRNA,2019-20 coronavirus outbreak,covid-19
+M05,mRNA,virology,virology
+M05,mRNA,business,business
+M05,mRNA,outbreak,outbreak
+M05,mRNA,disease,disease
+M06,mRNA,aside,aside
+M06,mRNA,medline,medline
+M06,mRNA,clinical trial,clinical trial
+M06,mRNA,vaccination,vaccination
+M06,mRNA,intensive care medicine,intensive care medicine
+M06,mRNA,aside,aside
+M06,mRNA,medline,medline
+M06,mRNA,clinical trial,clinical trial
+M06,mRNA,vaccination,vaccination
+M06,mRNA,vaccine safety,vaccine safety
+M06,mRNA,public health,public health
+M06,mRNA,medical emergency,medical emergency
+B01,battery,intercalation (chemistry),intercalation (chemistry)
+B01,battery,electrochemistry,electrochemistry
+B01,battery,titanium,titanium
+B01,battery,cathode,cathode
+B01,battery,lithium (medication),lithium
+B01,battery,battery (electricity),battery
+B01,battery,disulfide bond,disulfide bond
+B01,battery,energy storage,energy storage
+B01,battery,titanio,titanio
+B01,battery,inorganic chemistry,inorganic chemistry
+B01,battery,redox,redox
+B01,battery,electrode,electrode
+B01,battery,organic chemistry,organic chemistry
+B01,battery,transition metal,transition metal
+B01,battery,catalysis,catalysis
+B01,battery,thermodynamics,thermodynamics
+B01,battery,intercalation (chemistry),intercalation (chemistry)
+B01,battery,electrochemistry,electrochemistry
+B01,battery,titanium,titanium
+B01,battery,cathode,cathode
+B01,battery,lithium (medication),lithium
+B01,battery,battery (electricity),battery
+B01,battery,disulfide bond,disulfide bond
+B01,battery,energy storage,energy storage
+B01,battery,titanio,titanio
+B02,battery,cathode,cathode
+B02,battery,lithium (medication),lithium
+B02,battery,electrochemistry,electrochemistry
+B02,battery,energy density,energy density
+B02,battery,voltage,voltage
+B02,battery,current density,current density
+B02,battery,range (aeronautics),range (aeronautics)
+B02,battery,open-circuit voltage,open-circuit voltage
+B02,battery,metal,metal
+B02,battery,extraction (chemistry),extraction (chemistry)
+B02,battery,cell voltage,cell voltage
+B02,battery,analytical chemistry (journal),analytical chemistry (journal)
+B02,battery,electrode,electrode
+B02,battery,anode,anode
+B02,battery,metallurgy,metallurgy
+B02,battery,composite material,composite material
+B02,battery,cathode,cathode
+B02,battery,lithium (medication),lithium
+B02,battery,electrochemistry,electrochemistry
+B02,battery,energy density,energy density
+B02,battery,voltage,voltage
+B02,battery,current density,current density
+B02,battery,range (aeronautics),range (aeronautics)
+B02,battery,open-circuit voltage,open-circuit voltage
+B02,battery,metal,metal
+B03,battery,battery (electricity),battery
+B03,battery,lithium (medication),lithium
+B03,battery,energy density,energy density
+B03,battery,energy storage,energy storage
+B03,battery,electronics,electronics
+B03,battery,power (physics),power (physics)
+B03,battery,battery (electricity),battery
+B03,battery,lithium (medication),lithium
+B03,battery,energy density,energy density
+B03,battery,energy storage,energy storage
+B03,battery,electronics,electronics
+B04,battery,electrolyte,electrolyte
+B04,battery,battery (electricity),battery
+B04,battery,anode,anode
+B04,battery,cathode,cathode
+B04,battery,electrode,electrode
+B04,battery,energy storage,energy storage
+B04,battery,electrochemistry,electrochemistry
+B04,battery,voltage,voltage
+B04,battery,ion,ion
+B04,battery,analytical chemistry (journal),analytical chemistry (journal)
+B04,battery,power (physics),power (physics)
+B04,battery,thermodynamics,thermodynamics
+B04,battery,organic chemistry,organic chemistry
+B04,battery,electrolyte,electrolyte
+B04,battery,battery (electricity),battery
+B04,battery,anode,anode
+B04,battery,cathode,cathode
+B04,battery,electrode,electrode
+B04,battery,energy storage,energy storage
+B04,battery,electrochemistry,electrochemistry
+B04,battery,voltage,voltage
+B04,battery,ion,ion
+B05,battery,milestone,milestone
+B05,battery,lithium (medication),lithium
+B05,battery,ion,ion
+B05,battery,history,history
+B05,battery,psychiatry,psychiatry
+B05,battery,milestone,milestone
+B05,battery,lithium (medication),lithium
+B05,battery,ion,ion
+B05,battery,history,history
+B05,battery,psychiatry,psychiatry
+B06,battery,lithium (medication),lithium
+B06,battery,battery (electricity),battery
+B06,battery,current (fluid),current (fluid)
+B06,battery,energy density,energy density
+B06,battery,psychiatry,psychiatry
+B06,battery,lithium (medication),lithium
+B06,battery,battery (electricity),battery
+B06,battery,current (fluid),current (fluid)
+B06,battery,energy density,energy density
+AI01,ai_for_science,materials processing,materials processing
+AI01,ai_for_science,manufacturing engineering,manufacturing engineering
+AI01,ai_for_science,materials processing,materials processing
+AI01,ai_for_science,manufacturing engineering,manufacturing engineering
+AI02,ai_for_science,informatics,informatics
+AI02,ai_for_science,domain (mathematical analysis),domain (mathematical analysis)
+AI02,ai_for_science,fingerprint (computing),fingerprint (computing)
+AI02,ai_for_science,property (philosophy),property (philosophy)
+AI02,ai_for_science,artificial intelligence,artificial intelligence
+AI02,ai_for_science,machine learning,machine learning
+AI02,ai_for_science,materials informatics,materials informatics
+AI02,ai_for_science,computation,computation
+AI02,ai_for_science,data mining,data mining
+AI02,ai_for_science,management science,management science
+AI02,ai_for_science,health informatics,health informatics
+AI02,ai_for_science,engineering informatics,engineering informatics
+AI02,ai_for_science,algorithm,algorithm
+AI02,ai_for_science,mathematics,mathematics
+AI02,ai_for_science,informatics,informatics
+AI02,ai_for_science,domain (mathematical analysis),domain (mathematical analysis)
+AI02,ai_for_science,fingerprint (computing),fingerprint (computing)
+AI02,ai_for_science,property (philosophy),property (philosophy)
+AI02,ai_for_science,artificial intelligence,artificial intelligence
+AI02,ai_for_science,machine learning,machine learning
+AI02,ai_for_science,materials informatics,materials informatics
+AI02,ai_for_science,computation,computation
+AI03,ai_for_science,software deployment,software deployment
+AI03,ai_for_science,pace,pace
+AI03,ai_for_science,automation,automation
+AI03,ai_for_science,robotics,robotics
+AI03,ai_for_science,throughput,throughput
+AI03,ai_for_science,artificial intelligence,artificial intelligence
+AI03,ai_for_science,manufacturing engineering,manufacturing engineering
+AI03,ai_for_science,robot,robot
+AI03,ai_for_science,telecommunications,telecommunications
+AI03,ai_for_science,software engineering,software engineering
+AI03,ai_for_science,mechanical engineering,mechanical engineering
+AI03,ai_for_science,business,business
+AI03,ai_for_science,software deployment,software deployment
+AI03,ai_for_science,pace,pace
+AI03,ai_for_science,automation,automation
+AI03,ai_for_science,robotics,robotics
+AI03,ai_for_science,throughput,throughput
+AI03,ai_for_science,artificial intelligence,artificial intelligence
+AI03,ai_for_science,manufacturing engineering,manufacturing engineering
+AI04,ai_for_science,crystal structure prediction,crystal structure prediction
+AI04,ai_for_science,biochemical engineering,biochemical engineering
+AI04,ai_for_science,crystal structure,crystal structure
+AI04,ai_for_science,crystal structure prediction,crystal structure prediction
+AI04,ai_for_science,biochemical engineering,biochemical engineering
+AI04,ai_for_science,crystal structure,crystal structure
+AI04,ai_for_science,crystallography,crystallography
+AI05,ai_for_science,field (mathematics),field (mathematics)
+AI05,ai_for_science,maturity (psychological),maturity (psychological)
+AI05,ai_for_science,scientific discovery,scientific discovery
+AI05,ai_for_science,artificial intelligence,artificial intelligence
+AI05,ai_for_science,knowledge extraction,knowledge extraction
+AI05,ai_for_science,machine learning,machine learning
+AI05,ai_for_science,cognitive science,cognitive science
+AI05,ai_for_science,field (mathematics),field (mathematics)
+AI05,ai_for_science,maturity (psychological),maturity (psychological)
+AI05,ai_for_science,scientific discovery,scientific discovery
+AI05,ai_for_science,artificial intelligence,artificial intelligence
+AI05,ai_for_science,knowledge extraction,knowledge extraction
+AI05,ai_for_science,machine learning,machine learning
+AI06,ai_for_science,deep learning,deep learning
+AI06,ai_for_science,convex hull,convex hull
+AI06,ai_for_science,scaling,scaling
+AI06,ai_for_science,artificial intelligence,artificial intelligence
+AI06,ai_for_science,regular polygon,regular polygon
+AI06,ai_for_science,mathematics,mathematics
+AI06,ai_for_science,deep learning,deep learning
+AI06,ai_for_science,convex hull,convex hull
+AI06,ai_for_science,scaling,scaling
+AI06,ai_for_science,artificial intelligence,artificial intelligence
+AI06,ai_for_science,regular polygon,regular polygon
+AI06,ai_for_science,mathematics,mathematics
+AI06,ai_for_science,geometry,geometry
+X001,graphene,graphene,graphene
+X001,graphene,condensed matter physics,condensed matter physics
+X001,graphene,zigzag,zigzag
+X001,graphene,electron,electron
+X001,graphene,dirac (video compression format),dirac (video compression format)
+X001,graphene,quantum tunnelling,quantum tunnelling
+X001,graphene,quantum hall effect,quantum hall effect
+X001,graphene,stacking,stacking
+X001,graphene,bilayer graphene,bilayer graphene
+X001,graphene,electronic structure,electronic structure
+X001,graphene,graphene nanoribbons,graphene nanoribbons
+X001,graphene,quantum mechanics,quantum mechanics
+X001,graphene,geometry,geometry
+X001,graphene,graphene,graphene
+X001,graphene,condensed matter physics,condensed matter physics
+X001,graphene,zigzag,zigzag
+X001,graphene,electron,electron
+X001,graphene,dirac (video compression format),dirac (video compression format)
+X001,graphene,quantum tunnelling,quantum tunnelling
+X001,graphene,quantum hall effect,quantum hall effect
+X001,graphene,stacking,stacking
+X001,graphene,bilayer graphene,bilayer graphene
+X003,graphene,graphene,graphene
+X003,graphene,computational biology,computational biology
+X003,graphene,graphene,graphene
+X003,graphene,computational biology,computational biology
+X004,graphene,graphene,graphene
+X004,graphene,van der waals force,van der waals force
+X004,graphene,heterojunction,heterojunction
+X004,graphene,silicene,silicene
+X004,graphene,monolayer,monolayer
+X004,graphene,hexagonal boron nitride,hexagonal boron nitride
+X004,graphene,fabrication,fabrication
+X004,graphene,chemical physics,chemical physics
+X004,graphene,condensed matter physics,condensed matter physics
+X004,graphene,optoelectronics,optoelectronics
+X004,graphene,molecule,molecule
+X004,graphene,quantum mechanics,quantum mechanics
+X004,graphene,graphene,graphene
+X004,graphene,van der waals force,van der waals force
+X004,graphene,heterojunction,heterojunction
+X004,graphene,silicene,silicene
+X004,graphene,monolayer,monolayer
+X004,graphene,hexagonal boron nitride,hexagonal boron nitride
+X004,graphene,fabrication,fabrication
+X004,graphene,chemical physics,chemical physics
+X006,graphene,transition metal,transition metal
+X006,graphene,graphene,graphene
+X006,graphene,semiconductor,semiconductor
+X006,graphene,band gap,band gap
+X006,graphene,battery (electricity),battery
+X006,graphene,exfoliation joint,exfoliation joint
+X006,graphene,supercapacitor,supercapacitor
+X006,graphene,water splitting,water splitting
+X006,graphene,electrode,electrode
+X006,graphene,electrochemistry,electrochemistry
+X006,graphene,optoelectronics,optoelectronics
+X006,graphene,catalysis,catalysis
+X006,graphene,transition metal,transition metal
+X006,graphene,graphene,graphene
+X006,graphene,semiconductor,semiconductor
+X006,graphene,band gap,band gap
+X006,graphene,battery (electricity),battery
+X006,graphene,exfoliation joint,exfoliation joint
+X006,graphene,supercapacitor,supercapacitor
+X006,graphene,water splitting,water splitting
+X007,graphene,graphene,graphene
+X007,graphene,optoelectronics,optoelectronics
+X007,graphene,band gap,band gap
+X007,graphene,transistor,transistor
+X007,graphene,monolayer,monolayer
+X007,graphene,semiconductor,semiconductor
+X007,graphene,electron mobility,electron mobility
+X007,graphene,silicon,silicon
+X007,graphene,dielectric,dielectric
+X007,graphene,fabrication,fabrication
+X007,graphene,graphene,graphene
+X007,graphene,optoelectronics,optoelectronics
+X007,graphene,band gap,band gap
+X007,graphene,transistor,transistor
+X007,graphene,monolayer,monolayer
+X007,graphene,semiconductor,semiconductor
+X007,graphene,electron mobility,electron mobility
+X007,graphene,silicon,silicon
+X008,graphene,graphene,graphene
+X008,graphene,thermal conductivity,thermal conductivity
+X008,graphene,thermal conduction,thermal conduction
+X008,graphene,raman spectroscopy,raman spectroscopy
+X008,graphene,carbon nanotube,carbon nanotube
+X008,graphene,graphene nanoribbons,graphene nanoribbons
+X008,graphene,excitation,excitation
+X008,graphene,composite material,composite material
+X008,graphene,optics,optics
+X008,graphene,graphene,graphene
+X008,graphene,thermal conductivity,thermal conductivity
+X008,graphene,thermal conduction,thermal conduction
+X008,graphene,raman spectroscopy,raman spectroscopy
+X008,graphene,carbon nanotube,carbon nanotube
+X008,graphene,graphene nanoribbons,graphene nanoribbons
+X008,graphene,excitation,excitation
+X008,graphene,composite material,composite material
+X009,mRNA,coronavirus disease 2019 (covid-19),covid-19
+X009,mRNA,severe acute respiratory syndrome coronavirus 2 (sars-cov-2),sars-cov-2
+X009,mRNA,2019-20 coronavirus outbreak,covid-19
+X009,mRNA,virology,virology
+X009,mRNA,betacoronavirus,coronavirus
+X009,mRNA,pneumonia,pneumonia
+X009,mRNA,coronavirus infections,coronavirus
+X009,mRNA,pandemic,pandemic
+X009,mRNA,outbreak,outbreak
+X009,mRNA,disease,disease
+X009,mRNA,coronavirus disease 2019 (covid-19),covid-19
+X009,mRNA,severe acute respiratory syndrome coronavirus 2 (sars-cov-2),sars-cov-2
+X009,mRNA,2019-20 coronavirus outbreak,covid-19
+X009,mRNA,virology,virology
+X009,mRNA,betacoronavirus,coronavirus
+X009,mRNA,pneumonia,pneumonia
+X009,mRNA,coronavirus infections,coronavirus
+X009,mRNA,pandemic,pandemic
+X010,mRNA,extracellular vesicles,extracellular vesicles
+X010,mRNA,microvesicles,microvesicles
+X010,mRNA,extracellular,extracellular
+X010,mRNA,vesicle,vesicle
+X010,mRNA,biophysics,biophysics
+X010,mRNA,computational biology,computational biology
+X010,mRNA,membrane,membrane
+X010,mRNA,microrna,microrna
+X010,mRNA,extracellular vesicles,extracellular vesicles
+X010,mRNA,microvesicles,microvesicles
+X010,mRNA,extracellular,extracellular
+X010,mRNA,vesicle,vesicle
+X010,mRNA,biophysics,biophysics
+X010,mRNA,computational biology,computational biology
+X011,mRNA,severe acute respiratory syndrome coronavirus 2 (sars-cov-2),sars-cov-2
+X011,mRNA,coronavirus disease 2019 (covid-19),covid-19
+X011,mRNA,2019-20 coronavirus outbreak,covid-19
+X011,mRNA,interim,interim
+X011,mRNA,betacoronavirus,coronavirus
+X011,mRNA,interim analysis,interim analysis
+X011,mRNA,virology,virology
+X011,mRNA,coronavirus infections,coronavirus
+X011,mRNA,sars virus,sars-cov
+X011,mRNA,coronavirus,coronavirus
+X011,mRNA,medline,medline
+X011,mRNA,pandemic,pandemic
+X011,mRNA,clinical trial,clinical trial
+X011,mRNA,geography,geography
+X011,mRNA,outbreak,outbreak
+X011,mRNA,severe acute respiratory syndrome coronavirus 2 (sars-cov-2),sars-cov-2
+X011,mRNA,coronavirus disease 2019 (covid-19),covid-19
+X011,mRNA,2019-20 coronavirus outbreak,covid-19
+X011,mRNA,interim,interim
+X011,mRNA,betacoronavirus,coronavirus
+X011,mRNA,interim analysis,interim analysis
+X011,mRNA,virology,virology
+X011,mRNA,coronavirus infections,coronavirus
+X011,mRNA,sars virus,sars-cov
+X013,mRNA,neutralization,neutralization
+X013,mRNA,virology,virology
+X013,mRNA,antibody,antibody
+X013,mRNA,neutralizing antibody,neutralizing antibody
+X013,mRNA,immunology,immunology
+X013,mRNA,titer,titer
+X013,mRNA,immunization,immunization
+X013,mRNA,immune system,immunity
+X013,mRNA,pandemic,pandemic
+X013,mRNA,severe acute respiratory syndrome coronavirus 2 (sars-cov-2),sars-cov-2
+X013,mRNA,middle east respiratory syndrome coronavirus,middle east respiratory syndrome coronavirus
+X013,mRNA,coronavirus disease 2019 (covid-19),covid-19
+X013,mRNA,disease,disease
+X013,mRNA,neutralization,neutralization
+X013,mRNA,virology,virology
+X013,mRNA,antibody,antibody
+X013,mRNA,neutralizing antibody,neutralizing antibody
+X013,mRNA,immunology,immunology
+X013,mRNA,titer,titer
+X013,mRNA,immunization,immunization
+X013,mRNA,immune system,immunity
+X013,mRNA,pandemic,pandemic
+X014,mRNA,tumor-infiltrating lymphocytes,tumor-infiltrating lymphocytes
+X014,mRNA,h&e stain,h&e stain
+X014,mRNA,breast cancer,breast cancer
+X014,mRNA,oncology,oncology
+X014,mRNA,medical physics,medical physics
+X014,mRNA,cancer,cancer
+X014,mRNA,pathology,pathology
+X014,mRNA,immunotherapy,immunotherapy
+X014,mRNA,staining,staining
+X014,mRNA,tumor-infiltrating lymphocytes,tumor-infiltrating lymphocytes
+X014,mRNA,h&e stain,h&e stain
+X014,mRNA,breast cancer,breast cancer
+X014,mRNA,oncology,oncology
+X014,mRNA,medical physics,medical physics
+X014,mRNA,cancer,cancer
+X014,mRNA,pathology,pathology
+X014,mRNA,immunotherapy,immunotherapy
+X015,mRNA,severe acute respiratory syndrome coronavirus 2 (sars-cov-2),sars-cov-2
+X015,mRNA,coronavirus disease 2019 (covid-19),covid-19
+X015,mRNA,2019-20 coronavirus outbreak,covid-19
+X015,mRNA,virology,virology
+X015,mRNA,sars virus,sars-cov
+X015,mRNA,betacoronavirus,coronavirus
+X015,mRNA,immunology,immunology
+X015,mRNA,outbreak,outbreak
+X015,mRNA,severe acute respiratory syndrome coronavirus 2 (sars-cov-2),sars-cov-2
+X015,mRNA,coronavirus disease 2019 (covid-19),covid-19
+X015,mRNA,2019-20 coronavirus outbreak,covid-19
+X015,mRNA,virology,virology
+X015,mRNA,sars virus,sars-cov
+X015,mRNA,betacoronavirus,coronavirus
+X015,mRNA,immunology,immunology
+X015,mRNA,outbreak,outbreak
+X016,mRNA,immune system,immunity
+X016,mRNA,immunotherapy,immunotherapy
+X016,mRNA,cancer immunotherapy,cancer immunotherapy
+X016,mRNA,immune checkpoint,immune checkpoint
+X016,mRNA,cancer,cancer
+X016,mRNA,melanoma,melanoma
+X016,mRNA,immunology,immunology
+X016,mRNA,cancer immunology,cancer immunology
+X016,mRNA,tumor-infiltrating lymphocytes,tumor-infiltrating lymphocytes
+X016,mRNA,cancer research,cancer research
+X016,mRNA,cd8,cd8
+X016,mRNA,genetics,genetics
+X016,mRNA,immune system,immunity
+X016,mRNA,immunotherapy,immunotherapy
+X016,mRNA,cancer immunotherapy,cancer immunotherapy
+X016,mRNA,immune checkpoint,immune checkpoint
+X016,mRNA,cancer,cancer
+X016,mRNA,melanoma,melanoma
+X016,mRNA,immunology,immunology
+X016,mRNA,cancer immunology,cancer immunology
+X016,mRNA,tumor-infiltrating lymphocytes,tumor-infiltrating lymphocytes
+X017,battery,energy storage,energy storage
+X017,battery,renewable energy,renewable energy
+X017,battery,grid energy storage,grid energy storage
+X017,battery,grid,grid
+X017,battery,battery (electricity),battery
+X017,battery,reliability (semiconductor),reliability (semiconductor)
+X017,battery,capital cost,capital cost
+X017,battery,reliability engineering,reliability engineering
+X017,battery,automotive engineering,automotive engineering
+X017,battery,environmental science,environmental science
+X017,battery,distributed generation,distributed generation
+X017,battery,power (physics),power (physics)
+X017,battery,energy storage,energy storage
+X017,battery,renewable energy,renewable energy
+X017,battery,grid energy storage,grid energy storage
+X017,battery,grid,grid
+X017,battery,battery (electricity),battery
+X017,battery,reliability (semiconductor),reliability (semiconductor)
+X017,battery,capital cost,capital cost
+X017,battery,reliability engineering,reliability engineering
+X019,battery,sustainability,sustainability
+X019,battery,renewable energy,renewable energy
+X019,battery,energy storage,energy storage
+X019,battery,electrochemical energy storage,electrochemical energy storage
+X019,battery,scalability,scalability
+X019,battery,fossil fuel,fossil fuel
+X019,battery,battery (electricity),battery
+X019,battery,lithium (medication),lithium
+X019,battery,sustainable energy,sustainable energy
+X019,battery,environmental economics,environmental economics
+X019,battery,biochemical engineering,biochemical engineering
+X019,battery,process engineering,process engineering
+X019,battery,electrochemistry,electrochemistry
+X019,battery,business,business
+X019,battery,supercapacitor,supercapacitor
+X019,battery,power (physics),power (physics)
+X019,battery,sustainability,sustainability
+X019,battery,renewable energy,renewable energy
+X019,battery,energy storage,energy storage
+X019,battery,electrochemical energy storage,electrochemical energy storage
+X019,battery,scalability,scalability
+X019,battery,fossil fuel,fossil fuel
+X019,battery,battery (electricity),battery
+X019,battery,lithium (medication),lithium
+X019,battery,sustainable energy,sustainable energy
+X020,battery,lithium (medication),lithium
+X020,battery,cobalt oxide,cobalt oxide
+X020,battery,cobalt,cobalt
+X020,battery,battery (electricity),battery
+X020,battery,anode,anode
+X020,battery,nickel,nickel
+X020,battery,oxide,oxide
+X020,battery,cathode,cathode
+X020,battery,inorganic chemistry,inorganic chemistry
+X020,battery,manganese,manganese
+X020,battery,intercalation (chemistry),intercalation (chemistry)
+X020,battery,dissolution,dissolution
+X020,battery,electrode,electrode
+X020,battery,metallurgy,metallurgy
+X020,battery,lithium (medication),lithium
+X020,battery,cobalt oxide,cobalt oxide
+X020,battery,cobalt,cobalt
+X020,battery,battery (electricity),battery
+X020,battery,anode,anode
+X020,battery,nickel,nickel
+X020,battery,oxide,oxide
+X020,battery,cathode,cathode
+X020,battery,inorganic chemistry,inorganic chemistry
+X022,battery,electrolyte,electrolyte
+X022,battery,anode,anode
+X022,battery,battery (electricity),battery
+X022,battery,electrochemistry,electrochemistry
+X022,battery,cathode,cathode
+X022,battery,homo/lumo,homo/lumo
+X022,battery,redox,redox
+X022,battery,organic radical battery,organic radical battery
+X022,battery,carbon fibers,carbon fibers
+X022,battery,transition metal,transition metal
+X022,battery,electrode,electrode
+X022,battery,inorganic chemistry,inorganic chemistry
+X022,battery,molecule,molecule
+X022,battery,organic chemistry,organic chemistry
+X022,battery,power (physics),power (physics)
+X022,battery,composite material,composite material
+X022,battery,catalysis,catalysis
+X022,battery,electrolyte,electrolyte
+X022,battery,anode,anode
+X022,battery,battery (electricity),battery
+X022,battery,electrochemistry,electrochemistry
+X022,battery,cathode,cathode
+X022,battery,homo/lumo,homo/lumo
+X022,battery,redox,redox
+X022,battery,organic radical battery,organic radical battery
+X022,battery,carbon fibers,carbon fibers
+X022,battery,transition metal,transition metal
+X023,battery,lithium (medication),lithium
+X023,battery,electrode,electrode
+X023,battery,lithium (medication),lithium
+X023,battery,electrode,electrode
+X030,ai_for_science,stewardship (theology),stewardship (theology)
+X030,ai_for_science,reuse,reuse
+X030,ai_for_science,reusability,reusability
+X030,ai_for_science,implementation,implementation
+X030,ai_for_science,set (abstract data type),set (abstract data type)
+X030,ai_for_science,workflow,workflow
+X030,ai_for_science,knowledge management,knowledge management
+X030,ai_for_science,engineering ethics,engineering ethics
+X030,ai_for_science,process management,process management
+X030,ai_for_science,public relations,public relations
+X030,ai_for_science,business,business
+X030,ai_for_science,political science,political science
+X030,ai_for_science,software engineering,software engineering
+X030,ai_for_science,database,database
+X030,ai_for_science,law,law
+X030,ai_for_science,stewardship (theology),stewardship (theology)
+X030,ai_for_science,reuse,reuse
+X030,ai_for_science,reusability,reusability
+X030,ai_for_science,implementation,implementation
+X030,ai_for_science,set (abstract data type),set (abstract data type)
+X030,ai_for_science,workflow,workflow
+X030,ai_for_science,knowledge management,knowledge management
+X030,ai_for_science,engineering ethics,engineering ethics

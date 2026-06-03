@@ -1,0 +1,993 @@
+﻿paper_id,keyword,keyword_normalized,keyword_type,keyword_order,language,case_tag
+G01,Electric field,electric field,openalex,1,en,graphene
+G01,Graphene,graphene,openalex,2,en,graphene
+G01,Materials science,materials science,openalex,3,en,graphene
+G01,Fullerene,fullerene,openalex,4,en,graphene
+G01,Field-effect transistor,field-effect transistor,openalex,5,en,graphene
+G01,Carbon fibers,carbon fibers,openalex,6,en,graphene
+G01,Nanotechnology,nanotechnology,openalex,7,en,graphene
+G01,Ballistic conduction,ballistic conduction,openalex,8,en,graphene
+G01,Metal,metal,openalex,9,en,graphene
+G01,Field (mathematics),field (mathematics),openalex,10,en,graphene
+G01,Thin film,thin film,openalex,11,en,graphene
+G01,Condensed matter physics,condensed matter physics,openalex,12,en,graphene
+G01,Transistor,transistor,openalex,13,en,graphene
+G01,Chemical physics,chemical physics,openalex,14,en,graphene
+G01,Optoelectronics,optoelectronics,openalex,15,en,graphene
+G01,Chemistry,chemistry,openalex,16,en,graphene
+G01,Physics,physics,openalex,17,en,graphene
+G01,Composite material,composite material,openalex,18,en,graphene
+G01,Electron,electron,openalex,19,en,graphene
+G01,Voltage,voltage,openalex,20,en,graphene
+G01,Electric field,electric field,concept,21,en,graphene
+G01,Graphene,graphene,concept,22,en,graphene
+G01,Materials science,materials science,concept,23,en,graphene
+G01,Fullerene,fullerene,concept,24,en,graphene
+G01,Field-effect transistor,field-effect transistor,concept,25,en,graphene
+G01,Carbon fibers,carbon fibers,concept,26,en,graphene
+G01,Nanotechnology,nanotechnology,concept,27,en,graphene
+G01,Ballistic conduction,ballistic conduction,concept,28,en,graphene
+G01,Metal,metal,concept,29,en,graphene
+G01,Field (mathematics),field (mathematics),concept,30,en,graphene
+G02,Massless particle,massless particle,openalex,1,en,graphene
+G02,Dirac fermion,dirac fermion,openalex,2,en,graphene
+G02,Graphene,graphene,openalex,3,en,graphene
+G02,Fermion,fermion,openalex,4,en,graphene
+G02,Physics,physics,openalex,5,en,graphene
+G02,Dirac (video compression format),dirac (video compression format),openalex,6,en,graphene
+G02,Mathematical physics,mathematical physics,openalex,7,en,graphene
+G02,Quantum mechanics,quantum mechanics,openalex,8,en,graphene
+G02,Neutrino,neutrino,openalex,9,en,graphene
+G02,Massless particle,massless particle,concept,10,en,graphene
+G02,Dirac fermion,dirac fermion,concept,11,en,graphene
+G02,Graphene,graphene,concept,12,en,graphene
+G02,Fermion,fermion,concept,13,en,graphene
+G02,Physics,physics,concept,14,en,graphene
+G02,Dirac (video compression format),dirac (video compression format),concept,15,en,graphene
+G02,Mathematical physics,mathematical physics,concept,16,en,graphene
+G02,Quantum mechanics,quantum mechanics,concept,17,en,graphene
+G02,Neutrino,neutrino,concept,18,en,graphene
+G03,Graphene,graphene,openalex,1,en,graphene
+G03,Condensed matter physics,condensed matter physics,openalex,2,en,graphene
+G03,Quantum Hall effect,quantum hall effect,openalex,3,en,graphene
+G03,Physics,physics,openalex,4,en,graphene
+G03,Electron,electron,openalex,5,en,graphene
+G03,Landau quantization,landau quantization,openalex,6,en,graphene
+G03,Quantum point contact,quantum point contact,openalex,7,en,graphene
+G03,Materials science,materials science,openalex,8,en,graphene
+G03,Quantum well,quantum well,openalex,9,en,graphene
+G03,Quantum mechanics,quantum mechanics,openalex,10,en,graphene
+G03,Graphene,graphene,concept,11,en,graphene
+G03,Condensed matter physics,condensed matter physics,concept,12,en,graphene
+G03,Quantum Hall effect,quantum hall effect,concept,13,en,graphene
+G03,Physics,physics,concept,14,en,graphene
+G03,Electron,electron,concept,15,en,graphene
+G03,Landau quantization,landau quantization,concept,16,en,graphene
+G03,Quantum point contact,quantum point contact,concept,17,en,graphene
+G03,Materials science,materials science,concept,18,en,graphene
+G03,Quantum well,quantum well,concept,19,en,graphene
+G03,Quantum mechanics,quantum mechanics,concept,20,en,graphene
+G04,Graphene,graphene,openalex,1,en,graphene
+G04,Physics,physics,openalex,2,en,graphene
+G04,Theoretical physics,theoretical physics,openalex,3,en,graphene
+G04,Nanotechnology,nanotechnology,openalex,4,en,graphene
+G04,Engineering physics,engineering physics,openalex,5,en,graphene
+G04,Quantum mechanics,quantum mechanics,openalex,6,en,graphene
+G04,Materials science,materials science,openalex,7,en,graphene
+G04,Graphene,graphene,concept,8,en,graphene
+G04,Physics,physics,concept,9,en,graphene
+G04,Theoretical physics,theoretical physics,concept,10,en,graphene
+G04,Nanotechnology,nanotechnology,concept,11,en,graphene
+G04,Engineering physics,engineering physics,concept,12,en,graphene
+G04,Quantum mechanics,quantum mechanics,concept,13,en,graphene
+G04,Materials science,materials science,concept,14,en,graphene
+G05,Graphene,graphene,openalex,1,en,graphene
+G05,Photonics,photonics,openalex,2,en,graphene
+G05,Optoelectronics,optoelectronics,openalex,3,en,graphene
+G05,Ultrashort pulse,ultrashort pulse,openalex,4,en,graphene
+G05,Materials science,materials science,openalex,5,en,graphene
+G05,Photodetector,photodetector,openalex,6,en,graphene
+G05,Flexibility (engineering),flexibility (engineering),openalex,7,en,graphene
+G05,Band gap,band gap,openalex,8,en,graphene
+G05,Nanotechnology,nanotechnology,openalex,9,en,graphene
+G05,Laser,laser,openalex,10,en,graphene
+G05,Engineering physics,engineering physics,openalex,11,en,graphene
+G05,Physics,physics,openalex,12,en,graphene
+G05,Optics,optics,openalex,13,en,graphene
+G05,Graphene,graphene,concept,14,en,graphene
+G05,Photonics,photonics,concept,15,en,graphene
+G05,Optoelectronics,optoelectronics,concept,16,en,graphene
+G05,Ultrashort pulse,ultrashort pulse,concept,17,en,graphene
+G05,Materials science,materials science,concept,18,en,graphene
+G05,Photodetector,photodetector,concept,19,en,graphene
+G05,Flexibility (engineering),flexibility (engineering),concept,20,en,graphene
+G05,Band gap,band gap,concept,21,en,graphene
+G05,Nanotechnology,nanotechnology,concept,22,en,graphene
+G05,Laser,laser,concept,23,en,graphene
+G06,Graphene,graphene,openalex,1,en,graphene
+G06,Nanotechnology,nanotechnology,openalex,2,en,graphene
+G06,Materials science,materials science,openalex,3,en,graphene
+G06,Carbon fibers,carbon fibers,openalex,4,en,graphene
+G06,Graphene nanoribbons,graphene nanoribbons,openalex,5,en,graphene
+G06,Composite material,composite material,openalex,6,en,graphene
+G06,Composite number,composite number,openalex,7,en,graphene
+G06,Graphene,graphene,concept,8,en,graphene
+G06,Nanotechnology,nanotechnology,concept,9,en,graphene
+G06,Materials science,materials science,concept,10,en,graphene
+G06,Carbon fibers,carbon fibers,concept,11,en,graphene
+G06,Graphene nanoribbons,graphene nanoribbons,concept,12,en,graphene
+G06,Composite material,composite material,concept,13,en,graphene
+G06,Composite number,composite number,concept,14,en,graphene
+M01,RNA,rna,openalex,1,en,mRNA
+M01,Pseudouridine,pseudouridine,openalex,2,en,mRNA
+M01,Biology,biology,openalex,3,en,mRNA
+M01,TLR7,tlr7,openalex,4,en,mRNA
+M01,TLR3,tlr3,openalex,5,en,mRNA
+M01,Innate immune system,innate immune system,openalex,6,en,mRNA
+M01,DNA,dna,openalex,7,en,mRNA
+M01,Nucleoside,nucleoside,openalex,8,en,mRNA
+M01,Nucleic acid,nucleic acid,openalex,9,en,mRNA
+M01,Cell biology,cell biology,openalex,10,en,mRNA
+M01,TLR9,tlr9,openalex,11,en,mRNA
+M01,Molecular biology,molecular biology,openalex,12,en,mRNA
+M01,Toll-like receptor,toll-like receptor,openalex,13,en,mRNA
+M01,Receptor,receptor,openalex,14,en,mRNA
+M01,Gene,gene,openalex,15,en,mRNA
+M01,Biochemistry,biochemistry,openalex,16,en,mRNA
+M01,Gene expression,gene expression,openalex,17,en,mRNA
+M01,DNA methylation,dna methylation,openalex,18,en,mRNA
+M01,Uridine,uridine,openalex,19,en,mRNA
+M01,RNA,rna,concept,20,en,mRNA
+M01,Pseudouridine,pseudouridine,concept,21,en,mRNA
+M01,Biology,biology,concept,22,en,mRNA
+M01,TLR7,tlr7,concept,23,en,mRNA
+M01,TLR3,tlr3,concept,24,en,mRNA
+M01,Innate immune system,innate immune system,concept,25,en,mRNA
+M01,DNA,dna,concept,26,en,mRNA
+M01,Nucleoside,nucleoside,concept,27,en,mRNA
+M01,Nucleic acid,nucleic acid,concept,28,en,mRNA
+M01,Cell biology,cell biology,concept,29,en,mRNA
+M02,Genetic enhancement,genetic enhancement,openalex,1,en,mRNA
+M02,Messenger RNA,messenger rna,openalex,2,en,mRNA
+M02,Immunogenicity,immunogenicity,openalex,3,en,mRNA
+M02,Molecular biology,molecular biology,openalex,4,en,mRNA
+M02,Gene expression,gene expression,openalex,5,en,mRNA
+M02,Biology,biology,openalex,6,en,mRNA
+M02,Gene,gene,openalex,7,en,mRNA
+M02,Receptor,receptor,openalex,8,en,mRNA
+M02,Chemistry,chemistry,openalex,9,en,mRNA
+M02,Immunology,immunology,openalex,10,en,mRNA
+M02,Immune system,immune system,openalex,11,en,mRNA
+M02,Biochemistry,biochemistry,openalex,12,en,mRNA
+M02,Genetic enhancement,genetic enhancement,concept,13,en,mRNA
+M02,Messenger RNA,messenger rna,concept,14,en,mRNA
+M02,Immunogenicity,immunogenicity,concept,15,en,mRNA
+M02,Molecular biology,molecular biology,concept,16,en,mRNA
+M02,Gene expression,gene expression,concept,17,en,mRNA
+M02,Biology,biology,concept,18,en,mRNA
+M02,Gene,gene,concept,19,en,mRNA
+M02,Receptor,receptor,concept,20,en,mRNA
+M02,Chemistry,chemistry,concept,21,en,mRNA
+M02,Immunology,immunology,concept,22,en,mRNA
+M03,Computational biology,computational biology,openalex,1,en,mRNA
+M03,Cancer vaccine,cancer vaccine,openalex,2,en,mRNA
+M03,Messenger RNA,messenger rna,openalex,3,en,mRNA
+M03,Medicine,medicine,openalex,4,en,mRNA
+M03,Biotechnology,biotechnology,openalex,5,en,mRNA
+M03,Biology,biology,openalex,6,en,mRNA
+M03,Risk analysis (engineering),risk analysis (engineering),openalex,7,en,mRNA
+M03,Computer science,computer science,openalex,8,en,mRNA
+M03,Immunology,immunology,openalex,9,en,mRNA
+M03,Immune system,immune system,openalex,10,en,mRNA
+M03,Immunotherapy,immunotherapy,openalex,11,en,mRNA
+M03,Genetics,genetics,openalex,12,en,mRNA
+M03,Gene,gene,openalex,13,en,mRNA
+M03,Computational biology,computational biology,concept,14,en,mRNA
+M03,Cancer vaccine,cancer vaccine,concept,15,en,mRNA
+M03,Messenger RNA,messenger rna,concept,16,en,mRNA
+M03,Medicine,medicine,concept,17,en,mRNA
+M03,Biotechnology,biotechnology,concept,18,en,mRNA
+M03,Biology,biology,concept,19,en,mRNA
+M03,Risk analysis (engineering),risk analysis (engineering),concept,20,en,mRNA
+M03,Computer science,computer science,concept,21,en,mRNA
+M03,Immunology,immunology,concept,22,en,mRNA
+M03,Immune system,immune system,concept,23,en,mRNA
+M04,Infectious disease (medical specialty),infectious disease (medical specialty),openalex,1,en,mRNA
+M04,Pandemic,pandemic,openalex,2,en,mRNA
+M04,Messenger RNA,messenger rna,openalex,3,en,mRNA
+M04,Virology,virology,openalex,4,en,mRNA
+M04,Disease,disease,openalex,5,en,mRNA
+M04,Medicine,medicine,openalex,6,en,mRNA
+M04,Biology,biology,openalex,7,en,mRNA
+M04,Immunology,immunology,openalex,8,en,mRNA
+M04,Coronavirus disease 2019 (COVID-19),coronavirus disease 2019 (covid-19),openalex,9,en,mRNA
+M04,Gene,gene,openalex,10,en,mRNA
+M04,Genetics,genetics,openalex,11,en,mRNA
+M04,Infectious disease (medical specialty),infectious disease (medical specialty),concept,12,en,mRNA
+M04,Pandemic,pandemic,concept,13,en,mRNA
+M04,Messenger RNA,messenger rna,concept,14,en,mRNA
+M04,Virology,virology,concept,15,en,mRNA
+M04,Disease,disease,concept,16,en,mRNA
+M04,Medicine,medicine,concept,17,en,mRNA
+M04,Biology,biology,concept,18,en,mRNA
+M04,Immunology,immunology,concept,19,en,mRNA
+M04,Coronavirus disease 2019 (COVID-19),coronavirus disease 2019 (covid-19),concept,20,en,mRNA
+M04,Gene,gene,concept,21,en,mRNA
+M05,Coronavirus disease 2019 (COVID-19),coronavirus disease 2019 (covid-19),openalex,1,en,mRNA
+M05,Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),severe acute respiratory syndrome coronavirus 2 (sars-cov-2),openalex,2,en,mRNA
+M05,2019-20 coronavirus outbreak,2019-20 coronavirus outbreak,openalex,3,en,mRNA
+M05,Virology,virology,openalex,4,en,mRNA
+M05,Business,business,openalex,5,en,mRNA
+M05,Medicine,medicine,openalex,6,en,mRNA
+M05,Outbreak,outbreak,openalex,7,en,mRNA
+M05,Internal medicine,internal medicine,openalex,8,en,mRNA
+M05,Infectious disease (medical specialty),infectious disease (medical specialty),openalex,9,en,mRNA
+M05,Coronavirus disease 2019 (COVID-19),coronavirus disease 2019 (covid-19),concept,10,en,mRNA
+M05,Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),severe acute respiratory syndrome coronavirus 2 (sars-cov-2),concept,11,en,mRNA
+M05,2019-20 coronavirus outbreak,2019-20 coronavirus outbreak,concept,12,en,mRNA
+M05,Virology,virology,concept,13,en,mRNA
+M05,Business,business,concept,14,en,mRNA
+M05,Medicine,medicine,concept,15,en,mRNA
+M05,Outbreak,outbreak,concept,16,en,mRNA
+M05,Internal medicine,internal medicine,concept,17,en,mRNA
+M05,Infectious disease (medical specialty),infectious disease (medical specialty),concept,18,en,mRNA
+M05,Disease,disease,concept,19,en,mRNA
+M06,Infectious disease (medical specialty),infectious disease (medical specialty),openalex,1,en,mRNA
+M06,Aside,aside,openalex,2,en,mRNA
+M06,MEDLINE,medline,openalex,3,en,mRNA
+M06,Clinical trial,clinical trial,openalex,4,en,mRNA
+M06,Vaccination,vaccination,openalex,5,en,mRNA
+M06,Medicine,medicine,concept,6,en,mRNA
+M06,Intensive care medicine,intensive care medicine,concept,7,en,mRNA
+M06,Infectious disease (medical specialty),infectious disease (medical specialty),concept,8,en,mRNA
+M06,Aside,aside,concept,9,en,mRNA
+M06,MEDLINE,medline,concept,10,en,mRNA
+M06,Clinical trial,clinical trial,concept,11,en,mRNA
+M06,Vaccination,vaccination,concept,12,en,mRNA
+M06,Vaccine safety,vaccine safety,concept,13,en,mRNA
+M06,Public health,public health,concept,14,en,mRNA
+M06,Medical emergency,medical emergency,concept,15,en,mRNA
+B01,Intercalation (chemistry),intercalation (chemistry),openalex,1,en,battery
+B01,Electrochemistry,electrochemistry,openalex,2,en,battery
+B01,Titanium,titanium,openalex,3,en,battery
+B01,Cathode,cathode,openalex,4,en,battery
+B01,Lithium (medication),lithium (medication),openalex,5,en,battery
+B01,Battery (electricity),battery (electricity),openalex,6,en,battery
+B01,Disulfide bond,disulfide bond,openalex,7,en,battery
+B01,Energy storage,energy storage,openalex,8,en,battery
+B01,Chemistry,chemistry,openalex,9,en,battery
+B01,Titanio,titanio,openalex,10,en,battery
+B01,Inorganic chemistry,inorganic chemistry,openalex,11,en,battery
+B01,Chemical engineering,chemical engineering,openalex,12,en,battery
+B01,Redox,redox,openalex,13,en,battery
+B01,Materials science,materials science,openalex,14,en,battery
+B01,Electrode,electrode,openalex,15,en,battery
+B01,Organic chemistry,organic chemistry,openalex,16,en,battery
+B01,Transition metal,transition metal,openalex,17,en,battery
+B01,Physical chemistry,physical chemistry,openalex,18,en,battery
+B01,Catalysis,catalysis,openalex,19,en,battery
+B01,Thermodynamics,thermodynamics,openalex,20,en,battery
+B01,Intercalation (chemistry),intercalation (chemistry),concept,21,en,battery
+B01,Electrochemistry,electrochemistry,concept,22,en,battery
+B01,Titanium,titanium,concept,23,en,battery
+B01,Cathode,cathode,concept,24,en,battery
+B01,Lithium (medication),lithium (medication),concept,25,en,battery
+B01,Battery (electricity),battery (electricity),concept,26,en,battery
+B01,Disulfide bond,disulfide bond,concept,27,en,battery
+B01,Energy storage,energy storage,concept,28,en,battery
+B01,Chemistry,chemistry,concept,29,en,battery
+B01,Titanio,titanio,concept,30,en,battery
+B02,Cathode,cathode,openalex,1,en,battery
+B02,Lithium (medication),lithium (medication),openalex,2,en,battery
+B02,Electrochemistry,electrochemistry,openalex,3,en,battery
+B02,Energy density,energy density,openalex,4,en,battery
+B02,Voltage,voltage,openalex,5,en,battery
+B02,Current density,current density,openalex,6,en,battery
+B02,Range (aeronautics),range (aeronautics),openalex,7,en,battery
+B02,Materials science,materials science,openalex,8,en,battery
+B02,Open-circuit voltage,open-circuit voltage,openalex,9,en,battery
+B02,Metal,metal,openalex,10,en,battery
+B02,Extraction (chemistry),extraction (chemistry),openalex,11,en,battery
+B02,Cell voltage,cell voltage,openalex,12,en,battery
+B02,Analytical Chemistry (journal),analytical chemistry (journal),openalex,13,en,battery
+B02,Chemistry,chemistry,openalex,14,en,battery
+B02,Electrical engineering,electrical engineering,openalex,15,en,battery
+B02,Electrode,electrode,openalex,16,en,battery
+B02,Anode,anode,openalex,17,en,battery
+B02,Metallurgy,metallurgy,openalex,18,en,battery
+B02,Physical chemistry,physical chemistry,openalex,19,en,battery
+B02,Engineering physics,engineering physics,openalex,20,en,battery
+B02,Physics,physics,openalex,21,en,battery
+B02,Composite material,composite material,openalex,22,en,battery
+B02,Cathode,cathode,concept,23,en,battery
+B02,Lithium (medication),lithium (medication),concept,24,en,battery
+B02,Electrochemistry,electrochemistry,concept,25,en,battery
+B02,Energy density,energy density,concept,26,en,battery
+B02,Voltage,voltage,concept,27,en,battery
+B02,Current density,current density,concept,28,en,battery
+B02,Range (aeronautics),range (aeronautics),concept,29,en,battery
+B02,Materials science,materials science,concept,30,en,battery
+B02,Open-circuit voltage,open-circuit voltage,concept,31,en,battery
+B02,Metal,metal,concept,32,en,battery
+B03,Battery (electricity),battery (electricity),openalex,1,en,battery
+B03,Lithium (medication),lithium (medication),openalex,2,en,battery
+B03,Energy density,energy density,openalex,3,en,battery
+B03,Energy storage,energy storage,openalex,4,en,battery
+B03,Electronics,electronics,openalex,5,en,battery
+B03,Computer science,computer science,openalex,6,en,battery
+B03,Nanotechnology,nanotechnology,openalex,7,en,battery
+B03,Systems engineering,systems engineering,openalex,8,en,battery
+B03,Materials science,materials science,openalex,9,en,battery
+B03,Engineering,engineering,openalex,10,en,battery
+B03,Engineering physics,engineering physics,openalex,11,en,battery
+B03,Electrical engineering,electrical engineering,openalex,12,en,battery
+B03,Power (physics),power (physics),openalex,13,en,battery
+B03,Battery (electricity),battery (electricity),concept,14,en,battery
+B03,Lithium (medication),lithium (medication),concept,15,en,battery
+B03,Energy density,energy density,concept,16,en,battery
+B03,Energy storage,energy storage,concept,17,en,battery
+B03,Electronics,electronics,concept,18,en,battery
+B03,Computer science,computer science,concept,19,en,battery
+B03,Nanotechnology,nanotechnology,concept,20,en,battery
+B03,Systems engineering,systems engineering,concept,21,en,battery
+B03,Materials science,materials science,concept,22,en,battery
+B03,Engineering,engineering,concept,23,en,battery
+B04,Electrolyte,electrolyte,openalex,1,en,battery
+B04,Battery (electricity),battery (electricity),openalex,2,en,battery
+B04,Anode,anode,openalex,3,en,battery
+B04,Cathode,cathode,openalex,4,en,battery
+B04,Chemistry,chemistry,openalex,5,en,battery
+B04,Electrode,electrode,openalex,6,en,battery
+B04,Energy storage,energy storage,openalex,7,en,battery
+B04,Electrochemistry,electrochemistry,openalex,8,en,battery
+B04,Voltage,voltage,openalex,9,en,battery
+B04,Ion,ion,openalex,10,en,battery
+B04,Analytical Chemistry (journal),analytical chemistry (journal),openalex,11,en,battery
+B04,Chemical engineering,chemical engineering,openalex,12,en,battery
+B04,Electrical engineering,electrical engineering,openalex,13,en,battery
+B04,Power (physics),power (physics),openalex,14,en,battery
+B04,Thermodynamics,thermodynamics,openalex,15,en,battery
+B04,Organic chemistry,organic chemistry,openalex,16,en,battery
+B04,Physical chemistry,physical chemistry,openalex,17,en,battery
+B04,Electrolyte,electrolyte,concept,18,en,battery
+B04,Battery (electricity),battery (electricity),concept,19,en,battery
+B04,Anode,anode,concept,20,en,battery
+B04,Cathode,cathode,concept,21,en,battery
+B04,Chemistry,chemistry,concept,22,en,battery
+B04,Electrode,electrode,concept,23,en,battery
+B04,Energy storage,energy storage,concept,24,en,battery
+B04,Electrochemistry,electrochemistry,concept,25,en,battery
+B04,Voltage,voltage,concept,26,en,battery
+B04,Ion,ion,concept,27,en,battery
+B05,Milestone,milestone,openalex,1,en,battery
+B05,Lithium (medication),lithium (medication),openalex,2,en,battery
+B05,Ion,ion,openalex,3,en,battery
+B05,Nanotechnology,nanotechnology,openalex,4,en,battery
+B05,Computer science,computer science,openalex,5,en,battery
+B05,Chemistry,chemistry,openalex,6,en,battery
+B05,Materials science,materials science,openalex,7,en,battery
+B05,Medicine,medicine,openalex,8,en,battery
+B05,History,history,openalex,9,en,battery
+B05,Psychiatry,psychiatry,openalex,10,en,battery
+B05,Milestone,milestone,concept,11,en,battery
+B05,Lithium (medication),lithium (medication),concept,12,en,battery
+B05,Ion,ion,concept,13,en,battery
+B05,Nanotechnology,nanotechnology,concept,14,en,battery
+B05,Computer science,computer science,concept,15,en,battery
+B05,Chemistry,chemistry,concept,16,en,battery
+B05,Materials science,materials science,concept,17,en,battery
+B05,Medicine,medicine,concept,18,en,battery
+B05,History,history,concept,19,en,battery
+B05,Psychiatry,psychiatry,concept,20,en,battery
+B06,Lithium (medication),lithium (medication),openalex,1,en,battery
+B06,Battery (electricity),battery (electricity),openalex,2,en,battery
+B06,Current (fluid),current (fluid),openalex,3,en,battery
+B06,Computer science,computer science,openalex,4,en,battery
+B06,Energy density,energy density,openalex,5,en,battery
+B06,Risk analysis (engineering),risk analysis (engineering),openalex,6,en,battery
+B06,Nanotechnology,nanotechnology,openalex,7,en,battery
+B06,Systems engineering,systems engineering,openalex,8,en,battery
+B06,Engineering physics,engineering physics,openalex,9,en,battery
+B06,Materials science,materials science,openalex,10,en,battery
+B06,Electrical engineering,electrical engineering,openalex,11,en,battery
+B06,Engineering,engineering,openalex,12,en,battery
+B06,Physics,physics,openalex,13,en,battery
+B06,Medicine,medicine,openalex,14,en,battery
+B06,Psychiatry,psychiatry,openalex,15,en,battery
+B06,Lithium (medication),lithium (medication),concept,16,en,battery
+B06,Battery (electricity),battery (electricity),concept,17,en,battery
+B06,Current (fluid),current (fluid),concept,18,en,battery
+B06,Computer science,computer science,concept,19,en,battery
+B06,Energy density,energy density,concept,20,en,battery
+B06,Risk analysis (engineering),risk analysis (engineering),concept,21,en,battery
+B06,Nanotechnology,nanotechnology,concept,22,en,battery
+B06,Systems engineering,systems engineering,concept,23,en,battery
+B06,Engineering physics,engineering physics,concept,24,en,battery
+B06,Materials science,materials science,concept,25,en,battery
+AI01,Materials processing,materials processing,openalex,1,en,ai_for_science
+AI01,Systems engineering,systems engineering,openalex,2,en,ai_for_science
+AI01,Nanotechnology,nanotechnology,openalex,3,en,ai_for_science
+AI01,Computer science,computer science,openalex,4,en,ai_for_science
+AI01,Materials science,materials science,openalex,5,en,ai_for_science
+AI01,Data science,data science,openalex,6,en,ai_for_science
+AI01,Engineering,engineering,openalex,7,en,ai_for_science
+AI01,Manufacturing engineering,manufacturing engineering,openalex,8,en,ai_for_science
+AI01,Materials processing,materials processing,concept,9,en,ai_for_science
+AI01,Systems engineering,systems engineering,concept,10,en,ai_for_science
+AI01,Nanotechnology,nanotechnology,concept,11,en,ai_for_science
+AI01,Computer science,computer science,concept,12,en,ai_for_science
+AI01,Materials science,materials science,concept,13,en,ai_for_science
+AI01,Data science,data science,concept,14,en,ai_for_science
+AI01,Engineering,engineering,concept,15,en,ai_for_science
+AI01,Manufacturing engineering,manufacturing engineering,concept,16,en,ai_for_science
+AI02,Computer science,computer science,openalex,1,en,ai_for_science
+AI02,Informatics,informatics,openalex,2,en,ai_for_science
+AI02,Data science,data science,openalex,3,en,ai_for_science
+AI02,Domain (mathematical analysis),domain (mathematical analysis),openalex,4,en,ai_for_science
+AI02,Fingerprint (computing),fingerprint (computing),openalex,5,en,ai_for_science
+AI02,Property (philosophy),property (philosophy),openalex,6,en,ai_for_science
+AI02,Artificial intelligence,artificial intelligence,openalex,7,en,ai_for_science
+AI02,Machine learning,machine learning,openalex,8,en,ai_for_science
+AI02,Materials informatics,materials informatics,openalex,9,en,ai_for_science
+AI02,Computation,computation,openalex,10,en,ai_for_science
+AI02,Data mining,data mining,openalex,11,en,ai_for_science
+AI02,Management science,management science,openalex,12,en,ai_for_science
+AI02,Health informatics,health informatics,openalex,13,en,ai_for_science
+AI02,Engineering informatics,engineering informatics,openalex,14,en,ai_for_science
+AI02,Algorithm,algorithm,openalex,15,en,ai_for_science
+AI02,Mathematics,mathematics,openalex,16,en,ai_for_science
+AI02,Engineering,engineering,openalex,17,en,ai_for_science
+AI02,Computer science,computer science,concept,18,en,ai_for_science
+AI02,Informatics,informatics,concept,19,en,ai_for_science
+AI02,Data science,data science,concept,20,en,ai_for_science
+AI02,Domain (mathematical analysis),domain (mathematical analysis),concept,21,en,ai_for_science
+AI02,Fingerprint (computing),fingerprint (computing),concept,22,en,ai_for_science
+AI02,Property (philosophy),property (philosophy),concept,23,en,ai_for_science
+AI02,Artificial intelligence,artificial intelligence,concept,24,en,ai_for_science
+AI02,Machine learning,machine learning,concept,25,en,ai_for_science
+AI02,Materials informatics,materials informatics,concept,26,en,ai_for_science
+AI02,Computation,computation,concept,27,en,ai_for_science
+AI03,Software deployment,software deployment,openalex,1,en,ai_for_science
+AI03,Pace,pace,openalex,2,en,ai_for_science
+AI03,Automation,automation,openalex,3,en,ai_for_science
+AI03,Robotics,robotics,openalex,4,en,ai_for_science
+AI03,Computer science,computer science,openalex,5,en,ai_for_science
+AI03,Throughput,throughput,openalex,6,en,ai_for_science
+AI03,Artificial intelligence,artificial intelligence,openalex,7,en,ai_for_science
+AI03,Manufacturing engineering,manufacturing engineering,openalex,8,en,ai_for_science
+AI03,Systems engineering,systems engineering,openalex,9,en,ai_for_science
+AI03,Nanotechnology,nanotechnology,openalex,10,en,ai_for_science
+AI03,Risk analysis (engineering),risk analysis (engineering),openalex,11,en,ai_for_science
+AI03,Robot,robot,openalex,12,en,ai_for_science
+AI03,Engineering,engineering,openalex,13,en,ai_for_science
+AI03,Telecommunications,telecommunications,openalex,14,en,ai_for_science
+AI03,Software engineering,software engineering,openalex,15,en,ai_for_science
+AI03,Mechanical engineering,mechanical engineering,openalex,16,en,ai_for_science
+AI03,Business,business,openalex,17,en,ai_for_science
+AI03,Software deployment,software deployment,concept,18,en,ai_for_science
+AI03,Pace,pace,concept,19,en,ai_for_science
+AI03,Automation,automation,concept,20,en,ai_for_science
+AI03,Robotics,robotics,concept,21,en,ai_for_science
+AI03,Computer science,computer science,concept,22,en,ai_for_science
+AI03,Throughput,throughput,concept,23,en,ai_for_science
+AI03,Artificial intelligence,artificial intelligence,concept,24,en,ai_for_science
+AI03,Manufacturing engineering,manufacturing engineering,concept,25,en,ai_for_science
+AI03,Systems engineering,systems engineering,concept,26,en,ai_for_science
+AI03,Nanotechnology,nanotechnology,concept,27,en,ai_for_science
+AI04,Crystal structure prediction,crystal structure prediction,openalex,1,en,ai_for_science
+AI04,Computer science,computer science,openalex,2,en,ai_for_science
+AI04,Nanotechnology,nanotechnology,openalex,3,en,ai_for_science
+AI04,Biochemical engineering,biochemical engineering,openalex,4,en,ai_for_science
+AI04,Materials science,materials science,openalex,5,en,ai_for_science
+AI04,Crystal structure,crystal structure,openalex,6,en,ai_for_science
+AI04,Engineering,engineering,openalex,7,en,ai_for_science
+AI04,Chemistry,chemistry,openalex,8,en,ai_for_science
+AI04,Crystal structure prediction,crystal structure prediction,concept,9,en,ai_for_science
+AI04,Computer science,computer science,concept,10,en,ai_for_science
+AI04,Nanotechnology,nanotechnology,concept,11,en,ai_for_science
+AI04,Biochemical engineering,biochemical engineering,concept,12,en,ai_for_science
+AI04,Materials science,materials science,concept,13,en,ai_for_science
+AI04,Crystal structure,crystal structure,concept,14,en,ai_for_science
+AI04,Engineering,engineering,concept,15,en,ai_for_science
+AI04,Chemistry,chemistry,concept,16,en,ai_for_science
+AI04,Crystallography,crystallography,concept,17,en,ai_for_science
+AI05,Data science,data science,openalex,1,en,ai_for_science
+AI05,Computer science,computer science,openalex,2,en,ai_for_science
+AI05,Field (mathematics),field (mathematics),openalex,3,en,ai_for_science
+AI05,Maturity (psychological),maturity (psychological),openalex,4,en,ai_for_science
+AI05,Scientific discovery,scientific discovery,openalex,5,en,ai_for_science
+AI05,Artificial intelligence,artificial intelligence,openalex,6,en,ai_for_science
+AI05,Knowledge extraction,knowledge extraction,openalex,7,en,ai_for_science
+AI05,Machine learning,machine learning,openalex,8,en,ai_for_science
+AI05,Nanotechnology,nanotechnology,openalex,9,en,ai_for_science
+AI05,Materials science,materials science,openalex,10,en,ai_for_science
+AI05,Cognitive science,cognitive science,openalex,11,en,ai_for_science
+AI05,Data science,data science,concept,12,en,ai_for_science
+AI05,Computer science,computer science,concept,13,en,ai_for_science
+AI05,Field (mathematics),field (mathematics),concept,14,en,ai_for_science
+AI05,Maturity (psychological),maturity (psychological),concept,15,en,ai_for_science
+AI05,Scientific discovery,scientific discovery,concept,16,en,ai_for_science
+AI05,Artificial intelligence,artificial intelligence,concept,17,en,ai_for_science
+AI05,Knowledge extraction,knowledge extraction,concept,18,en,ai_for_science
+AI05,Machine learning,machine learning,concept,19,en,ai_for_science
+AI05,Nanotechnology,nanotechnology,concept,20,en,ai_for_science
+AI05,Materials science,materials science,concept,21,en,ai_for_science
+AI06,Computer science,computer science,openalex,1,en,ai_for_science
+AI06,Deep learning,deep learning,openalex,2,en,ai_for_science
+AI06,Convex hull,convex hull,openalex,3,en,ai_for_science
+AI06,Scaling,scaling,openalex,4,en,ai_for_science
+AI06,Artificial intelligence,artificial intelligence,openalex,5,en,ai_for_science
+AI06,Nanotechnology,nanotechnology,openalex,6,en,ai_for_science
+AI06,Regular polygon,regular polygon,openalex,7,en,ai_for_science
+AI06,Materials science,materials science,openalex,8,en,ai_for_science
+AI06,Mathematics,mathematics,openalex,9,en,ai_for_science
+AI06,Computer science,computer science,concept,10,en,ai_for_science
+AI06,Deep learning,deep learning,concept,11,en,ai_for_science
+AI06,Convex hull,convex hull,concept,12,en,ai_for_science
+AI06,Scaling,scaling,concept,13,en,ai_for_science
+AI06,Artificial intelligence,artificial intelligence,concept,14,en,ai_for_science
+AI06,Nanotechnology,nanotechnology,concept,15,en,ai_for_science
+AI06,Regular polygon,regular polygon,concept,16,en,ai_for_science
+AI06,Materials science,materials science,concept,17,en,ai_for_science
+AI06,Mathematics,mathematics,concept,18,en,ai_for_science
+AI06,Geometry,geometry,concept,19,en,ai_for_science
+X001,Graphene,graphene,openalex,1,en,graphene
+X001,Physics,physics,openalex,2,en,graphene
+X001,Condensed matter physics,condensed matter physics,openalex,3,en,graphene
+X001,Zigzag,zigzag,openalex,4,en,graphene
+X001,Electron,electron,openalex,5,en,graphene
+X001,Dirac (video compression format),dirac (video compression format),openalex,6,en,graphene
+X001,Quantum tunnelling,quantum tunnelling,openalex,7,en,graphene
+X001,Quantum Hall effect,quantum hall effect,openalex,8,en,graphene
+X001,Stacking,stacking,openalex,9,en,graphene
+X001,Bilayer graphene,bilayer graphene,openalex,10,en,graphene
+X001,Electronic structure,electronic structure,openalex,11,en,graphene
+X001,Graphene nanoribbons,graphene nanoribbons,openalex,12,en,graphene
+X001,Quantum mechanics,quantum mechanics,openalex,13,en,graphene
+X001,Geometry,geometry,openalex,14,en,graphene
+X001,Graphene,graphene,concept,15,en,graphene
+X001,Physics,physics,concept,16,en,graphene
+X001,Condensed matter physics,condensed matter physics,concept,17,en,graphene
+X001,Zigzag,zigzag,concept,18,en,graphene
+X001,Electron,electron,concept,19,en,graphene
+X001,Dirac (video compression format),dirac (video compression format),concept,20,en,graphene
+X001,Quantum tunnelling,quantum tunnelling,concept,21,en,graphene
+X001,Quantum Hall effect,quantum hall effect,concept,22,en,graphene
+X001,Stacking,stacking,concept,23,en,graphene
+X001,Bilayer graphene,bilayer graphene,concept,24,en,graphene
+X003,Graphene,graphene,openalex,1,en,graphene
+X003,Computational biology,computational biology,openalex,2,en,graphene
+X003,Nanotechnology,nanotechnology,openalex,3,en,graphene
+X003,Materials science,materials science,openalex,4,en,graphene
+X003,Biology,biology,openalex,5,en,graphene
+X003,Graphene,graphene,concept,6,en,graphene
+X003,Computational biology,computational biology,concept,7,en,graphene
+X003,Nanotechnology,nanotechnology,concept,8,en,graphene
+X003,Materials science,materials science,concept,9,en,graphene
+X003,Biology,biology,concept,10,en,graphene
+X004,Graphene,graphene,openalex,1,en,graphene
+X004,van der Waals force,van der waals force,openalex,2,en,graphene
+X004,Heterojunction,heterojunction,openalex,3,en,graphene
+X004,Silicene,silicene,openalex,4,en,graphene
+X004,Nanotechnology,nanotechnology,openalex,5,en,graphene
+X004,Monolayer,monolayer,openalex,6,en,graphene
+X004,Materials science,materials science,openalex,7,en,graphene
+X004,Hexagonal boron nitride,hexagonal boron nitride,openalex,8,en,graphene
+X004,Fabrication,fabrication,openalex,9,en,graphene
+X004,Chemical physics,chemical physics,openalex,10,en,graphene
+X004,Condensed matter physics,condensed matter physics,openalex,11,en,graphene
+X004,Chemistry,chemistry,openalex,12,en,graphene
+X004,Physics,physics,openalex,13,en,graphene
+X004,Optoelectronics,optoelectronics,openalex,14,en,graphene
+X004,Molecule,molecule,openalex,15,en,graphene
+X004,Quantum mechanics,quantum mechanics,openalex,16,en,graphene
+X004,Graphene,graphene,concept,17,en,graphene
+X004,van der Waals force,van der waals force,concept,18,en,graphene
+X004,Heterojunction,heterojunction,concept,19,en,graphene
+X004,Silicene,silicene,concept,20,en,graphene
+X004,Nanotechnology,nanotechnology,concept,21,en,graphene
+X004,Monolayer,monolayer,concept,22,en,graphene
+X004,Materials science,materials science,concept,23,en,graphene
+X004,Hexagonal boron nitride,hexagonal boron nitride,concept,24,en,graphene
+X004,Fabrication,fabrication,concept,25,en,graphene
+X004,Chemical physics,chemical physics,concept,26,en,graphene
+X006,Nanotechnology,nanotechnology,openalex,1,en,graphene
+X006,Transition metal,transition metal,openalex,2,en,graphene
+X006,Chemistry,chemistry,openalex,3,en,graphene
+X006,Graphene,graphene,openalex,4,en,graphene
+X006,Semiconductor,semiconductor,openalex,5,en,graphene
+X006,Band gap,band gap,openalex,6,en,graphene
+X006,Battery (electricity),battery (electricity),openalex,7,en,graphene
+X006,Exfoliation joint,exfoliation joint,openalex,8,en,graphene
+X006,Supercapacitor,supercapacitor,openalex,9,en,graphene
+X006,Water splitting,water splitting,openalex,10,en,graphene
+X006,Electrode,electrode,openalex,11,en,graphene
+X006,Materials science,materials science,openalex,12,en,graphene
+X006,Electrochemistry,electrochemistry,openalex,13,en,graphene
+X006,Optoelectronics,optoelectronics,openalex,14,en,graphene
+X006,Catalysis,catalysis,openalex,15,en,graphene
+X006,Physical chemistry,physical chemistry,openalex,16,en,graphene
+X006,Nanotechnology,nanotechnology,concept,17,en,graphene
+X006,Transition metal,transition metal,concept,18,en,graphene
+X006,Chemistry,chemistry,concept,19,en,graphene
+X006,Graphene,graphene,concept,20,en,graphene
+X006,Semiconductor,semiconductor,concept,21,en,graphene
+X006,Band gap,band gap,concept,22,en,graphene
+X006,Battery (electricity),battery (electricity),concept,23,en,graphene
+X006,Exfoliation joint,exfoliation joint,concept,24,en,graphene
+X006,Supercapacitor,supercapacitor,concept,25,en,graphene
+X006,Water splitting,water splitting,concept,26,en,graphene
+X007,Materials science,materials science,openalex,1,en,graphene
+X007,Graphene,graphene,openalex,2,en,graphene
+X007,Optoelectronics,optoelectronics,openalex,3,en,graphene
+X007,Band gap,band gap,openalex,4,en,graphene
+X007,Transistor,transistor,openalex,5,en,graphene
+X007,Monolayer,monolayer,openalex,6,en,graphene
+X007,Semiconductor,semiconductor,openalex,7,en,graphene
+X007,Electron mobility,electron mobility,openalex,8,en,graphene
+X007,Nanotechnology,nanotechnology,openalex,9,en,graphene
+X007,Silicon,silicon,openalex,10,en,graphene
+X007,Dielectric,dielectric,openalex,11,en,graphene
+X007,Fabrication,fabrication,openalex,12,en,graphene
+X007,Electrical engineering,electrical engineering,openalex,13,en,graphene
+X007,Materials science,materials science,concept,14,en,graphene
+X007,Graphene,graphene,concept,15,en,graphene
+X007,Optoelectronics,optoelectronics,concept,16,en,graphene
+X007,Band gap,band gap,concept,17,en,graphene
+X007,Transistor,transistor,concept,18,en,graphene
+X007,Monolayer,monolayer,concept,19,en,graphene
+X007,Semiconductor,semiconductor,concept,20,en,graphene
+X007,Electron mobility,electron mobility,concept,21,en,graphene
+X007,Nanotechnology,nanotechnology,concept,22,en,graphene
+X007,Silicon,silicon,concept,23,en,graphene
+X008,Graphene,graphene,openalex,1,en,graphene
+X008,Thermal conductivity,thermal conductivity,openalex,2,en,graphene
+X008,Materials science,materials science,openalex,3,en,graphene
+X008,Thermal conduction,thermal conduction,openalex,4,en,graphene
+X008,Raman spectroscopy,raman spectroscopy,openalex,5,en,graphene
+X008,Carbon nanotube,carbon nanotube,openalex,6,en,graphene
+X008,Graphene nanoribbons,graphene nanoribbons,openalex,7,en,graphene
+X008,Excitation,excitation,openalex,8,en,graphene
+X008,Nanotechnology,nanotechnology,openalex,9,en,graphene
+X008,Composite material,composite material,openalex,10,en,graphene
+X008,Optics,optics,openalex,11,en,graphene
+X008,Physics,physics,openalex,12,en,graphene
+X008,Graphene,graphene,concept,13,en,graphene
+X008,Thermal conductivity,thermal conductivity,concept,14,en,graphene
+X008,Materials science,materials science,concept,15,en,graphene
+X008,Thermal conduction,thermal conduction,concept,16,en,graphene
+X008,Raman spectroscopy,raman spectroscopy,concept,17,en,graphene
+X008,Carbon nanotube,carbon nanotube,concept,18,en,graphene
+X008,Graphene nanoribbons,graphene nanoribbons,concept,19,en,graphene
+X008,Excitation,excitation,concept,20,en,graphene
+X008,Nanotechnology,nanotechnology,concept,21,en,graphene
+X008,Composite material,composite material,concept,22,en,graphene
+X009,Coronavirus disease 2019 (COVID-19),coronavirus disease 2019 (covid-19),openalex,1,en,mRNA
+X009,Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),severe acute respiratory syndrome coronavirus 2 (sars-cov-2),openalex,2,en,mRNA
+X009,2019-20 coronavirus outbreak,2019-20 coronavirus outbreak,openalex,3,en,mRNA
+X009,Virology,virology,openalex,4,en,mRNA
+X009,Medicine,medicine,openalex,5,en,mRNA
+X009,Betacoronavirus,betacoronavirus,openalex,6,en,mRNA
+X009,Pneumonia,pneumonia,openalex,7,en,mRNA
+X009,Coronavirus Infections,coronavirus infections,openalex,8,en,mRNA
+X009,Pandemic,pandemic,openalex,9,en,mRNA
+X009,Internal medicine,internal medicine,openalex,10,en,mRNA
+X009,Outbreak,outbreak,openalex,11,en,mRNA
+X009,Infectious disease (medical specialty),infectious disease (medical specialty),openalex,12,en,mRNA
+X009,Disease,disease,openalex,13,en,mRNA
+X009,Coronavirus disease 2019 (COVID-19),coronavirus disease 2019 (covid-19),concept,14,en,mRNA
+X009,Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),severe acute respiratory syndrome coronavirus 2 (sars-cov-2),concept,15,en,mRNA
+X009,2019-20 coronavirus outbreak,2019-20 coronavirus outbreak,concept,16,en,mRNA
+X009,Virology,virology,concept,17,en,mRNA
+X009,Medicine,medicine,concept,18,en,mRNA
+X009,Betacoronavirus,betacoronavirus,concept,19,en,mRNA
+X009,Pneumonia,pneumonia,concept,20,en,mRNA
+X009,Coronavirus Infections,coronavirus infections,concept,21,en,mRNA
+X009,Pandemic,pandemic,concept,22,en,mRNA
+X009,Internal medicine,internal medicine,concept,23,en,mRNA
+X010,Extracellular vesicles,extracellular vesicles,openalex,1,en,mRNA
+X010,Microvesicles,microvesicles,openalex,2,en,mRNA
+X010,Extracellular,extracellular,openalex,3,en,mRNA
+X010,Vesicle,vesicle,openalex,4,en,mRNA
+X010,Cell biology,cell biology,openalex,5,en,mRNA
+X010,Chemistry,chemistry,openalex,6,en,mRNA
+X010,Biophysics,biophysics,openalex,7,en,mRNA
+X010,Computational biology,computational biology,openalex,8,en,mRNA
+X010,Biology,biology,openalex,9,en,mRNA
+X010,Biochemistry,biochemistry,openalex,10,en,mRNA
+X010,Membrane,membrane,openalex,11,en,mRNA
+X010,microRNA,microrna,openalex,12,en,mRNA
+X010,Extracellular vesicles,extracellular vesicles,concept,13,en,mRNA
+X010,Microvesicles,microvesicles,concept,14,en,mRNA
+X010,Extracellular,extracellular,concept,15,en,mRNA
+X010,Vesicle,vesicle,concept,16,en,mRNA
+X010,Cell biology,cell biology,concept,17,en,mRNA
+X010,Chemistry,chemistry,concept,18,en,mRNA
+X010,Biophysics,biophysics,concept,19,en,mRNA
+X010,Computational biology,computational biology,concept,20,en,mRNA
+X010,Biology,biology,concept,21,en,mRNA
+X010,Biochemistry,biochemistry,concept,22,en,mRNA
+X011,Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),severe acute respiratory syndrome coronavirus 2 (sars-cov-2),openalex,1,en,mRNA
+X011,Coronavirus disease 2019 (COVID-19),coronavirus disease 2019 (covid-19),openalex,2,en,mRNA
+X011,2019-20 coronavirus outbreak,2019-20 coronavirus outbreak,openalex,3,en,mRNA
+X011,Interim,interim,openalex,4,en,mRNA
+X011,Medicine,medicine,openalex,5,en,mRNA
+X011,Betacoronavirus,betacoronavirus,openalex,6,en,mRNA
+X011,Interim analysis,interim analysis,openalex,7,en,mRNA
+X011,Virology,virology,openalex,8,en,mRNA
+X011,Coronavirus Infections,coronavirus infections,openalex,9,en,mRNA
+X011,Sars virus,sars virus,openalex,10,en,mRNA
+X011,Coronavirus,coronavirus,openalex,11,en,mRNA
+X011,MEDLINE,medline,openalex,12,en,mRNA
+X011,Pandemic,pandemic,openalex,13,en,mRNA
+X011,Clinical trial,clinical trial,openalex,14,en,mRNA
+X011,Internal medicine,internal medicine,openalex,15,en,mRNA
+X011,Geography,geography,openalex,16,en,mRNA
+X011,Biology,biology,openalex,17,en,mRNA
+X011,Outbreak,outbreak,openalex,18,en,mRNA
+X011,Infectious disease (medical specialty),infectious disease (medical specialty),openalex,19,en,mRNA
+X011,Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),severe acute respiratory syndrome coronavirus 2 (sars-cov-2),concept,20,en,mRNA
+X011,Coronavirus disease 2019 (COVID-19),coronavirus disease 2019 (covid-19),concept,21,en,mRNA
+X011,2019-20 coronavirus outbreak,2019-20 coronavirus outbreak,concept,22,en,mRNA
+X011,Interim,interim,concept,23,en,mRNA
+X011,Medicine,medicine,concept,24,en,mRNA
+X011,Betacoronavirus,betacoronavirus,concept,25,en,mRNA
+X011,Interim analysis,interim analysis,concept,26,en,mRNA
+X011,Virology,virology,concept,27,en,mRNA
+X011,Coronavirus Infections,coronavirus infections,concept,28,en,mRNA
+X011,Sars virus,sars virus,concept,29,en,mRNA
+X013,Neutralization,neutralization,openalex,1,en,mRNA
+X013,Virology,virology,openalex,2,en,mRNA
+X013,Antibody,antibody,openalex,3,en,mRNA
+X013,Neutralizing antibody,neutralizing antibody,openalex,4,en,mRNA
+X013,Medicine,medicine,openalex,5,en,mRNA
+X013,Immunology,immunology,openalex,6,en,mRNA
+X013,Titer,titer,openalex,7,en,mRNA
+X013,Immunization,immunization,openalex,8,en,mRNA
+X013,Immune system,immune system,openalex,9,en,mRNA
+X013,Pandemic,pandemic,openalex,10,en,mRNA
+X013,Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),severe acute respiratory syndrome coronavirus 2 (sars-cov-2),openalex,11,en,mRNA
+X013,Middle East respiratory syndrome coronavirus,middle east respiratory syndrome coronavirus,openalex,12,en,mRNA
+X013,Coronavirus disease 2019 (COVID-19),coronavirus disease 2019 (covid-19),openalex,13,en,mRNA
+X013,Disease,disease,openalex,14,en,mRNA
+X013,Infectious disease (medical specialty),infectious disease (medical specialty),openalex,15,en,mRNA
+X013,Internal medicine,internal medicine,openalex,16,en,mRNA
+X013,Neutralization,neutralization,concept,17,en,mRNA
+X013,Virology,virology,concept,18,en,mRNA
+X013,Antibody,antibody,concept,19,en,mRNA
+X013,Neutralizing antibody,neutralizing antibody,concept,20,en,mRNA
+X013,Medicine,medicine,concept,21,en,mRNA
+X013,Immunology,immunology,concept,22,en,mRNA
+X013,Titer,titer,concept,23,en,mRNA
+X013,Immunization,immunization,concept,24,en,mRNA
+X013,Immune system,immune system,concept,25,en,mRNA
+X013,Pandemic,pandemic,concept,26,en,mRNA
+X014,Medicine,medicine,openalex,1,en,mRNA
+X014,Tumor-infiltrating lymphocytes,tumor-infiltrating lymphocytes,openalex,2,en,mRNA
+X014,H&E stain,h&e stain,openalex,3,en,mRNA
+X014,Breast cancer,breast cancer,openalex,4,en,mRNA
+X014,Oncology,oncology,openalex,5,en,mRNA
+X014,Medical physics,medical physics,openalex,6,en,mRNA
+X014,Cancer,cancer,openalex,7,en,mRNA
+X014,Pathology,pathology,openalex,8,en,mRNA
+X014,Internal medicine,internal medicine,openalex,9,en,mRNA
+X014,Immunotherapy,immunotherapy,openalex,10,en,mRNA
+X014,Staining,staining,openalex,11,en,mRNA
+X014,Medicine,medicine,concept,12,en,mRNA
+X014,Tumor-infiltrating lymphocytes,tumor-infiltrating lymphocytes,concept,13,en,mRNA
+X014,H&E stain,h&e stain,concept,14,en,mRNA
+X014,Breast cancer,breast cancer,concept,15,en,mRNA
+X014,Oncology,oncology,concept,16,en,mRNA
+X014,Medical physics,medical physics,concept,17,en,mRNA
+X014,Cancer,cancer,concept,18,en,mRNA
+X014,Pathology,pathology,concept,19,en,mRNA
+X014,Internal medicine,internal medicine,concept,20,en,mRNA
+X014,Immunotherapy,immunotherapy,concept,21,en,mRNA
+X015,Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),severe acute respiratory syndrome coronavirus 2 (sars-cov-2),openalex,1,en,mRNA
+X015,Coronavirus disease 2019 (COVID-19),coronavirus disease 2019 (covid-19),openalex,2,en,mRNA
+X015,2019-20 coronavirus outbreak,2019-20 coronavirus outbreak,openalex,3,en,mRNA
+X015,Virology,virology,openalex,4,en,mRNA
+X015,Sars virus,sars virus,openalex,5,en,mRNA
+X015,Betacoronavirus,betacoronavirus,openalex,6,en,mRNA
+X015,Medicine,medicine,openalex,7,en,mRNA
+X015,Biology,biology,openalex,8,en,mRNA
+X015,Immunology,immunology,openalex,9,en,mRNA
+X015,Outbreak,outbreak,openalex,10,en,mRNA
+X015,Internal medicine,internal medicine,openalex,11,en,mRNA
+X015,Infectious disease (medical specialty),infectious disease (medical specialty),openalex,12,en,mRNA
+X015,Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),severe acute respiratory syndrome coronavirus 2 (sars-cov-2),concept,13,en,mRNA
+X015,Coronavirus disease 2019 (COVID-19),coronavirus disease 2019 (covid-19),concept,14,en,mRNA
+X015,2019-20 coronavirus outbreak,2019-20 coronavirus outbreak,concept,15,en,mRNA
+X015,Virology,virology,concept,16,en,mRNA
+X015,Sars virus,sars virus,concept,17,en,mRNA
+X015,Betacoronavirus,betacoronavirus,concept,18,en,mRNA
+X015,Medicine,medicine,concept,19,en,mRNA
+X015,Biology,biology,concept,20,en,mRNA
+X015,Immunology,immunology,concept,21,en,mRNA
+X015,Outbreak,outbreak,concept,22,en,mRNA
+X016,Biology,biology,openalex,1,en,mRNA
+X016,Immune system,immune system,openalex,2,en,mRNA
+X016,Immunotherapy,immunotherapy,openalex,3,en,mRNA
+X016,Cancer immunotherapy,cancer immunotherapy,openalex,4,en,mRNA
+X016,Immune checkpoint,immune checkpoint,openalex,5,en,mRNA
+X016,Cancer,cancer,openalex,6,en,mRNA
+X016,Melanoma,melanoma,openalex,7,en,mRNA
+X016,Immunology,immunology,openalex,8,en,mRNA
+X016,Cancer immunology,cancer immunology,openalex,9,en,mRNA
+X016,Tumor-infiltrating lymphocytes,tumor-infiltrating lymphocytes,openalex,10,en,mRNA
+X016,Cancer research,cancer research,openalex,11,en,mRNA
+X016,CD8,cd8,openalex,12,en,mRNA
+X016,Genetics,genetics,openalex,13,en,mRNA
+X016,Biology,biology,concept,14,en,mRNA
+X016,Immune system,immune system,concept,15,en,mRNA
+X016,Immunotherapy,immunotherapy,concept,16,en,mRNA
+X016,Cancer immunotherapy,cancer immunotherapy,concept,17,en,mRNA
+X016,Immune checkpoint,immune checkpoint,concept,18,en,mRNA
+X016,Cancer,cancer,concept,19,en,mRNA
+X016,Melanoma,melanoma,concept,20,en,mRNA
+X016,Immunology,immunology,concept,21,en,mRNA
+X016,Cancer immunology,cancer immunology,concept,22,en,mRNA
+X016,Tumor-infiltrating lymphocytes,tumor-infiltrating lymphocytes,concept,23,en,mRNA
+X017,Energy storage,energy storage,openalex,1,en,battery
+X017,Renewable energy,renewable energy,openalex,2,en,battery
+X017,Grid energy storage,grid energy storage,openalex,3,en,battery
+X017,Grid,grid,openalex,4,en,battery
+X017,Battery (electricity),battery (electricity),openalex,5,en,battery
+X017,Reliability (semiconductor),reliability (semiconductor),openalex,6,en,battery
+X017,Computer science,computer science,openalex,7,en,battery
+X017,Capital cost,capital cost,openalex,8,en,battery
+X017,Reliability engineering,reliability engineering,openalex,9,en,battery
+X017,Electrical engineering,electrical engineering,openalex,10,en,battery
+X017,Automotive engineering,automotive engineering,openalex,11,en,battery
+X017,Environmental science,environmental science,openalex,12,en,battery
+X017,Distributed generation,distributed generation,openalex,13,en,battery
+X017,Engineering,engineering,openalex,14,en,battery
+X017,Power (physics),power (physics),openalex,15,en,battery
+X017,Energy storage,energy storage,concept,16,en,battery
+X017,Renewable energy,renewable energy,concept,17,en,battery
+X017,Grid energy storage,grid energy storage,concept,18,en,battery
+X017,Grid,grid,concept,19,en,battery
+X017,Battery (electricity),battery (electricity),concept,20,en,battery
+X017,Reliability (semiconductor),reliability (semiconductor),concept,21,en,battery
+X017,Computer science,computer science,concept,22,en,battery
+X017,Capital cost,capital cost,concept,23,en,battery
+X017,Reliability engineering,reliability engineering,concept,24,en,battery
+X017,Electrical engineering,electrical engineering,concept,25,en,battery
+X019,Sustainability,sustainability,openalex,1,en,battery
+X019,Renewable energy,renewable energy,openalex,2,en,battery
+X019,Energy storage,energy storage,openalex,3,en,battery
+X019,Electrochemical energy storage,electrochemical energy storage,openalex,4,en,battery
+X019,Scalability,scalability,openalex,5,en,battery
+X019,Fossil fuel,fossil fuel,openalex,6,en,battery
+X019,Battery (electricity),battery (electricity),openalex,7,en,battery
+X019,Lithium (medication),lithium (medication),openalex,8,en,battery
+X019,Sustainable energy,sustainable energy,openalex,9,en,battery
+X019,Nanotechnology,nanotechnology,openalex,10,en,battery
+X019,Environmental economics,environmental economics,openalex,11,en,battery
+X019,Chemistry,chemistry,openalex,12,en,battery
+X019,Biochemical engineering,biochemical engineering,openalex,13,en,battery
+X019,Process engineering,process engineering,openalex,14,en,battery
+X019,Risk analysis (engineering),risk analysis (engineering),openalex,15,en,battery
+X019,Computer science,computer science,openalex,16,en,battery
+X019,Electrochemistry,electrochemistry,openalex,17,en,battery
+X019,Business,business,openalex,18,en,battery
+X019,Supercapacitor,supercapacitor,openalex,19,en,battery
+X019,Engineering,engineering,openalex,20,en,battery
+X019,Electrical engineering,electrical engineering,openalex,21,en,battery
+X019,Power (physics),power (physics),openalex,22,en,battery
+X019,Sustainability,sustainability,concept,23,en,battery
+X019,Renewable energy,renewable energy,concept,24,en,battery
+X019,Energy storage,energy storage,concept,25,en,battery
+X019,Electrochemical energy storage,electrochemical energy storage,concept,26,en,battery
+X019,Scalability,scalability,concept,27,en,battery
+X019,Fossil fuel,fossil fuel,concept,28,en,battery
+X019,Battery (electricity),battery (electricity),concept,29,en,battery
+X019,Lithium (medication),lithium (medication),concept,30,en,battery
+X019,Sustainable energy,sustainable energy,concept,31,en,battery
+X019,Nanotechnology,nanotechnology,concept,32,en,battery
+X020,Materials science,materials science,openalex,1,en,battery
+X020,Lithium (medication),lithium (medication),openalex,2,en,battery
+X020,Cobalt oxide,cobalt oxide,openalex,3,en,battery
+X020,Cobalt,cobalt,openalex,4,en,battery
+X020,Battery (electricity),battery (electricity),openalex,5,en,battery
+X020,Anode,anode,openalex,6,en,battery
+X020,Nickel,nickel,openalex,7,en,battery
+X020,Oxide,oxide,openalex,8,en,battery
+X020,Cathode,cathode,openalex,9,en,battery
+X020,Inorganic chemistry,inorganic chemistry,openalex,10,en,battery
+X020,Manganese,manganese,openalex,11,en,battery
+X020,Intercalation (chemistry),intercalation (chemistry),openalex,12,en,battery
+X020,Dissolution,dissolution,openalex,13,en,battery
+X020,Electrode,electrode,openalex,14,en,battery
+X020,Nanotechnology,nanotechnology,openalex,15,en,battery
+X020,Chemical engineering,chemical engineering,openalex,16,en,battery
+X020,Metallurgy,metallurgy,openalex,17,en,battery
+X020,Chemistry,chemistry,openalex,18,en,battery
+X020,Materials science,materials science,concept,19,en,battery
+X020,Lithium (medication),lithium (medication),concept,20,en,battery
+X020,Cobalt oxide,cobalt oxide,concept,21,en,battery
+X020,Cobalt,cobalt,concept,22,en,battery
+X020,Battery (electricity),battery (electricity),concept,23,en,battery
+X020,Anode,anode,concept,24,en,battery
+X020,Nickel,nickel,concept,25,en,battery
+X020,Oxide,oxide,concept,26,en,battery
+X020,Cathode,cathode,concept,27,en,battery
+X020,Inorganic chemistry,inorganic chemistry,concept,28,en,battery
+X022,Electrolyte,electrolyte,openalex,1,en,battery
+X022,Anode,anode,openalex,2,en,battery
+X022,Battery (electricity),battery (electricity),openalex,3,en,battery
+X022,Electrochemistry,electrochemistry,openalex,4,en,battery
+X022,Cathode,cathode,openalex,5,en,battery
+X022,HOMO/LUMO,homo/lumo,openalex,6,en,battery
+X022,Redox,redox,openalex,7,en,battery
+X022,Organic radical battery,organic radical battery,openalex,8,en,battery
+X022,Carbon fibers,carbon fibers,openalex,9,en,battery
+X022,Transition metal,transition metal,openalex,10,en,battery
+X022,Electrode,electrode,openalex,11,en,battery
+X022,Materials science,materials science,openalex,12,en,battery
+X022,Chemistry,chemistry,openalex,13,en,battery
+X022,Chemical engineering,chemical engineering,openalex,14,en,battery
+X022,Nanotechnology,nanotechnology,openalex,15,en,battery
+X022,Inorganic chemistry,inorganic chemistry,openalex,16,en,battery
+X022,Molecule,molecule,openalex,17,en,battery
+X022,Physical chemistry,physical chemistry,openalex,18,en,battery
+X022,Organic chemistry,organic chemistry,openalex,19,en,battery
+X022,Power (physics),power (physics),openalex,20,en,battery
+X022,Composite material,composite material,openalex,21,en,battery
+X022,Catalysis,catalysis,openalex,22,en,battery
+X022,Electrolyte,electrolyte,concept,23,en,battery
+X022,Anode,anode,concept,24,en,battery
+X022,Battery (electricity),battery (electricity),concept,25,en,battery
+X022,Electrochemistry,electrochemistry,concept,26,en,battery
+X022,Cathode,cathode,concept,27,en,battery
+X022,HOMO/LUMO,homo/lumo,concept,28,en,battery
+X022,Redox,redox,concept,29,en,battery
+X022,Organic radical battery,organic radical battery,concept,30,en,battery
+X022,Carbon fibers,carbon fibers,concept,31,en,battery
+X022,Transition metal,transition metal,concept,32,en,battery
+X023,Lithium (medication),lithium (medication),openalex,1,en,battery
+X023,Electrode,electrode,openalex,2,en,battery
+X023,Materials science,materials science,openalex,3,en,battery
+X023,Chemistry,chemistry,openalex,4,en,battery
+X023,Chemical engineering,chemical engineering,openalex,5,en,battery
+X023,Medicine,medicine,openalex,6,en,battery
+X023,Physical chemistry,physical chemistry,openalex,7,en,battery
+X023,Engineering,engineering,openalex,8,en,battery
+X023,Internal medicine,internal medicine,openalex,9,en,battery
+X023,Lithium (medication),lithium (medication),concept,10,en,battery
+X023,Electrode,electrode,concept,11,en,battery
+X023,Materials science,materials science,concept,12,en,battery
+X023,Chemistry,chemistry,concept,13,en,battery
+X023,Chemical engineering,chemical engineering,concept,14,en,battery
+X023,Medicine,medicine,concept,15,en,battery
+X023,Physical chemistry,physical chemistry,concept,16,en,battery
+X023,Engineering,engineering,concept,17,en,battery
+X023,Internal medicine,internal medicine,concept,18,en,battery
+X030,Stewardship (theology),stewardship (theology),openalex,1,en,ai_for_science
+X030,Reuse,reuse,openalex,2,en,ai_for_science
+X030,Reusability,reusability,openalex,3,en,ai_for_science
+X030,Implementation,implementation,openalex,4,en,ai_for_science
+X030,Computer science,computer science,openalex,5,en,ai_for_science
+X030,Set (abstract data type),set (abstract data type),openalex,6,en,ai_for_science
+X030,Workflow,workflow,openalex,7,en,ai_for_science
+X030,Data science,data science,openalex,8,en,ai_for_science
+X030,Knowledge management,knowledge management,openalex,9,en,ai_for_science
+X030,Engineering ethics,engineering ethics,openalex,10,en,ai_for_science
+X030,Process management,process management,openalex,11,en,ai_for_science
+X030,Public relations,public relations,openalex,12,en,ai_for_science
+X030,Business,business,openalex,13,en,ai_for_science
+X030,Political science,political science,openalex,14,en,ai_for_science
+X030,Software engineering,software engineering,openalex,15,en,ai_for_science
+X030,Database,database,openalex,16,en,ai_for_science
+X030,Engineering,engineering,openalex,17,en,ai_for_science
+X030,Law,law,openalex,18,en,ai_for_science
+X030,Stewardship (theology),stewardship (theology),concept,19,en,ai_for_science
+X030,Reuse,reuse,concept,20,en,ai_for_science
+X030,Reusability,reusability,concept,21,en,ai_for_science
+X030,Implementation,implementation,concept,22,en,ai_for_science
+X030,Computer science,computer science,concept,23,en,ai_for_science
+X030,Set (abstract data type),set (abstract data type),concept,24,en,ai_for_science
+X030,Workflow,workflow,concept,25,en,ai_for_science
+X030,Data science,data science,concept,26,en,ai_for_science
+X030,Knowledge management,knowledge management,concept,27,en,ai_for_science
+X030,Engineering ethics,engineering ethics,concept,28,en,ai_for_science

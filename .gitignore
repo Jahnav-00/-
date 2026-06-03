@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+site/.site_server_state.json
+site/.share/
+
+*.log

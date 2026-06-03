@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>重大科学与技术领域研究汇总站</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <a class="brand" href="#top">Science History Atlas</a>
+        <div class="nav-links">
+          <a href="#framework">研究框架</a>
+          <a href="#cases">主案例</a>
+          <a href="#ai-bio">AI 生物学</a>
+          <a href="#documents">文档与数据</a>
+        </div>
+      </nav>
+
+      <div class="hero-grid" id="top">
+        <section class="hero-copy reveal">
+          <p class="eyebrow">Research Hub</p>
+          <h1 id="hero-title">重大科学与技术领域形成、演化与社会影响</h1>
+          <p class="hero-text" id="hero-subtitle"></p>
+          <p class="hero-status" id="hero-status"></p>
+          <label class="global-search" for="global-search">
+            <span>全站搜索</span>
+            <input id="global-search" type="search" placeholder="搜索案例、文献、图表、数据、脚本">
+          </label>
+          <div id="global-search-results" class="global-results" hidden></div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#documents">查看主文稿</a>
+            <a class="button button-secondary" href="#figures">浏览图表</a>
+          </div>
+        </section>
+
+        <aside class="hero-panel reveal" aria-label="研究状态">
+          <div class="hero-panel-title">当前状态</div>
+          <div id="metric-grid" class="metric-grid"></div>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="section reveal" id="framework">
+        <div class="section-heading">
+          <p class="eyebrow">Framework</p>
+          <h2>研究主线与核心问题</h2>
+        </div>
+        <div class="chain-grid" id="chain-grid"></div>
+        <div class="two-column">
+          <div class="panel">
+            <h3>核心科学问题</h3>
+            <ul id="question-list" class="list"></ul>
+          </div>
+          <div class="panel">
+            <h3>方法与工具</h3>
+            <ul id="method-list" class="list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="modes">
+        <div class="section-heading">
+          <p class="eyebrow">Modes</p>
+          <h2>四类创新模式</h2>
+        </div>
+        <div class="card-grid" id="mode-grid"></div>
+      </section>
+
+      <section class="section reveal" id="cases">
+        <div class="section-heading">
+          <p class="eyebrow">Cases</p>
+          <h2>四个主案例</h2>
+        </div>
+        <div class="case-grid" id="case-grid"></div>
+      </section>
+
+      <section class="section reveal" id="figures">
+        <div class="section-heading">
+          <p class="eyebrow">Figures</p>
+          <h2>现成图表</h2>
+        </div>
+        <div class="panel interactive-chart-panel">
+          <div class="search-head">
+            <div>
+              <h3>交互式数据视图</h3>
+              <p class="muted compact" id="chart-meta"></p>
+            </div>
+            <div class="filter-row" id="chart-tabs"></div>
+          </div>
+          <div class="filter-row case-filter-row" id="chart-case-tabs"></div>
+          <div class="bar-chart" id="bar-chart"></div>
+        </div>
+        <div class="figure-grid" id="figure-grid"></div>
+      </section>
+
+      <section class="section reveal" id="ai-bio">
+        <div class="section-heading">
+          <p class="eyebrow">AI Biology</p>
+          <h2>AI 生物学文献提取结果</h2>
+        </div>
+
+        <div class="two-column">
+          <div class="panel">
+            <h3>领域分布</h3>
+            <div id="domain-chips" class="chips"></div>
+          </div>
+          <div class="panel">
+            <h3>期刊分布</h3>
+            <div id="journal-chips" class="chips"></div>
+          </div>
+        </div>
+
+        <div class="panel search-panel">
+          <div class="search-head">
+            <div>
+              <h3>文献检索</h3>
+              <p class="muted compact" id="paper-result-meta"></p>
+            </div>
+            <label class="search-box" for="paper-search">
+              <span>搜索</span>
+              <input id="paper-search" type="search" placeholder="按领域、题目、模型、方法、DOI 搜索">
+            </label>
+          </div>
+          <div class="filter-row" id="paper-filters"></div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>序号</th>
+                <th>领域</th>
+                <th>关键问题</th>
+                <th>模型 / 方法</th>
+                <th>题目</th>
+                <th>期刊</th>
+                <th>DOI</th>
+              </tr>
+            </thead>
+            <tbody id="paper-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section reveal" id="documents">
+        <div class="section-heading">
+          <p class="eyebrow">Assets</p>
+          <h2>文档、数据与脚本</h2>
+        </div>
+
+        <div class="panel search-panel">
+          <div class="search-head">
+            <div>
+              <h3>资源筛选</h3>
+              <p class="muted compact" id="asset-result-meta">统一检索文档、数据表和分析脚本。</p>
+            </div>
+            <label class="search-box" for="asset-search">
+              <span>搜索</span>
+              <input id="asset-search" type="search" placeholder="按标题、标签、说明、脚本用途搜索">
+            </label>
+          </div>
+          <div class="filter-row" id="asset-tabs"></div>
+        </div>
+
+        <div class="asset-layout">
+          <div>
+            <h3>文档入口</h3>
+            <div class="asset-grid" id="document-grid"></div>
+          </div>
+          <div>
+            <h3>数据表</h3>
+            <div class="asset-grid" id="data-grid"></div>
+          </div>
+        </div>
+
+        <div class="asset-layout">
+          <div>
+            <h3>分析脚本</h3>
+            <div class="asset-grid" id="tool-grid"></div>
+          </div>
+          <div class="panel">
+            <h3>建议下一步</h3>
+            <ul id="next-step-list" class="list"></ul>
+            <div class="site-actions">
+              <a class="button button-secondary" href="./README.md">查看站点说明</a>
+            </div>
+            <p class="command-note">停止本地服务：<code>.\site\stop_site.ps1</code></p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./data/site_data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

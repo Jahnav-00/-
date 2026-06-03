@@ -1,0 +1,200 @@
+﻿source,target,weight,case_tag
+covid-19,virology,6,all
+graphene,optoelectronics,5,all
+graphene,quantum mechanics,5,all
+covid-19,sars-cov-2,5,all
+sars-cov-2,virology,5,all
+battery,electrochemistry,5,all
+battery,electrode,5,all
+battery,energy storage,5,all
+battery,lithium,5,all
+cathode,electrode,5,all
+electrochemistry,electrode,5,all
+battery,power (physics),5,all
+condensed matter physics,graphene,4,all
+immunity,immunology,4,all
+covid-19,disease,4,all
+covid-19,pandemic,4,all
+disease,virology,4,all
+pandemic,virology,4,all
+covid-19,outbreak,4,all
+outbreak,sars-cov-2,4,all
+outbreak,virology,4,all
+battery,cathode,4,all
+cathode,electrochemistry,4,all
+electrode,lithium,4,all
+anode,cathode,4,all
+anode,electrode,4,all
+energy storage,power (physics),4,all
+carbon fibers,composite material,3,all
+composite material,graphene,3,all
+condensed matter physics,electron,3,all
+electron,graphene,3,all
+condensed matter physics,quantum mechanics,3,all
+band gap,graphene,3,all
+band gap,optoelectronics,3,all
+graphene,graphene nanoribbons,3,all
+gene,immunology,3,all
+gene,mrna,3,all
+immunology,mrna,3,all
+genetics,immunology,3,all
+covid-19,immunology,3,all
+disease,pandemic,3,all
+immunology,virology,3,all
+disease,sars-cov-2,3,all
+battery,catalysis,3,all
+battery,inorganic chemistry,3,all
+battery,organic chemistry,3,all
+battery,transition metal,3,all
+catalysis,electrochemistry,3,all
+catalysis,electrode,3,all
+catalysis,transition metal,3,all
+cathode,inorganic chemistry,3,all
+cathode,lithium,3,all
+cathode,organic chemistry,3,all
+electrochemistry,energy storage,3,all
+electrochemistry,lithium,3,all
+electrochemistry,organic chemistry,3,all
+electrochemistry,transition metal,3,all
+electrode,inorganic chemistry,3,all
+electrode,organic chemistry,3,all
+electrode,transition metal,3,all
+energy storage,lithium,3,all
+anode,electrochemistry,3,all
+energy density,lithium,3,all
+anode,battery,3,all
+electrochemistry,power (physics),3,all
+coronavirus,covid-19,3,all
+coronavirus,outbreak,3,all
+coronavirus,sars-cov-2,3,all
+coronavirus,virology,3,all
+pandemic,sars-cov-2,3,all
+carbon fibers,graphene,2,all
+chemical physics,condensed matter physics,2,all
+chemical physics,graphene,2,all
+chemical physics,optoelectronics,2,all
+composite material,metal,2,all
+composite material,voltage,2,all
+condensed matter physics,optoelectronics,2,all
+graphene,transistor,2,all
+metal,voltage,2,all
+optoelectronics,transistor,2,all
+dirac (video compression format),graphene,2,all
+dirac (video compression format),quantum mechanics,2,all
+condensed matter physics,quantum hall effect,2,all
+electron,quantum hall effect,2,all
+electron,quantum mechanics,2,all
+graphene,quantum hall effect,2,all
+quantum hall effect,quantum mechanics,2,all
+graphene,optics,2,all
+composite material,graphene nanoribbons,2,all
+gene,gene expression,2,all
+gene,molecular biology,2,all
+gene,receptor,2,all
+gene expression,molecular biology,2,all
+gene expression,receptor,2,all
+molecular biology,receptor,2,all
+gene,immunity,2,all
+immunity,mrna,2,all
+gene,genetics,2,all
+genetics,immunity,2,all
+genetics,immunotherapy,2,all
+genetics,mrna,2,all
+immunity,immunotherapy,2,all
+immunology,immunotherapy,2,all
+disease,immunology,2,all
+immunology,pandemic,2,all
+disease,outbreak,2,all
+clinical trial,medline,2,all
+battery,intercalation (chemistry),2,all
+battery,redox,2,all
+battery,thermodynamics,2,all
+catalysis,cathode,2,all
+catalysis,inorganic chemistry,2,all
+catalysis,organic chemistry,2,all
+catalysis,redox,2,all
+cathode,energy storage,2,all
+cathode,intercalation (chemistry),2,all
+cathode,redox,2,all
+cathode,thermodynamics,2,all
+cathode,transition metal,2,all
+electrochemistry,inorganic chemistry,2,all
+electrochemistry,redox,2,all
+electrochemistry,thermodynamics,2,all
+electrode,energy storage,2,all
+electrode,intercalation (chemistry),2,all
+electrode,redox,2,all
+electrode,thermodynamics,2,all
+energy storage,organic chemistry,2,all
+energy storage,thermodynamics,2,all
+inorganic chemistry,intercalation (chemistry),2,all
+inorganic chemistry,lithium,2,all
+inorganic chemistry,organic chemistry,2,all
+inorganic chemistry,redox,2,all
+inorganic chemistry,transition metal,2,all
+intercalation (chemistry),lithium,2,all
+organic chemistry,redox,2,all
+organic chemistry,thermodynamics,2,all
+organic chemistry,transition metal,2,all
+redox,transition metal,2,all
+analytical chemistry (journal),anode,2,all
+analytical chemistry (journal),cathode,2,all
+analytical chemistry (journal),electrochemistry,2,all
+analytical chemistry (journal),electrode,2,all
+analytical chemistry (journal),voltage,2,all
+anode,composite material,2,all
+anode,lithium,2,all
+anode,metallurgy,2,all
+anode,voltage,2,all
+cathode,composite material,2,all
+cathode,metallurgy,2,all
+cathode,voltage,2,all
+composite material,electrochemistry,2,all
+composite material,electrode,2,all
+electrochemistry,voltage,2,all
+electrode,metallurgy,2,all
+electrode,voltage,2,all
+lithium,metallurgy,2,all
+battery,energy density,2,all
+lithium,power (physics),2,all
+anode,electrolyte,2,all
+anode,organic chemistry,2,all
+anode,power (physics),2,all
+battery,electrolyte,2,all
+cathode,electrolyte,2,all
+cathode,power (physics),2,all
+electrochemistry,electrolyte,2,all
+electrode,electrolyte,2,all
+electrode,power (physics),2,all
+electrolyte,organic chemistry,2,all
+electrolyte,power (physics),2,all
+organic chemistry,power (physics),2,all
+lithium,psychiatry,2,all
+artificial intelligence,machine learning,2,all
+artificial intelligence,mathematics,2,all
+business,software engineering,2,all
+fabrication,graphene,2,all
+fabrication,monolayer,2,all
+fabrication,optoelectronics,2,all
+graphene,monolayer,2,all
+monolayer,optoelectronics,2,all
+band gap,semiconductor,2,all
+battery,supercapacitor,2,all
+electrochemistry,supercapacitor,2,all
+graphene,semiconductor,2,all
+optoelectronics,semiconductor,2,all
+coronavirus,pandemic,2,all
+outbreak,pandemic,2,all
+coronavirus,sars-cov,2,all
+covid-19,sars-cov,2,all
+outbreak,sars-cov,2,all
+sars-cov,sars-cov-2,2,all
+sars-cov,virology,2,all
+immunology,sars-cov-2,2,all
+cancer,immunotherapy,2,all
+cancer,tumor-infiltrating lymphocytes,2,all
+immunotherapy,tumor-infiltrating lymphocytes,2,all
+battery,renewable energy,2,all
+energy storage,renewable energy,2,all
+power (physics),renewable energy,2,all
+anode,inorganic chemistry,2,all
